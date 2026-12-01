@@ -97,7 +97,7 @@ its own, so the surrounding post-template or `soli/masonry` decides the columns.
 
 ## Versioning
 
-Version synced in 4 places: `style.css` header, `SOLI_GUTENBERG_THEME__VERSION` in `functions.php`, `README.md` (`~Current Version:x.x.x~`), `package.json`. Release/nightly/test/auto-merge workflows in `.github/workflows/` follow the org-wide flow in `/git/soli/CLAUDE.md`. `npm run publish` builds blocks and zips (exclusions in `.zipignore`; `build/` is gitignored but must be in the zip — CI builds before publishing).
+Version synced in 4 places: `style.css` header, `SOLI_GUTENBERG_THEME__VERSION` in `functions.php`, `README.md` (`~Current Version:x.x.x~`), `package.json`. Release/nightly/test/auto-merge workflows in `.github/workflows/` follow the org-wide flow in `/git/soli/CLAUDE.md`. `npm run publish` builds blocks and zips. The zip holds only what `REQUIRED` and `OPTIONAL` in `publish.js` list; add a new top-level runtime file or folder there or it will not ship. `build/` is gitignored but must be in the zip, so CI builds before publishing.
 
 ## Translations
 

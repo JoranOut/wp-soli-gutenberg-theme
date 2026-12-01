@@ -13,7 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     # Skip release PRs - they need manual merge to trigger the release workflow
     # (auto-merge uses GITHUB_TOKEN, which does not trigger subsequent workflows).
-    if: ${{ !startsWith(github.head_ref, 'release/') }}
+    # Skip Renovate major updates - a human merges those (see renovate.json).
+    if: ${{ !startsWith(github.head_ref, 'release/') && !startsWith(github.head_ref, 'renovate/major-') }}
     steps:
       # `gh pr merge --auto` refuses a pull request whose check suite has not
       # settled yet, failing with "GraphQL: Pull request is in unstable status".
