@@ -21,8 +21,8 @@ foreach ( $block->parsed_block['innerBlocks'] ?? array() as $soli_inner ) {
 	if ( 'soli/group-card' !== ( $soli_inner['blockName'] ?? '' ) ) {
 		continue;
 	}
-	$soli_chip_page = get_post( absint( $soli_inner['attrs']['pageId'] ?? 0 ) );
-	if ( $soli_chip_page && 'publish' === $soli_chip_page->post_status ) {
+	$soli_chip_page = soli_gutenberg_theme_card_page( $soli_inner['attrs']['pageId'] ?? 0 );
+	if ( $soli_chip_page ) {
 		$soli_chips[] = get_the_title( $soli_chip_page );
 	}
 }

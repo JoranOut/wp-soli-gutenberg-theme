@@ -95,3 +95,83 @@ test.describe( 'Soli blocks', () => {
 		).toBeVisible();
 	} );
 } );
+
+test.describe( 'Soli group cards only show public pages', () => {
+	// Visitors: no admin cookies, so the editor stand-in stays hidden too.
+	test.use( { storageState: { cookies: [], origins: [] } } );
+
+	/**
+	 * A holder page with one card and a two-card slider over `target`
+	 * and a valid group page.
+	 *
+	 * @param {Object} content The content fixture.
+	 * @param {Object} target  The post the cards point at.
+	 * @return {Promise<{path: string, validName: string}>} Holder path and the valid page's title.
+	 */
+	async function holderFor( content, target ) {
+		const validName = `${ content.uniqueSlug( 'testgroep' ) } geldig`;
+		const valid = await content.page( { title: validName } );
+
+		const holder = await content.page( {
+			title: 'Visibility E2E',
+			content:
+				`<!-- wp:soli/group-card {"pageId":${ target.id }} /-->` +
+				`<!-- wp:soli/group-slider {"autoplay":0} -->` +
+				`<!-- wp:soli/group-card {"pageId":${ valid.id }} /-->` +
+				`<!-- wp:soli/group-card {"pageId":${ target.id }} /-->` +
+				`<!-- /wp:soli/group-slider -->`,
+		} );
+
+		return { path: new URL( holder.link ).pathname, validName };
+	}
+
+	async function expectHidden( page, path, validName, secret ) {
+		await page.goto( path );
+
+		// The valid page still renders, so the page itself is not broken.
+		await expect(
+			page.locator( '.soli-tile-name', { hasText: validName } )
+		).toHaveCount( 1 );
+		// Core's page list in the navigation shows any page title, so the
+		// title check is scoped to the blocks; the body text must not leak anywhere.
+		await expect(
+			page.locator( '.wp-block-soli-group-slider' )
+		).not.toContainText( secret );
+		await expect( page.locator( 'body' ) ).not.toContainText(
+			`Tekst ${ secret }`
+		);
+		await expect( page.locator( '.soli-og-card' ) ).toHaveCount( 0 );
+		await expect( page.locator( '.soli-tile' ) ).toHaveCount( 1 );
+		// One valid card left: no slider, no chips.
+		await expect( page.locator( '.soli-slider-chip' ) ).toHaveCount( 0 );
+	}
+
+	test( 'a card pointing at a post renders nothing', async ( {
+		page,
+		content,
+	} ) => {
+		const secret = content.uniqueSlug( 'geheime-mededeling' );
+		const post = await content.post( {
+			title: `Titel ${ secret }`,
+			content: `<!-- wp:paragraph --><p>Tekst ${ secret }</p><!-- /wp:paragraph -->`,
+		} );
+		const { path, validName } = await holderFor( content, post );
+
+		await expectHidden( page, path, validName, secret );
+	} );
+
+	test( 'a card pointing at a password-protected page renders nothing', async ( {
+		page,
+		content,
+	} ) => {
+		const secret = content.uniqueSlug( 'besloten-pagina' );
+		const locked = await content.page( {
+			title: `Titel ${ secret }`,
+			content: `<!-- wp:paragraph --><p>Tekst ${ secret }</p><!-- /wp:paragraph -->`,
+			password: 'geheim',
+		} );
+		const { path, validName } = await holderFor( content, locked );
+
+		await expectHidden( page, path, validName, secret );
+	} );
+} );

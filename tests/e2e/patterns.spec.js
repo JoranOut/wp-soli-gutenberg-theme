@@ -93,6 +93,20 @@ test.describe( 'Soli patterns', () => {
 		).toHaveCSS( 'text-align', 'left' );
 	} );
 
+	test( 'YouTube embeds load from youtube-nocookie.com', async ( {
+		page,
+	} ) => {
+		await page.goto( '/orkesten-en-groepen/harmonie-orkest/' );
+		const iframe = page.locator( '.wp-block-embed-youtube iframe' );
+		await expect( iframe ).toHaveCount( 1 );
+
+		const src = new URL( await iframe.getAttribute( 'src' ) );
+		expect( src.host ).toBe( 'www.youtube-nocookie.com' );
+		expect( src.pathname ).toBe( '/embed/5it8rQ8PrdQ' );
+		// oEmbed's own query parameters survive the rewrite.
+		expect( src.searchParams.get( 'feature' ) ).toBe( 'oembed' );
+	} );
+
 	test( 'lid-worden section offers a concrete action', async ( { page } ) => {
 		await page.goto( '/vereniging/' );
 		const section = page.locator( '#lid-worden' );

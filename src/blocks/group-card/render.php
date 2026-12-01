@@ -12,10 +12,9 @@
  * @var WP_Block $block      Block instance.
  */
 
-$soli_page_id = absint( $attributes['pageId'] ?? 0 );
-$soli_page    = $soli_page_id ? get_post( $soli_page_id ) : null;
+$soli_page = soli_gutenberg_theme_card_page( $attributes['pageId'] ?? 0 );
 
-if ( ! $soli_page || 'publish' !== $soli_page->post_status ) {
+if ( ! $soli_page ) {
 	// Visitors see nothing; editors get a visible stand-in so a card without
 	// a page can't ship unnoticed.
 	if ( ! current_user_can( 'edit_posts' ) ) {

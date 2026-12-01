@@ -412,3 +412,55 @@ function soli_gutenberg_theme_github_updater(): void {
 	}
 }
 add_action( 'init', 'soli_gutenberg_theme_github_updater' );
+
+/**
+ * The page a soli/group-card may show, or null.
+ *
+ * pageId is a free integer, so without this check a card could surface the
+ * title, image and excerpt of any published post type, including content
+ * that other plugins gate elsewhere.
+ *
+ * @since 0.1.0
+ *
+ * @param int $page_id Page ID from the block attributes.
+ * @return WP_Post|null
+ */
+function soli_gutenberg_theme_card_page( $page_id ) {
+	$page = $page_id ? get_post( absint( $page_id ) ) : null;
+
+	if ( ! $page || 'page' !== $page->post_type || ! is_post_publicly_viewable( $page ) || '' !== $page->post_password ) {
+		return null;
+	}
+
+	return $page;
+}
+
+/**
+ * Serve YouTube oEmbeds from youtube-nocookie.com, so no cookies are set
+ * before the visitor plays the video.
+ *
+ * @since 0.1.0
+ *
+ * @param string|false $html oEmbed HTML.
+ * @return string|false
+ */
+function soli_gutenberg_theme_youtube_nocookie( $html ) {
+	if ( ! is_string( $html ) || false === stripos( $html, 'youtube.com' ) ) {
+		return $html;
+	}
+
+	$tags = new WP_HTML_Tag_Processor( $html );
+	while ( $tags->next_tag( 'iframe' ) ) {
+		$src = $tags->get_attribute( 'src' );
+		if ( ! is_string( $src ) ) {
+			continue;
+		}
+		$rewritten = preg_replace( '#^(https?:)?//(www\.)?youtube\.com/#i', 'https://www.youtube-nocookie.com/', $src );
+		if ( $rewritten !== $src ) {
+			$tags->set_attribute( 'src', $rewritten );
+		}
+	}
+
+	return $tags->get_updated_html();
+}
+add_filter( 'embed_oembed_html', 'soli_gutenberg_theme_youtube_nocookie' );
