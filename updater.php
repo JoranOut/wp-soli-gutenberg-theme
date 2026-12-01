@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) || class_exists( __NAMESPACE__ . '\WP_GitHub_Theme_U
 /**
  * GitHub Theme Updater class.
  *
- * @version 1.0
+ * @version 1.2
  * @author Joachim Kudish <info@jkudish.com> (original plugin version)
  * @author Muziekvereniging Soli (theme adaptation)
  * @link http://jkudish.com
@@ -46,7 +46,7 @@ class WP_GitHub_Theme_Updater {
 	/**
 	 * GitHub Theme Updater version.
 	 */
-	const VERSION = '1.1';
+	const VERSION = '1.2';
 
 	/**
 	 * The config for the updater.
@@ -99,9 +99,8 @@ class WP_GitHub_Theme_Updater {
 	 */
 	public function __construct( $config = array() ) {
 		$defaults = array(
-			'slug'         => '',
-			'sslverify'    => true,
-			'access_token' => '',
+			'slug'      => '',
+			'sslverify' => true,
 		);
 
 		$this->config = wp_parse_args( $config, $defaults );
@@ -117,7 +116,7 @@ class WP_GitHub_Theme_Updater {
 		$this->set_defaults();
 
 		add_filter( 'pre_set_site_transient_update_themes', array( $this, 'api_check' ) );
-		add_filter( 'http_request_timeout', array( $this, 'http_request_timeout' ) );
+		add_filter( 'http_request_timeout', array( $this, 'http_request_timeout' ), 10, 2 );
 		add_filter( 'http_request_args', array( $this, 'http_request_sslverify' ), 10, 2 );
 	}
 
@@ -166,14 +165,6 @@ class WP_GitHub_Theme_Updater {
 	 * @since 1.0
 	 */
 	public function set_defaults() {
-		if ( ! empty( $this->config['access_token'] ) ) {
-			$parsed   = wp_parse_url( $this->config['zip_url'] );
-			$zip_url  = $parsed['scheme'] . '://api.github.com/repos' . $parsed['path'];
-			$zip_url  = add_query_arg( array( 'access_token' => $this->config['access_token'] ), $zip_url );
-
-			$this->config['zip_url'] = $zip_url;
-		}
-
 		// The installed version has to be read before the release lookup: the
 		// update channel is derived from it, so get_channel_release() cannot
 		// run until config['version'] is known. Everything needing a call to
@@ -245,13 +236,18 @@ class WP_GitHub_Theme_Updater {
 	}
 
 	/**
-	 * Callback for http_request_timeout filter.
+	 * Shorten the timeout of this updater's own GitHub API requests only.
 	 *
 	 * @since 1.0
+	 * @param int    $timeout Timeout in seconds.
+	 * @param string $url     Request URL.
 	 * @return int
 	 */
-	public function http_request_timeout() {
-		return 2;
+	public function http_request_timeout( $timeout, $url = '' ) {
+		$api_url = untrailingslashit( $this->config['api_url'] );
+		$url     = (string) $url;
+
+		return ( $url === $api_url || 0 === strpos( $url, $api_url . '/' ) ) ? 2 : $timeout;
 	}
 
 	/**
@@ -301,6 +297,33 @@ class WP_GitHub_Theme_Updater {
 	 */
 	public function is_nightly_version( $version ) {
 		return (bool) preg_match( '/-nightly\./i', (string) $version );
+	}
+
+	/**
+	 * Whether a release tag is a plain or nightly version, e.g. `v2.0.3` or `v2.0.3-nightly.57`.
+	 *
+	 * @since 1.2
+	 * @param string $tag The release tag.
+	 * @return bool
+	 */
+	public function is_valid_tag( $tag ) {
+		return (bool) preg_match( '/^v?\d+\.\d+\.\d+(-nightly\.\d+)?$/', (string) $tag );
+	}
+
+	/**
+	 * Whether a download URL is a release asset of this repository on GitHub.
+	 *
+	 * @since 1.2
+	 * @param string $url The download URL.
+	 * @return bool
+	 */
+	public function is_trusted_package( $url ) {
+		$path   = untrailingslashit( (string) wp_parse_url( $this->config['github_url'], PHP_URL_PATH ) );
+		$prefix = 'https://github.com' . $path . '/releases/download/';
+
+		return '' !== $path
+			&& 0 === strpos( (string) $url, $prefix )
+			&& false === strpos( (string) $url, '..' );
 	}
 
 	/**
@@ -377,11 +400,13 @@ class WP_GitHub_Theme_Updater {
 				continue;
 			}
 
-			$version = ltrim( isset( $release->tag_name ) ? $release->tag_name : '', 'vV' );
+			$tag = isset( $release->tag_name ) ? (string) $release->tag_name : '';
 
-			if ( '' === $version ) {
+			if ( ! $this->is_valid_tag( $tag ) ) {
 				continue;
 			}
+
+			$version = ltrim( $tag, 'v' );
 
 			if ( $this->is_nightly_version( $version ) !== $want_nightly ) {
 				continue;
@@ -394,7 +419,8 @@ class WP_GitHub_Theme_Updater {
 
 			if ( ! empty( $release->assets ) ) {
 				foreach ( $release->assets as $asset ) {
-					if ( ! empty( $asset->name ) && '.zip' === strtolower( substr( $asset->name, -4 ) ) ) {
+					if ( ! empty( $asset->name ) && '.zip' === strtolower( substr( $asset->name, -4 ) )
+						&& isset( $asset->browser_download_url ) && $this->is_trusted_package( $asset->browser_download_url ) ) {
 						$package = $asset->browser_download_url;
 						break;
 					}
@@ -428,10 +454,6 @@ class WP_GitHub_Theme_Updater {
 	 * @return array|WP_Error
 	 */
 	public function remote_get( $query ) {
-		if ( ! empty( $this->config['access_token'] ) ) {
-			$query = add_query_arg( array( 'access_token' => $this->config['access_token'] ), $query );
-		}
-
 		return wp_remote_get(
 			$query,
 			array(
@@ -521,7 +543,7 @@ class WP_GitHub_Theme_Updater {
 			$response = array(
 				'theme'        => $this->config['slug'],
 				'new_version'  => $this->config['new_version'],
-				'url'          => add_query_arg( array( 'access_token' => $this->config['access_token'] ), $this->config['github_url'] ),
+				'url'          => $this->config['github_url'],
 				'package'      => $this->config['zip_url'],
 				'requires'     => $this->config['requires'],
 				'requires_php' => $this->config['requires_php'] ?? '8.0',
