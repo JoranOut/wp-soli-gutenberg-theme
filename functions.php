@@ -354,6 +354,15 @@ function soli_gutenberg_theme_register_block_styles(): void {
 		)
 	);
 
+	// Full height: at least one screen tall (min-height lives in soli.css).
+	register_block_style(
+		'core/group',
+		array(
+			'name'  => 'full-height',
+			'label' => __( 'Volledige hoogte', 'soli-gutenberg-theme' ),
+		)
+	);
+
 	// Soli quote: gold left rule with an italic display pull-quote (styled in
 	// soli.css — a left-only border + font change can't be expressed as style_data).
 	register_block_style(
