@@ -600,13 +600,6 @@ h2 + .soli-lead,
 	color: var(--wp--preset--color--muted);
 }
 
-/* Full height: a group at least one screen tall. svh keeps mobile browser
-   chrome from pushing the bottom edge off screen. */
-.is-style-full-height {
-	min-height: 100vh;
-	min-height: 100svh;
-}
-
 @media (prefers-reduced-motion: reduce) {
 	.is-style-soli-card,
 	.is-style-soli-card:hover {
