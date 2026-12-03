@@ -750,3 +750,7 @@ msgstr ""
 msgctxt "Custom template name"
 msgid "Paginacanvas (zonder titel)"
 msgstr ""
+
+#: functions.php
+msgid "Volledige hoogte"
+msgstr ""
