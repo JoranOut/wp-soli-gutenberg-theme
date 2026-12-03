@@ -9,7 +9,7 @@
 
 ?>
 <!-- wp:group {"className":"soli-header","style":{"color":{"background":"var:preset|color|cream"},"border":{"bottom":{"color":"var:preset|color|line","width":"1px","style":"solid"}},"spacing":{"padding":{"top":"20px","bottom":"20px"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group soli-header" style="border-bottom-color:var(--wp--preset--color--line);border-bottom-style:solid;border-bottom-width:1px;background-color:var(--wp--preset--color--cream);padding-top:20px;padding-bottom:20px">
+<div class="wp-block-group soli-header has-background" style="border-bottom-color:var(--wp--preset--color--line);border-bottom-style:solid;border-bottom-width:1px;background-color:var(--wp--preset--color--cream);padding-top:20px;padding-bottom:20px">
 	<!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 	<div class="wp-block-group alignwide">
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"},"style":{"spacing":{"blockGap":"0.75rem"}}} -->
