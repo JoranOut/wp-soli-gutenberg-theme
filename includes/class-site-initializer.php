@@ -36,20 +36,32 @@ final class Site_Initializer {
 			'skipped' => array(),
 		);
 
-		$ids = array();
+		$ids      = array();
+		$deferred = array();
 
 		foreach ( Content_Manifest::pages() as $page ) {
 			$parent = ( '' !== $page['parent'] && isset( $ids[ $page['parent'] ] ) )
 				? $ids[ $page['parent'] ]
 				: 0;
 
+			$defer   = ! empty( $page['after_groups'] );
+			$content = static function () use ( $page ): string {
+				return isset( $page['file'] )
+					? Block_Content::render_file( $page['file'] )
+					: $page['content'];
+			};
+
 			$result = self::ensure_page(
 				$page['slug'],
 				$page['title'],
-				$page['content'],
+				$defer ? static fn(): string => '' : $content,
 				$parent,
 				$page['template']
 			);
+
+			if ( $defer && $result['created'] ) {
+				$deferred[ $result['id'] ] = $content;
+			}
 
 			$ids[ $page['slug'] ] = $result['id'];
 			$report[ $result['created'] ? 'created' : 'skipped' ][] = $page['slug'];
@@ -63,7 +75,7 @@ final class Site_Initializer {
 			$result = self::ensure_page(
 				$group['slug'],
 				$group['title'],
-				Content_Manifest::pattern( 'page-group-' . $group['slug'] ),
+				static fn(): string => Block_Content::render_file( 'page-group-' . $group['slug'] ),
 				$orkesten,
 				$group['template'] ?? 'page-group'
 			);
@@ -72,15 +84,31 @@ final class Site_Initializer {
 			$report[ $result['created'] ? 'created' : 'skipped' ][] = $group['slug'];
 		}
 
+		foreach ( $deferred as $page_id => $content ) {
+			wp_update_post(
+				array(
+					'ID'           => $page_id,
+					'post_content' => wp_slash( Block_Content::expand_patterns( $content() ) ),
+				)
+			);
+		}
+
 		// Home last: the slider bakes in the group page IDs resolved above.
 		$home = self::ensure_page(
 			'home',
 			'Home',
-			Content_Manifest::home_content( $group_ids ),
+			static fn(): string => Content_Manifest::home_content( $group_ids ),
 			0,
 			''
 		);
 		$report[ $home['created'] ? 'created' : 'skipped' ][] = 'home';
+
+		// Last, so a healed overview page finds the group pages it links to.
+		foreach ( array_merge( $ids, $group_ids, array( 'home' => $home['id'] ) ) as $slug => $page_id ) {
+			if ( $page_id > 0 && self::expand_existing( $page_id ) ) {
+				$report['created'][] = $slug . ' (patroonverwijzing uitgeklapt)';
+			}
+		}
 
 		if ( $home['id'] > 0 ) {
 			update_option( 'show_on_front', 'page' );
@@ -155,14 +183,18 @@ final class Site_Initializer {
 	/**
 	 * Create a page once, matched by slug.
 	 *
-	 * @param string $slug     Page slug.
-	 * @param string $title    Page title.
-	 * @param string $content  Block markup.
-	 * @param int    $parent   Parent page ID, 0 for top level.
-	 * @param string $template Block template slug from theme.json customTemplates.
+	 * The content is a callable so files are only rendered for pages that are
+	 * actually created. Pattern references are expanded before saving, so the
+	 * page owns its blocks and later theme changes to a pattern leave it alone.
+	 *
+	 * @param string   $slug     Page slug.
+	 * @param string   $title    Page title.
+	 * @param callable $content  Returns block markup.
+	 * @param int      $parent   Parent page ID, 0 for top level.
+	 * @param string   $template Block template slug from theme.json customTemplates.
 	 * @return array{id: int, created: bool} The page ID and whether it was just created.
 	 */
-	private static function ensure_page( string $slug, string $title, string $content, int $parent, string $template ): array {
+	private static function ensure_page( string $slug, string $title, callable $content, int $parent, string $template ): array {
 		$existing = self::find_by_slug( $slug, 'page' );
 
 		if ( $existing > 0 ) {
@@ -226,7 +258,7 @@ final class Site_Initializer {
 				'post_title'   => $post['title'],
 				'post_date'    => $post['date'],
 				'post_excerpt' => wp_slash( $post['excerpt'] ),
-				'post_content' => wp_slash( $post['content'] ),
+				'post_content' => wp_slash( Block_Content::expand_patterns( $post['content'] ) ),
 			),
 			true
 		);
@@ -246,6 +278,36 @@ final class Site_Initializer {
 			'id'      => (int) $id,
 			'created' => true,
 		);
+	}
+
+	/**
+	 * Expand pattern references left in a page by an earlier version of the
+	 * initializer, which stored references instead of blocks. Once those
+	 * patterns left patterns/ such a page would render empty.
+	 *
+	 * @param int $page_id Page ID.
+	 * @return bool True when the page was rewritten.
+	 */
+	private static function expand_existing( int $page_id ): bool {
+		$content = (string) get_post_field( 'post_content', $page_id, 'raw' );
+		if ( ! Block_Content::has_pattern_reference( $content ) ) {
+			return false;
+		}
+
+		$expanded = Block_Content::expand_patterns( $content );
+		if ( $expanded === $content ) {
+			return false;
+		}
+
+		$updated = wp_update_post(
+			array(
+				'ID'           => $page_id,
+				'post_content' => wp_slash( $expanded ),
+			),
+			true
+		);
+
+		return ! is_wp_error( $updated );
 	}
 
 	/**

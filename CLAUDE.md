@@ -6,7 +6,7 @@ Block theme (Full Site Editing) for soli.nl. Built from the static mockup in `/g
 
 - Design system for soli.nl via `theme.json` v3 (palette, self-hosted fonts, fluid type, layout).
 - Templates and template parts (header/footer) rendering the site chrome.
-- Patterns (category **Soli**) as the building blocks for pages; full-page starter patterns are offered when creating a new page.
+- Patterns (category **Soli**) as reusable building blocks for future pages and posts. The initial page content is not a pattern; see *Site initialization*.
 - Two theme-bundled blocks (`src/blocks/` → `build/`).
 
 Out of scope (placeholders only): events/agenda (`wp-soli-event-plugin`), mededelingen on Mijn Soli. The mega-menu blocks come from `wp-soli-menu-blocks-plugin`; the theme only installs the menu (see *Main menu*).
@@ -19,7 +19,8 @@ templates/          index, front-page, home (news index), single, archive,
                     search, 404, page, page-canvas (no title), page-group (hero)
 parts/              header.html / footer.html → thin wrappers around
                     patterns/hidden-header.php / hidden-footer.php (PHP = i18n + dynamic URLs)
-patterns/           section patterns + page starter patterns (Post Types: page)
+patterns/           reusable section patterns + page-group / post-content-* starters
+content/pages/      one-off page bodies for the initializer (not registered as patterns)
 src/blocks/         group-card, group-slider (build: npm run build:blocks)
 assets/             fonts (woff2), css/soli.css (signature CSS), images (logos + demo)
 includes/           content manifest + site initializer + wp-admin setup screen + WP-CLI
@@ -37,6 +38,21 @@ applies it, and three entry points share that one path so they cannot drift:
   (mockup news + demo photos, deletes *Hallo wereld!* — local only).
 - **WP-CLI** — `wp soli init-pages`, `wp soli seed-demo`. Works over SSH on Antagonist.
 - **bin/setup.sh** — wp-env afterStart, now just a thin wrapper around those commands.
+
+The page bodies live in `content/pages/*.php`, outside `patterns/`, so WordPress
+never registers them and they stay out of the inserter and the new-page pattern
+modal. `Block_Content` renders a file once when its page is created and expands
+every `wp:pattern` reference (recursively, `hero-concert` on home for example)
+into plain blocks before saving. A page therefore owns its content: changing or
+deleting a pattern later does not touch it. The overview page
+(`after_groups` in the manifest) renders only after the group pages exist,
+because it looks them up by slug.
+
+Pages made by an older version of the initializer stored a bare
+`<!-- wp:pattern {"slug":"soli-gutenberg-theme/page-…"} /-->` and would render
+empty now that those patterns are gone. `init-pages` heals them: it expands any
+manifest page that still holds a reference, falling back to the file in
+`content/pages/`, and reports it as *patroonverwijzing uitgeklapt*.
 
 Everything is idempotent, matched by slug: re-running fills gaps and never
 overwrites edited content. Ordering is load-bearing — a parent page must be
@@ -66,7 +82,7 @@ Blocks are registered in `functions.php` via `wp_register_block_types_from_metad
 
 - News = core posts (`home.html` renders the posts page, permalinks `/blog/%year%/%monthnum%/%day%/%postname%/`).
 - Orchestras/groups = page hierarchy under */orkesten-en-groepen/*; group pages use the **Groepspagina** template; the overview is a page repeating `soli/group-card` blocks.
-- Pages whose starter pattern includes its own hero use the **Paginacanvas** template (no rendered title).
+- Pages whose content file includes its own hero use the **Paginacanvas** template (no rendered title).
 
 ## Development
 

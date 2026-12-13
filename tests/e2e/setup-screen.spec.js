@@ -8,8 +8,22 @@ const { test, expect } = require( '@wordpress/e2e-test-utils-playwright' );
  * created and never duplicate a page.
  */
 test.describe( 'Soli setup screen', () => {
+	// The heal test rewrites a manifest page, which the idempotency test
+	// would otherwise count as work done.
+	test.describe.configure( { mode: 'serial' } );
+
 	const visit = ( admin ) =>
 		admin.visitAdminPage( 'themes.php', 'page=soli-setup' );
+
+	const sitePagesRaw = ( requestUtils ) =>
+		requestUtils.rest( {
+			path: '/wp/v2/pages',
+			params: {
+				per_page: 100,
+				context: 'edit',
+				_fields: 'id,slug,content',
+			},
+		} );
 
 	test( 'renders under Appearance with both actions', async ( {
 		admin,
@@ -69,6 +83,76 @@ test.describe( 'Soli setup screen', () => {
 
 		const after = await sitePages();
 		expect( after.length ).toBe( before.length );
+	} );
+
+	test( 'every created page owns its blocks instead of a pattern reference', async ( {
+		requestUtils,
+	} ) => {
+		const pages = ( await sitePagesRaw( requestUtils ) ).filter(
+			( item ) => ! item.slug.startsWith( 'soli-e2e-' )
+		);
+		expect( pages.length ).toBeGreaterThanOrEqual( 39 );
+
+		const withReference = pages
+			.filter( ( item ) => item.content.raw.includes( '<!-- wp:pattern ' ) )
+			.map( ( item ) => item.slug );
+		expect( withReference ).toEqual( [] );
+
+		const bestuur = pages.find( ( item ) => item.slug === 'bestuur' );
+		expect( bestuur.content.raw ).toContain( 'soli-page-title' );
+
+		// Rendered after the group pages exist, so the cards carry real IDs.
+		const overview = pages.find(
+			( item ) => item.slug === 'orkesten-en-groepen'
+		);
+		expect( overview.content.raw ).toMatch(
+			/<!-- wp:soli\/group-card \{"pageId":\d+/
+		);
+	} );
+
+	test( 'expands a pattern reference left by an older setup run', async ( {
+		admin,
+		page,
+		requestUtils,
+	} ) => {
+		const eregalerij = ( await sitePagesRaw( requestUtils ) ).find(
+			( item ) => item.slug === 'eregalerij'
+		);
+		const original = eregalerij.content.raw;
+
+		// page-eregalerij is no longer a registered pattern, so this is the
+		// state that would render an empty page.
+		await requestUtils.rest( {
+			method: 'POST',
+			path: `/wp/v2/pages/${ eregalerij.id }`,
+			data: {
+				content:
+					'<!-- wp:pattern {"slug":"soli-gutenberg-theme/page-eregalerij"} /-->',
+			},
+		} );
+
+		try {
+			await visit( admin );
+			await page
+				.getByRole( 'button', { name: 'Paginastructuur aanmaken' } )
+				.click();
+
+			await expect( page.locator( '.notice-success' ) ).toContainText(
+				'eregalerij (patroonverwijzing uitgeklapt)'
+			);
+
+			const healed = ( await sitePagesRaw( requestUtils ) ).find(
+				( item ) => item.slug === 'eregalerij'
+			);
+			expect( healed.content.raw ).not.toContain( '<!-- wp:pattern ' );
+			expect( healed.content.raw ).toContain( 'Eregalerij' );
+		} finally {
+			await requestUtils.rest( {
+				method: 'POST',
+				path: `/wp/v2/pages/${ eregalerij.id }`,
+				data: { content: original },
+			} );
+		}
 	} );
 
 	test( 'rejects a submission without a valid nonce', async ( {

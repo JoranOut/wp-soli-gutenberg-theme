@@ -6,6 +6,9 @@
  * (which calls into Site_Initializer via `wp eval`). Data only — no side
  * effects — so it stays cheap to load on every request.
  *
+ * One-off page bodies live in content/pages/, not patterns/: they are rendered
+ * once into the page they create, so they never show up in the inserter.
+ *
  * @package Soli_Gutenberg_Theme
  * @since 0.1.0
  */
@@ -58,7 +61,10 @@ final class Content_Manifest {
 	 *
 	 * Order matters: a page listed as another page's `parent` must come first,
 	 * and the group pages must exist before `home` because the home slider bakes
-	 * in literal page IDs. Keys: slug, title, parent (slug or ''), template, content.
+	 * in literal page IDs. Keys: slug, title, parent (slug or ''), template, and
+	 * either content (inline markup) or file (a file in content/pages/).
+	 * after_groups delays rendering the file until the group pages exist,
+	 * because the overview looks them up by slug.
 	 *
 	 * The group pages and home are appended separately (see groups() and
 	 * home_content()) because both depend on IDs resolved at run time.
@@ -79,42 +85,43 @@ final class Content_Manifest {
 				'title'    => 'Agenda',
 				'parent'   => '',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-agenda' ),
+				'file'     => 'page-agenda',
 			),
 			array(
 				'slug'     => 'vereniging',
 				'title'    => 'Vereniging',
 				'parent'   => '',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-vereniging' ),
+				'file'     => 'page-vereniging',
 			),
 			array(
 				'slug'     => 'mijn-pagina',
 				'title'    => 'Mijn Soli',
 				'parent'   => '',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-mijn-pagina' ),
+				'file'     => 'page-mijn-pagina',
 			),
 			array(
-				'slug'     => 'orkesten-en-groepen',
-				'title'    => 'Orkesten en groepen',
-				'parent'   => '',
-				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-orkesten' ),
+				'slug'         => 'orkesten-en-groepen',
+				'title'        => 'Orkesten en groepen',
+				'parent'       => '',
+				'template'     => 'page-canvas',
+				'file'         => 'page-orkesten',
+				'after_groups' => true,
 			),
 			array(
 				'slug'     => 'contact',
 				'title'    => 'Contact',
 				'parent'   => '',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-contact' ),
+				'file'     => 'page-contact',
 			),
 			array(
 				'slug'     => 'privacy',
 				'title'    => 'Privacyreglement',
 				'parent'   => '',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-privacyreglement' ),
+				'file'     => 'page-privacyreglement',
 			),
 			array(
 				'slug'     => 'lessen',
@@ -135,84 +142,84 @@ final class Content_Manifest {
 				'title'    => 'Bestuur',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-bestuur' ),
+				'file'     => 'page-bestuur',
 			),
 			array(
 				'slug'     => 'eregalerij',
 				'title'    => 'Eregalerij',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-eregalerij' ),
+				'file'     => 'page-eregalerij',
 			),
 			array(
 				'slug'     => 'muziekcentrum',
 				'title'    => 'Muziekcentrum',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-muziekcentrum' ),
+				'file'     => 'page-muziekcentrum',
 			),
 			array(
 				'slug'     => 'instrumenten',
 				'title'    => 'Instrumenten',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-instrumenten' ),
+				'file'     => 'page-instrumenten',
 			),
 			array(
 				'slug'     => 'jat',
 				'title'    => 'JAT',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-jat' ),
+				'file'     => 'page-jat',
 			),
 			array(
 				'slug'     => 'lidmaatschap',
 				'title'    => 'Lidmaatschap',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-lidmaatschap' ),
+				'file'     => 'page-lidmaatschap',
 			),
 			array(
 				'slug'     => 'muzieklessen',
 				'title'    => 'Muzieklessen',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-muzieklessen' ),
+				'file'     => 'page-muzieklessen',
 			),
 			array(
 				'slug'     => 'muziek-op-schoot',
 				'title'    => 'Muziek op Schoot',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-muziek-op-schoot' ),
+				'file'     => 'page-muziek-op-schoot',
 			),
 			array(
 				'slug'     => 'pr-en-boekingen',
 				'title'    => 'PR en Boekingen',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-pr-boekingen' ),
+				'file'     => 'page-pr-boekingen',
 			),
 			array(
 				'slug'     => 'vrienden-van-soli',
 				'title'    => 'Vrienden van Soli',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-vrienden-van-soli' ),
+				'file'     => 'page-vrienden-van-soli',
 			),
 			array(
 				'slug'     => 'in-veilige-handen',
 				'title'    => 'In veilige handen',
 				'parent'   => 'vereniging',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-veilige-handen' ),
+				'file'     => 'page-veilige-handen',
 			),
 			array(
 				'slug'     => 'vacatures',
 				'title'    => 'Gezocht!',
 				'parent'   => 'orkesten-en-groepen',
 				'template' => 'page-canvas',
-				'content'  => self::pattern( 'page-gezocht' ),
+				'file'     => 'page-gezocht',
 			),
 		);
 	}
@@ -220,10 +227,10 @@ final class Content_Manifest {
 	/**
 	 * Orchestras and groups, in the order they appear in the home slider.
 	 *
-	 * Each group has its own content-filled pattern (page-group-{slug}); the
+	 * Each group has its own content file (content/pages/page-group-{slug}.php); the
 	 * rehearsal chip matches the times printed on the group page itself. The
 	 * image is a demo photo and is only applied by the demo seeding step.
-	 * A group whose pattern carries its own hero sets 'template' to page-canvas;
+	 * A group whose content carries its own hero sets 'template' to page-canvas;
 	 * the rest use the Groepspagina template.
 	 *
 	 * @return array<int, array<string, string>> Group definitions.

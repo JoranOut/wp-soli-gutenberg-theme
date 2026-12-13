@@ -18,6 +18,7 @@ const REQUIRED = [
     'includes',
     'parts',
     'patterns',
+    'content',
     'templates',
 ];
 const OPTIONAL = [

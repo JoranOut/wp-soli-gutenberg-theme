@@ -118,7 +118,9 @@ test.describe( 'Soli patterns', () => {
 		).toBeVisible();
 	} );
 
-	test( 'theme patterns are registered', async ( { requestUtils } ) => {
+	test( 'reusable patterns are registered, one-off page content is not', async ( {
+		requestUtils,
+	} ) => {
 		const patterns = await requestUtils.rest( {
 			path: '/wp/v2/block-patterns/patterns',
 		} );
@@ -129,10 +131,19 @@ test.describe( 'Soli patterns', () => {
 			'soli-gutenberg-theme/home-welcome',
 			'soli-gutenberg-theme/home-news',
 			'soli-gutenberg-theme/group-section',
-			'soli-gutenberg-theme/page-home',
-			'soli-gutenberg-theme/page-orkesten',
+			'soli-gutenberg-theme/page-group',
+			'soli-gutenberg-theme/post-content-announcement',
 		] ) {
 			expect( names ).toContain( slug );
 		}
+
+		// The setup content in content/pages/ must stay out of the inserter
+		// and the new-page pattern modal.
+		const oneOff = names.filter(
+			( name ) =>
+				name.startsWith( 'soli-gutenberg-theme/page-' ) &&
+				name !== 'soli-gutenberg-theme/page-group'
+		);
+		expect( oneOff ).toEqual( [] );
 	} );
 } );
