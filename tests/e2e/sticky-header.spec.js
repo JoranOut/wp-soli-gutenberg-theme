@@ -1,16 +1,19 @@
 const { test, expect } = require( './fixtures' );
 
 /**
- * The header starts below the admin bar, which scrolls away with the page,
- * and then sticks flush to the top of the window.
+ * The top bar starts below the admin bar and the menu bar below the top bar.
+ * Both bars scroll away with the page; the menu bar sticks flush to the top.
  */
 
 const measure = ( page ) =>
 	page.evaluate( () => {
 		const header = document.querySelector( '.soli-header' );
+		const topbar = document.querySelector( '.soli-topbar' ).getBoundingClientRect();
 		const bar = document.getElementById( 'wpadminbar' );
 		return {
 			header: Math.round( header.getBoundingClientRect().top ),
+			topbarTop: Math.round( topbar.top ),
+			topbarBottom: Math.round( topbar.bottom ),
 			barBottom: bar
 				? Math.round( bar.getBoundingClientRect().bottom )
 				: null,
@@ -37,13 +40,15 @@ test.describe( 'Sticky header, logged in', () => {
 			await page.goto( '/' );
 
 			const top = await measure( page );
-			expect( top.header ).toBe( barHeight );
 			expect( top.barBottom ).toBe( barHeight );
+			expect( top.topbarTop ).toBe( barHeight );
+			expect( top.header ).toBe( top.topbarBottom );
 
 			await scrollDown( page );
 
 			const scrolled = await measure( page );
 			expect( scrolled.header ).toBe( 0 );
+			expect( scrolled.topbarBottom ).toBeLessThanOrEqual( 0 );
 			expect( scrolled.barBottom ).toBeLessThanOrEqual( 0 );
 		} );
 	}
@@ -57,8 +62,9 @@ test.describe( 'Sticky header, logged out', () => {
 		await page.goto( '/' );
 		await scrollDown( page );
 
-		const { header, barBottom } = await measure( page );
+		const { header, topbarBottom, barBottom } = await measure( page );
 		expect( barBottom ).toBeNull();
+		expect( topbarBottom ).toBeLessThanOrEqual( 0 );
 		expect( header ).toBe( 0 );
 	} );
 } );

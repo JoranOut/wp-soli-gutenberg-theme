@@ -8,6 +8,7 @@
  */
 
 ?>
+<!-- wp:pattern {"slug":"soli-gutenberg-theme/hidden-topbar"} /-->
 <!-- wp:group {"className":"soli-header","style":{"color":{"background":"var:preset|color|cream"},"border":{"bottom":{"color":"var:preset|color|line","width":"1px","style":"solid"}},"spacing":{"padding":{"top":"20px","bottom":"20px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group soli-header has-background" style="border-bottom-color:var(--wp--preset--color--line);border-bottom-style:solid;border-bottom-width:1px;background-color:var(--wp--preset--color--cream);padding-top:20px;padding-bottom:20px">
 	<!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
@@ -30,12 +31,17 @@
 		<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->
 		<div class="wp-block-group">
 
-			<?php // Placeholder: to be replaced by the mega-menu blocks from wp-soli-menu-blocks-plugin (soli/mega-panel). ?>
-			<?php // The "Word lid" navigation-link is hidden on desktop (CSS) and only surfaces inside the mobile overlay, mirroring the standalone button below. ?>
+			<?php $soli_menu_id = \Soli\GutenbergTheme\Main_Menu::id(); ?>
+			<?php if ( $soli_menu_id ) : ?>
+			<?php // The menu with mega panels, installed via Weergave → Soli setup → Hoofdmenu (Main_Menu). ?>
+			<!-- wp:navigation {"ref":<?php echo (int) $soli_menu_id; ?>,"overlayMenu":"mobile","layout":{"type":"flex","justifyContent":"right"}} /-->
+			<?php else : ?>
+			<?php // Fallback until the menu is installed. The "Word lid" navigation-link is hidden on desktop (CSS) and only surfaces inside the mobile overlay, mirroring the standalone button below. ?>
 			<!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","justifyContent":"right"}} -->
 				<!-- wp:page-list /-->
 				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Word lid', 'nav', 'soli-gutenberg-theme' ); ?>","url":"<?php echo esc_url( home_url( '/vereniging/#lid-worden' ) ); ?>","kind":"custom","className":"soli-mobile-cta"} /-->
 			<!-- /wp:navigation -->
+			<?php endif; ?>
 
 			<!-- wp:buttons {"className":"soli-header-cta"} -->
 			<div class="wp-block-buttons soli-header-cta">

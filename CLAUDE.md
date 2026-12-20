@@ -9,7 +9,7 @@ Block theme (Full Site Editing) for soli.nl. Built from the static mockup in `/g
 - Patterns (category **Soli**) as the building blocks for pages; full-page starter patterns are offered when creating a new page.
 - Two theme-bundled blocks (`src/blocks/` → `build/`).
 
-Out of scope (placeholders only): events/agenda (`wp-soli-event-plugin`), mededelingen on Mijn Soli, mega-menu (`wp-soli-menu-blocks-plugin`). The header uses `core/navigation` until the mega-menu is wired in.
+Out of scope (placeholders only): events/agenda (`wp-soli-event-plugin`), mededelingen on Mijn Soli. The mega-menu blocks come from `wp-soli-menu-blocks-plugin`; the theme only installs the menu (see *Main menu*).
 
 ## Architecture
 
@@ -42,6 +42,17 @@ Everything is idempotent, matched by slug: re-running fills gaps and never
 overwrites edited content. Ordering is load-bearing — a parent page must be
 created before its children, and every group page before `home`, because the
 home slider bakes literal `pageId` values into `soli/group-card`.
+
+#### Main menu
+
+`Main_Menu` (`includes/class-main-menu.php`) writes the soli.nl main menu into a `wp_navigation` post with slug `soli-hoofdmenu`: Nieuws, two mega panels (*Orkesten en groepen*, *Vereniging*: the production items, regrouped into three headed columns plus a card column, with no "Overig" heading), Agenda, Mijn Soli, plus the mobile-only *Word lid* link. Run it from *Weergave → Soli setup → Hoofdmenu* or `wp soli init-menu`, after the pages exist.
+
+- Unlike the pages, it **overwrites**: every run rebuilds the menu from `structure()`. The previous version stays as a revision.
+- `hidden-header.php` sets `ref` to that post when it exists and falls back to the page list otherwise. A header customized in the Site Editor ignores the theme file, so the install also sets `ref` on every `core/navigation` block in that DB copy and keeps the rest of the customization.
+- Page links store `postId` without a label, so they follow the page title. The panel labels link to their overview page, which is all the mobile overlay shows: the plugin hides the panels below 601px.
+- It refuses to run without the plugin (`soli/menu-link` not registered), because the menu would render empty links. `bin/setup.sh` does not call it: the tests env has no plugins.
+- The top bar (`patterns/hidden-topbar.php`: Opleidingen, Mijn Soli, Contact, Zoeken, as on soli.nl) opens the header part. Its height is fixed (`--soli-topbar-height`) so the header can stick at minus that height: the bar scrolls away and the menu bar stays. The install prepends it to a customized header that lacks it.
+- `soli/menu-link` has a `save.js` that `index.js` never registers, so the block serializes self-closing. Generating it with inner HTML makes every link invalid in the editor.
 
 ### Custom blocks
 

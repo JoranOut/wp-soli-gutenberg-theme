@@ -25,6 +25,46 @@ body:not(.home) {
 	z-index: 100;
 }
 
+/* Top bar above the header (patterns/hidden-topbar.php). Its height is fixed
+   so the header can stick at minus that height: the bar scrolls out of view
+   and the menu bar below it stays. The custom property also feeds the mega
+   panel plugin, whose own sticky rule reads --soli-header-offset. */
+.wp-site-blocks > header:has(> .soli-topbar) {
+	--soli-topbar-height: 1.75rem;
+	--soli-header-offset: calc(-1 * var(--soli-topbar-height));
+	top: calc(-1 * var(--soli-topbar-height));
+}
+
+.soli-topbar {
+	height: var(--soli-topbar-height, 1.75rem);
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	line-height: 1;
+}
+
+.soli-topbar > .wp-block-group {
+	height: 100%;
+	align-items: center;
+}
+
+.soli-topbar > .wp-block-group .wp-block-group {
+	gap: 1rem;
+}
+
+.soli-topbar p {
+	margin: 0;
+}
+
+.soli-topbar a {
+	text-decoration: none;
+	opacity: 0.8;
+}
+
+.soli-topbar a:is(:hover, :focus-visible) {
+	opacity: 1;
+	text-decoration: underline;
+}
+
 /* The admin bar scrolls away with the page at every width, as core already
    does at 600px and under. The header starts below it and then sticks flush
    to the top of the window instead of sliding under a fixed bar. */

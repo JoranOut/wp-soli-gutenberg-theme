@@ -76,6 +76,8 @@ final class Setup_Screen {
 				$report = Site_Initializer::init_pages();
 			} elseif ( 'demo' === $action ) {
 				$report = Site_Initializer::seed_demo_content();
+			} elseif ( 'menu' === $action ) {
+				$report = Main_Menu::install();
 			}
 		}
 
@@ -113,6 +115,18 @@ final class Setup_Screen {
 			</div>
 
 			<div class="card">
+				<h2><?php esc_html_e( 'Hoofdmenu', 'soli-gutenberg-theme' ); ?></h2>
+				<p>
+					<?php esc_html_e( 'Zet het hoofdmenu van soli.nl neer, met megapanelen onder "Orkesten en groepen" en "Vereniging", en laat de header dat menu gebruiken. Draai eerst Paginastructuur: het menu linkt naar die pagina\'s. Overschrijft een eerder geïnstalleerd hoofdmenu (de vorige versie blijft als revisie bewaard) en vervangt de navigatie in een aangepaste header. Vereist de plugin wp-soli-menu-blocks-plugin.', 'soli-gutenberg-theme' ); ?>
+				</p>
+				<form method="post">
+					<?php wp_nonce_field( 'soli_setup' ); ?>
+					<input type="hidden" name="soli_action" value="menu" />
+					<?php submit_button( __( 'Hoofdmenu installeren', 'soli-gutenberg-theme' ), 'secondary', 'submit', false ); ?>
+				</form>
+			</div>
+
+			<div class="card">
 				<h2><?php esc_html_e( 'Demo-inhoud', 'soli-gutenberg-theme' ); ?></h2>
 				<p>
 					<?php esc_html_e( 'Alleen voor ontwikkel- en testomgevingen: zet demofoto\'s op de groepspagina\'s en voegt de nieuwsberichten uit de mockup toe. Verwijdert ook het standaard "Hallo wereld!"-bericht van WordPress. Gebruik dit niet op de productiesite.', 'soli-gutenberg-theme' ); ?>
@@ -134,6 +148,18 @@ final class Setup_Screen {
 	 * @return void
 	 */
 	private static function render_report( array $report ): void {
+		if ( ! empty( $report['warnings'] ) ) :
+			?>
+			<div class="notice notice-warning">
+				<?php foreach ( $report['warnings'] as $warning ) : ?>
+					<p><?php echo esc_html( $warning ); ?></p>
+				<?php endforeach; ?>
+			</div>
+			<?php
+		endif;
+		if ( empty( $report['created'] ) && empty( $report['skipped'] ) ) {
+			return;
+		}
 		?>
 		<div class="notice notice-success">
 			<p>
