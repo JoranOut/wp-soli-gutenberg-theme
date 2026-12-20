@@ -29,6 +29,7 @@ final class CLI {
 	public static function register(): void {
 		\WP_CLI::add_command( 'soli init-pages', array( self::class, 'init_pages' ) );
 		\WP_CLI::add_command( 'soli seed-demo', array( self::class, 'seed_demo' ) );
+		\WP_CLI::add_command( 'soli init-menu', array( self::class, 'init_menu' ) );
 	}
 
 	/**
@@ -55,6 +56,27 @@ final class CLI {
 	 */
 	public static function seed_demo(): void {
 		self::report( Site_Initializer::seed_demo_content(), 'Demo-inhoud' );
+	}
+
+	/**
+	 * Create or overwrite the main menu with its mega panels. Needs
+	 * wp-soli-menu-blocks-plugin.
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp soli init-menu
+	 *
+	 * @return void
+	 */
+	public static function init_menu(): void {
+		$report = Main_Menu::install();
+		foreach ( $report['warnings'] as $warning ) {
+			\WP_CLI::warning( $warning );
+		}
+		if ( empty( $report['created'] ) ) {
+			\WP_CLI::error( 'Hoofdmenu niet geïnstalleerd.' );
+		}
+		self::report( $report, 'Hoofdmenu' );
 	}
 
 	/**
