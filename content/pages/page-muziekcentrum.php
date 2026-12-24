@@ -2,10 +2,12 @@
 /**
  * Muziekcentrumpagina
  *
- * Startinhoud voor de muziekcentrumpagina: het gebouw, adres, verhuur en routebeschrijving. Gebruik het paginacanvas-sjabloon.
+ * Startinhoud voor de muziekcentrumpagina: het gebouw, adres, verhuur met het reserveringsblok van wp-soli-event-plugin (rendert niets zonder die plugin) en routebeschrijving. Gebruik het paginacanvas-sjabloon.
  *
  * @package Soli_Gutenberg_Theme
  */
+
+use Soli\GutenbergTheme\Placeholder_Image;
 
 ?>
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
@@ -15,7 +17,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Het Soli Muziekcentrum is ons eigen verenigingsgebouw, direct naast station Driehuis. Alle repetities, lessen en veel concerten vinden hier plaats &mdash; en ook andere verenigingen maken er al jaren graag gebruik van.</p>
+	<p class="soli-page-lede">Het Soli Muziekcentrum is ons eigen verenigingsgebouw, direct naast station Driehuis. Alle repetities, lessen en veel concerten vinden hier plaats. Ook andere verenigingen maken er al jaren graag gebruik van.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -38,13 +40,27 @@
 
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:image {"sizeSlug":"large","className":"soli-card-media"} -->
-			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/group-bandstand.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Muzikanten van Soli voor het Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?>"/></figure>
+			<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media"} -->
+			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Muzikanten van Soli voor het Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"zaal-huren","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
+<section id="zaal-huren" class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
+	<!-- wp:heading -->
+	<h2 class="wp-block-heading"><?php esc_html_e( 'Zaal huren', 'soli-gutenberg-theme' ); ?></h2>
+	<!-- /wp:heading -->
+
+	<!-- wp:paragraph -->
+	<p><?php esc_html_e( 'Kies een of meer dagen en tijden, en zie meteen welke ruimtes dan al in gebruik zijn. Je aanvraag gaat per e-mail naar het muziekcentrum; we nemen daarna contact met je op.', 'soli-gutenberg-theme' ); ?></p>
+	<!-- /wp:paragraph -->
+
+	<!-- wp:soli/event-reservation-popup {"recipient":"muziekcentrum@soli.nl"} /-->
 </section>
 <!-- /wp:group -->
 
@@ -63,7 +79,7 @@
 			<p>Kerkpad 83<br>2071 CX Santpoort-Noord<br>(023) 537 90 25</p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-			<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Let op: dit is géén postadres. Post stuur je naar het secretariaat — zie de contactpagina.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Let op: dit is géén postadres. Post stuur je naar het secretariaat (zie de contactpagina).', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 			<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
 			<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Tip: Google Maps zet Soli niet altijd op de juiste plek. Gebruik voor de routeplanner eventueel Hagelingerweg 325; het gebouw ligt direct naast station Driehuis.', 'soli-gutenberg-theme' ); ?></p>
@@ -79,7 +95,7 @@
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Trein', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'stoptrein Amsterdam-Uitgeest (via Haarlem), uitstappen op station Driehuis — het gebouw ligt er direct naast', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'stoptrein Amsterdam-Uitgeest (via Haarlem), uitstappen op station Driehuis (het gebouw ligt er direct naast)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -121,7 +137,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Op de meeste avonden wordt er gerepeteerd — loop gerust binnen om de sfeer te proeven.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Bekijk de agenda →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Op de meeste avonden wordt er gerepeteerd. Loop gerust binnen om de sfeer te proeven.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Bekijk de agenda →', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

@@ -8,6 +8,8 @@
  */
 
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->

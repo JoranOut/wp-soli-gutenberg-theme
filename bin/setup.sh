@@ -23,7 +23,7 @@ setup_env() {
 	# Pages, hierarchy, templates, front page and posts page.
 	wp-env run "$env" -- wp soli init-pages
 
-	# Demo photos and the mockup news archive. Local only — the e2e suite
+	# Demo photos and the mockup news archive. Local only. The e2e suite
 	# asserts against this content, so it must run on the tests env too.
 	wp-env run "$env" -- wp soli seed-demo
 }

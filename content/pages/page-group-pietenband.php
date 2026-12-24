@@ -7,13 +7,17 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">De pietenband van Soli &mdash; een vijftiental enthousiaste muzikanten &mdash; luistert elk jaar met veel plezier sinterklaasintochten en -feesten op. In de omgeving is de band niet meer weg te denken.</p>
+		<p class="soli-page-lede">De pietenband van Soli, een vijftiental enthousiaste muzikanten, luistert elk jaar met veel plezier sinterklaasintochten en -feesten op. In de omgeving is de band niet meer weg te denken.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -24,8 +28,8 @@
 		<p>Het repertoire is breed: kinderen zingen mee met de gezellige, ouderwetse liedjes als &ldquo;Zie ginds komt de stoomboot&rdquo; en springen mee op nieuwere nummers als &ldquo;Sinterklaas wie kent hem niet&rdquo;.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/groepsfoto.jpg' ) ); ?>" alt="<?php esc_attr_e( 'De pietenband van Soli speelt tijdens een sinterklaasintocht', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'De pietenband tijdens een intocht.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'De pietenband van Soli speelt tijdens een sinterklaasintocht', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'De pietenband tijdens een intocht.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->

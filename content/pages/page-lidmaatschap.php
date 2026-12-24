@@ -15,7 +15,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Lid worden van Soli is zo geregeld: formulier invullen, instrument in bruikleen, en spelen maar. Op deze pagina vind je alles over aanmelden, contributie en wat je van ons &mdash; en wij van jou &mdash; mogen verwachten.</p>
+	<p class="soli-page-lede">Lid worden van Soli is zo geregeld: formulier invullen, instrument in bruikleen, en spelen maar. Op deze pagina vind je alles over aanmelden, contributie en wat je van ons (en wij van jou) mogen verwachten.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":{"left":"var:preset|spacing|30"}}}} -->
@@ -29,7 +29,7 @@
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Vul het aanmeldingsformulier in en stuur het naar de ledenadministratie. We kijken dan of je instrument beschikbaar is en of er plek is in een orkest — je bent definitief lid zodra beide geregeld zijn. Je krijgt een bevestiging per e-mail.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Vul het aanmeldingsformulier in en stuur het naar de ledenadministratie. We kijken dan of je instrument beschikbaar is en of er plek is in een orkest. Je bent definitief lid zodra beide geregeld zijn. Je krijgt een bevestiging per e-mail.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:list {"className":"soli-index-list"} -->
@@ -173,7 +173,7 @@
 	<!-- wp:list -->
 	<ul class="wp-block-list">
 		<!-- wp:list-item --><li>Meespelen in een van de samenspeelgroepen of orkesten zodra je niveau het toelaat, en de wekelijkse repetities en muzieklessen bezoeken.</li><!-- /wp:list-item -->
-		<!-- wp:list-item --><li>Meedoen aan acties, verenigingsactiviteiten en optredens — zoals de jaarlijkse hyacintenactie, sop- en klusdagen en marsoptredens.</li><!-- /wp:list-item -->
+		<!-- wp:list-item --><li>Meedoen aan acties, verenigingsactiviteiten en optredens, zoals de jaarlijkse hyacintenactie, sop- en klusdagen en marsoptredens.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Zorgdragen voor verenigingseigendommen: instrument, uniform en bladmuziek.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Akkoord gaan met publicatie van foto's die tijdens verenigingsactiviteiten worden gemaakt.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>De doelstellingen, het <a href="https://www.soli.nl/wp-content/uploads/Versie-1.3-Huishoudelijk-Reglement-12-6-2022.pdf">huishoudelijk reglement</a> en de <a href="<?php echo esc_url( home_url( '/vereniging/in-veilige-handen/' ) ); ?>">omgangsregels van In veilige handen</a> onderschrijven.</li><!-- /wp:list-item -->

@@ -7,7 +7,11 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -24,8 +28,8 @@
 		<p>Het Marsorkest heeft onlangs een doorstart gemaakt. Om de vier weken wordt er op woensdagavond hard geoefend op het lopen (de exercitie) en natuurlijk op de nummers zelf. Ook het marsboekje wordt stap voor stap vernieuwd. De groep bestaat uit enthousiaste leden van uiteenlopende leeftijden.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/marsorkest.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Het Marsorkest van Soli speelt tijdens een optocht op straat', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het Marsorkest onderweg.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Het Marsorkest van Soli speelt tijdens een optocht op straat', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het Marsorkest onderweg.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
@@ -92,7 +96,7 @@
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Het Marsorkest boeken voor een optocht, aubade of serenade? Mail ons — we nemen zo snel mogelijk contact op.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Het Marsorkest boeken voor een optocht, aubade of serenade? Mail ons, dan nemen we zo snel mogelijk contact op.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->

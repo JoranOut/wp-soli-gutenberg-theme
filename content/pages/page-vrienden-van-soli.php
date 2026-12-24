@@ -7,6 +7,8 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
@@ -39,7 +41,7 @@
 			<!-- /wp:list -->
 
 			<!-- wp:paragraph -->
-			<p>De jaarlijkse bijdrage is minimaal &euro; 15 &mdash; meer mag altijd. Je maakt de bijdrage over op IBAN NL45 RABO 0145 8564 96, t.n.v. Muziekvereniging Soli.</p>
+			<p>De jaarlijkse bijdrage is minimaal &euro; 15. Meer mag altijd. Je maakt de bijdrage over op IBAN NL45 RABO 0145 8564 96, t.n.v. Muziekvereniging Soli.</p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:buttons -->
@@ -54,8 +56,8 @@
 
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:image {"sizeSlug":"large","className":"soli-card-media"} -->
-			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepsfoto.jpg' ) ); ?>" alt="<?php esc_attr_e( 'De leden van Soli tijdens een concert voor hun vrienden en donateurs', 'soli-gutenberg-theme' ); ?>"/></figure>
+			<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media"} -->
+			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'De leden van Soli tijdens een concert voor hun vrienden en donateurs', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->
@@ -73,7 +75,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Steun Soli via de Vriendenloterij en maak zelf kans op mooie geldprijzen.', 'soli-gutenberg-theme' ); ?> <a href="https://bingonu.vriendenloterij.nl/speel-mee-em" rel="noopener"><?php esc_html_e( 'Speel mee via onze Vriendenloterij-pagina →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Steun Soli via de Vriendenloterij en maak zelf kans op mooie geldprijzen.', 'soli-gutenberg-theme' ); ?> <a href="https://www.vriendenloterij.nl/goede-doelen/clubs-verenigingen" rel="noopener"><?php esc_html_e( 'Meer over de VriendenLoterij →', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

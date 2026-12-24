@@ -7,7 +7,11 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -17,7 +21,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Sinds mei 2023 staat het orkest onder leiding van dirigent Rodney Calis. In een gemoedelijke sfeer breng je in de praktijk wat je tijdens de muziekles leert &mdash; bij een docent binnen of buiten Soli. We spelen van alles: van jazz tot filmmuziek, van mars tot folk en dansmuziek.</p>
+		<p>Sinds mei 2023 staat het orkest onder leiding van dirigent Rodney Calis. In een gemoedelijke sfeer breng je in de praktijk wat je tijdens de muziekles leert, bij een docent binnen of buiten Soli. We spelen van alles: van jazz tot filmmuziek, van mars tot folk en dansmuziek.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -25,11 +29,11 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Na het behalen van het B-diploma stromen de meeste leden door naar het harmonieorkest, het Klein Orkest of de slagwerkgroep. Al blijven veel muzikanten daarna nog een tijdje meespelen om de nieuwe leden op weg te helpen &mdash; zo werkt dat bij Soli.</p>
+		<p>Na het behalen van het B-diploma stromen de meeste leden door naar het harmonieorkest, het Klein Orkest of de slagwerkgroep. Al blijven veel muzikanten daarna nog een tijdje meespelen om de nieuwe leden op weg te helpen. Zo werkt dat bij Soli.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/groepsfoto.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Het opleidingsorkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het opleidingsorkest: jong en oud spelen samen.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Het opleidingsorkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het opleidingsorkest: jong en oud spelen samen.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 	</div>
 	<!-- /wp:column -->

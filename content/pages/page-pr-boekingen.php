@@ -31,7 +31,7 @@
 	<!-- /wp:paragraph -->
 
 	<!-- wp:paragraph -->
-	<p>Afhankelijk van de gelegenheid bekijken we de mogelijkheden: soms een selectie instrumentalisten, soms het orkest in volle bezetting. Het Marsorkest &mdash; slagwerk, TwirlTeam en blazers samen &mdash; verzorgt een fantastisch marsoptreden, en ook kleinere gelegenheden luisteren we graag muzikaal op.</p>
+	<p>Afhankelijk van de gelegenheid bekijken we de mogelijkheden: soms een selectie instrumentalisten, soms het orkest in volle bezetting. Het Marsorkest (slagwerk, TwirlTeam en blazers samen) verzorgt een fantastisch marsoptreden, en ook kleinere gelegenheden luisteren we graag muzikaal op.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
@@ -69,7 +69,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph -->
-	<p>Voor contacten met de pers en andere externe partijen is bestuurslid Bernadette Duineveld het aanspreekpunt. De PR-commissie schrijft daarnaast persberichten, fotografeert en verzorgt de berichtgeving op de website.</p>
+	<p>Voor contacten met de pers en andere externe partijen is Bernadette Duineveld het aanspreekpunt. De PR-commissie schrijft daarnaast persberichten, fotografeert en verzorgt de berichtgeving op de website.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:paragraph -->

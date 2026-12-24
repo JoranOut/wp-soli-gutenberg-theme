@@ -7,13 +7,18 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">In de opstapklas speel je je allereerste noten meteen samen met anderen. Want een instrument leren bespelen is leuk, maar samenspelen &mdash; dat vindt iedereen het leukste wat er is.</p>
+		<p class="soli-page-lede">In de opstapklas speel je je allereerste noten meteen samen met anderen. Want een instrument leren bespelen is leuk, maar samenspelen vindt iedereen het leukste wat er is.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -24,12 +29,14 @@
 		<p>Wat langer achter elkaar blazen is best vermoeiend. Daarom wisselen we het spelen af met andere muzikale activiteiten. Na een jaar schuift iedereen door naar het volgende orkest: de samenspelklas.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/trumpet-kids.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Kinderen van de opstapklas spelen samen tijdens een repetitie', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Samenspelen vanaf je allereerste noten.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Kinderen van de opstapklas spelen samen tijdens een repetitie', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Samenspelen vanaf je allereerste noten.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
-		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
-		<div class="wp-block-group is-style-soli-card has-paper-background-color has-background" style="margin-top:var(--wp--preset--spacing--50)">
+		<?php echo Dino_Image::band( array( 'dwarsfluit', 'klarinet', 'saxofoon-geel', 'trompet' ), true ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
+
+		<!-- wp:group {"className":"is-style-soli-kids","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|70"}}}} -->
+		<div class="wp-block-group is-style-soli-kids has-paper-background-color has-background" style="margin-top:var(--wp--preset--spacing--70)">
 			<!-- wp:paragraph {"className":"soli-eyebrow"} -->
 			<p class="soli-eyebrow"><?php esc_html_e( 'Meedoen?', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->

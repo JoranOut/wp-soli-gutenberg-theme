@@ -154,7 +154,7 @@ test.describe( 'News masonry + load-more', () => {
 			new Set( expected.slice( 0, 3 ) )
 		);
 
-		// Batch 2 — appended into the same document, not a full-page replace.
+		// Batch 2: appended into the same document, not a full-page replace.
 		await button.click();
 		await expect( cards ).toHaveCount( 6 );
 		expect( new Set( await titles( page ) ) ).toEqual(
@@ -171,7 +171,7 @@ test.describe( 'News masonry + load-more', () => {
 		// brought only fresh posts, so the offset arithmetic behind an offset
 		// query never re-served a card. (Note: WordPress 7.0 computes that offset
 		// the same way soli_gutenberg_theme_fix_query_offset() does, so the theme
-		// filter is currently redundant — this asserts the resulting behaviour,
+		// filter is currently redundant; this asserts the resulting behaviour,
 		// not the filter.)
 		expect( final ).toHaveLength( expected.length );
 		expect( new Set( final ) ).toEqual( new Set( expected ) );

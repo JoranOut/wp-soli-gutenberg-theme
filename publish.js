@@ -15,6 +15,7 @@ const REQUIRED = [
     'assets',
     'build/blocks-manifest.php',
     'build/blocks',
+    'build/formats',
     'includes',
     'parts',
     'patterns',

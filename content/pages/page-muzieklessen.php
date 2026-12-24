@@ -7,6 +7,8 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+
 ?>
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
@@ -15,7 +17,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Of je nu klarinet, trompet of saxofoon wilt spelen: muziekles bij Soli is leuk, leerzaam &eacute;n betaalbaar. Vanaf 9 jaar kun je les nemen op allerlei blaas- en slaginstrumenten, en onze professionele docenten stomen je klaar voor de landelijk erkende HaFaBra-diploma's.</p>
+	<p class="soli-page-lede">Of je nu klarinet, trompet of saxofoon wilt spelen: bij Soli vind je een docent die bij je past. Vanaf 9 jaar kun je les nemen op allerlei blaas- en slaginstrumenten, en je docent stoomt je klaar voor de landelijk erkende HaFaBra-diploma's.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:group {"align":"wide","layout":{"type":"grid","minimumColumnWidth":"14rem"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"}}} -->
@@ -30,7 +32,7 @@
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
 			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Lessen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '34 lessen per jaar, professionele docenten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'aantal en lengte spreek je af met je docent', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
@@ -44,9 +46,43 @@
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
 			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Kosten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'vanaf € 31,25 per maand (voor leden)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'tarief van je docent, leden uit Velsen krijgen tot € 150 subsidie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
+<section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
+	<!-- wp:group {"className":"is-style-soli-kids","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
+	<div class="wp-block-group is-style-soli-kids has-paper-background-color has-background">
+		<!-- wp:paragraph {"className":"soli-eyebrow"} -->
+		<p class="soli-eyebrow"><?php esc_html_e( 'Kies je instrument', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:heading {"style":{"typography":{"fontSize":"26px"}}} -->
+		<h2 class="wp-block-heading" style="font-size:26px"><?php esc_html_e( 'Welke dino ben jij?', 'soli-gutenberg-theme' ); ?></h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph {"fontSize":"small"} -->
+		<p class="has-small-font-size"><?php esc_html_e( 'Op al deze instrumenten en meer kun je bij Soli les nemen. Twijfel je nog? Kom eens luisteren bij een repetitie, dan hoor je ze allemaal van dichtbij.', 'soli-gutenberg-theme' ); ?> <?php esc_html_e( 'Of klik op een dino: dan zie je een filmpje over dat instrument.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+
+<?php
+	// Mostly "De Instrumenten Uit Het Orkest" (Orkest van het Oosten); saxofoon (Kubus Lelystad) and euphonium (Philharmonia) come from elsewhere. Slagwerk gets the pauken.
+	$soli_ml_videos = array(
+		'dwarsfluit'    => 'https://www.youtube.com/watch?v=xNCbEYVU2S4',
+		'klarinet'      => 'https://www.youtube.com/watch?v=YcLpSkeEf0k',
+		'saxofoon-geel' => 'https://www.youtube.com/watch?v=Nf45zp_5N1E',
+		'trompet'       => 'https://www.youtube.com/watch?v=7KOn122QEqc',
+		'trombone'      => 'https://www.youtube.com/watch?v=As2UCik45wM',
+		'euphonium'     => 'https://www.youtube.com/watch?v=l5aomOpZoaU',
+		'trom'          => 'https://www.youtube.com/watch?v=dibpYXxNsXs',
+	);
+	echo Dino_Image::band( array( 'dwarsfluit', 'klarinet', 'saxofoon-geel', 'trompet', 'trombone', 'euphonium', 'trom' ), true, '40', $soli_ml_videos ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside.
+?>
 	</div>
 	<!-- /wp:group -->
 </section>
@@ -59,7 +95,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph -->
-	<p>Les nemen is bij Soli nooit een solo-avontuur: als leerling stroom je snel door naar een van de startorkesten &mdash; de <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/opstapklas/' ) ); ?>">opstapklas</a> voor de jeugd of de <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/volwassenen-opstapklas/' ) ); ?>">volwassenen opstapklas</a> (18+). Voor deelname aan de orkesten betaal je in de regel niets extra.</p>
+	<p>Les nemen is bij Soli nooit een solo-avontuur: als leerling stroom je snel door naar een van de startorkesten: de <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/opstapklas/' ) ); ?>">opstapklas</a> voor de jeugd of de <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/volwassenen-opstapklas/' ) ); ?>">volwassenen opstapklas</a> (18+). Voor deelname aan de orkesten betaal je in de regel niets extra.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -71,13 +107,13 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph -->
-	<p>De kosten hangen af van het tarief van de docent en het aantal lessen. Reken op jaarbasis op circa &euro; 525: 34 lessen van 20 minuten tegen een tarief van ongeveer &euro; 45 per uur. Voor volwassenen (21+) komt daar btw bij.</p>
+	<p>Je docent bepaalt de prijs, en samen spreek je af hoeveel lessen je neemt en hoe lang ze duren. Vraag de docent dus vooraf wat het kost. Voor volwassenen (21+) komt er btw bij.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:list -->
 	<ul class="wp-block-list">
 		<!-- wp:list-item --><li>Soli-leden uit Velsen kunnen gebruikmaken van een gemeentelijke subsidie van maximaal &euro; 150.</li><!-- /wp:list-item -->
-		<!-- wp:list-item --><li>Voor muzieklessen is een Soli-lidmaatschap verplicht (vanaf &euro; 12,50 per maand — zie <a href="<?php echo esc_url( home_url( '/vereniging/lidmaatschap/' ) ); ?>">lidmaatschap</a>).</li><!-- /wp:list-item -->
+		<!-- wp:list-item --><li>Voor muzieklessen is een Soli-lidmaatschap verplicht (vanaf &euro; 12,50 per maand, zie <a href="<?php echo esc_url( home_url( '/vereniging/lidmaatschap/' ) ); ?>">lidmaatschap</a>).</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Je schrijft je zelf in bij een HaFaBra-muziekdocent en betaalt de lessen rechtstreeks aan de docent.</li><!-- /wp:list-item -->
 	</ul>
 	<!-- /wp:list -->

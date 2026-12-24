@@ -2,7 +2,7 @@ const { test, expect } = require( './fixtures' );
 
 /**
  * Data-driven content blocks that render purely from attributes:
- * soli/concert-details, soli/flyer-callout, soli/program-list — plus the
+ * soli/concert-details, soli/flyer-callout, soli/program-list, plus the
  * adjacency-driven soli/post-nav on the single template.
  *
  * Each test publishes its own holder page through the `content` fixture, which
@@ -98,7 +98,7 @@ test.describe( 'Soli content blocks', () => {
 	} ) => {
 		// Adjacency is date-ordered over every post on the site and cannot be
 		// scoped to a category, so the three posts must be consecutive in time
-		// with nothing between them — hence a publish window reserved for this
+		// with nothing between them, hence a publish window reserved for this
 		// test (see uniqueWindow in tests/e2e/fixtures.js).
 		const label = content.uniqueSlug( 'postnav' );
 		const window = content.uniqueWindow();

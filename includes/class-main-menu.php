@@ -29,7 +29,7 @@ final class Main_Menu {
 	 */
 	public static function structure(): array {
 		$footer_links = array(
-			array( 'custom' => '/vereniging/#lid-worden', 'label' => 'Lid worden?' ),
+			array( 'custom' => '/word-lid/', 'label' => 'Lid worden?' ),
 			array( 'path' => 'contact' ),
 			array( 'custom' => '/?s=', 'label' => 'Zoeken' ),
 		);
@@ -59,7 +59,7 @@ final class Main_Menu {
 					'card'    => 'vereniging',
 					'columns' => array(
 						array( 'Leden & lessen' => array( 'muzieklessen', 'muziek-op-schoot', 'lidmaatschap', 'instrumenten', 'jat' ) ),
-						array( 'Vereniging' => array( 'bestuur', 'muziekcentrum', 'eregalerij', 'vrienden-van-soli', 'pr-en-boekingen', 'overig/project-meer-muziek-in-de-klas' ) ),
+						array( 'Vereniging' => array( '/vereniging', 'bestuur', 'muziekcentrum', 'eregalerij', 'vrienden-van-soli', 'pr-en-boekingen', 'overig/project-meer-muziek-in-de-klas' ) ),
 						array( 'In veilige handen' => array( 'in-veilige-handen/algemeen', 'in-veilige-handen/omgangsregels', 'in-veilige-handen/informatie', 'in-veilige-handen/meldprotocol', '/privacy' ) ),
 					),
 					'links'   => $footer_links,
@@ -179,7 +179,7 @@ final class Main_Menu {
 		$markup .= '<!-- wp:navigation-link ' . self::json(
 			array(
 				'label'     => 'Word lid',
-				'url'       => home_url( '/vereniging/#lid-worden' ),
+				'url'       => home_url( '/word-lid/' ),
 				'kind'      => 'custom',
 				'className' => 'soli-mobile-cta',
 			)

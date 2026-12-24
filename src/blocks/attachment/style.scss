@@ -1,0 +1,101 @@
+/* soli/attachment: file card with type icon or thumbnail, title, facts, download button. */
+.wp-block-soli-attachment.soli-attachment {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px 18px;
+	align-items: center;
+	max-width: 680px;
+	margin-block: 2rem;
+	padding: 20px 22px;
+	background: var(--wp--preset--color--paper, #f5efe6);
+	border-radius: 14px;
+	box-shadow: 0 10px 30px -18px rgba(26, 26, 46, 0.35);
+
+	&.alignwide {
+		max-width: var(--wp--style--global--wide-size, 1100px);
+	}
+
+	.soli-attachment__icon {
+		position: relative;
+		display: grid;
+		flex: none;
+		place-items: end center;
+		width: 44px;
+		height: 54px;
+		padding-bottom: 7px;
+		box-sizing: border-box;
+		background: #fff;
+		border: 1.5px solid var(--wp--preset--color--maroon, #7a1f2b);
+		border-radius: 4px 12px 4px 4px;
+
+		&::after {
+			content: "";
+			position: absolute;
+			top: -1.5px;
+			right: -1.5px;
+			width: 12px;
+			height: 12px;
+			background: var(--wp--preset--color--sand, #e8dcc6);
+			border-bottom: 1.5px solid var(--wp--preset--color--maroon, #7a1f2b);
+			border-left: 1.5px solid var(--wp--preset--color--maroon, #7a1f2b);
+			border-radius: 0 10px 0 3px;
+		}
+
+		b {
+			padding: 3px 5px;
+			font: 700 10px/1 var(--wp--preset--font-family--sans, sans-serif);
+			letter-spacing: 0.08em;
+			color: #fff;
+			background: var(--wp--preset--color--maroon, #7a1f2b);
+			border-radius: 2px;
+		}
+	}
+
+	.soli-attachment__thumb {
+		flex: none;
+		width: 56px;
+		height: 56px;
+		object-fit: cover;
+		border-radius: 8px;
+		box-shadow: 0 0 0 1px var(--wp--preset--color--line, #e6e2da);
+	}
+
+	.soli-attachment__body {
+		display: flex;
+		flex: 1 1 220px;
+		flex-direction: column;
+		gap: 4px;
+		min-width: 0;
+	}
+
+	.soli-attachment__label {
+		font: 600 11px/1 var(--wp--preset--font-family--sans, sans-serif);
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: var(--wp--preset--color--maroon, #7a1f2b);
+	}
+
+	.soli-attachment__title {
+		font-family: var(--wp--preset--font-family--display, serif);
+		font-size: 21px;
+		font-weight: 600;
+		line-height: 1.2;
+		color: var(--wp--preset--color--ink, #1a1a2e);
+		overflow-wrap: anywhere;
+	}
+
+	.soli-attachment__meta {
+		font: 500 12px/1.4 var(--wp--preset--font-family--sans, sans-serif);
+		letter-spacing: 0.04em;
+		color: var(--wp--preset--color--muted, #5a5a5e);
+	}
+
+	.soli-attachment__button {
+		flex: none;
+		display: inline-flex;
+		gap: 8px;
+		align-items: center;
+		white-space: nowrap;
+		text-decoration: none;
+	}
+}

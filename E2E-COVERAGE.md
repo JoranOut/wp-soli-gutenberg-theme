@@ -35,7 +35,7 @@ Legend: ✅ covered · ⛔ not e2e-suitable
 | `register_blocks` | blocks registered from manifest | all block specs render dynamic output | ✅ |
 | `register_block_styles` | outline-maroon, gold-cta, soli-card, soli-panel, soli-placeholder, soli-quote | `editor.spec.js` | ✅ |
 | `register_pattern_category` | `soli` category (patterns registered under it) | `patterns.spec.js` | ✅ |
-| `github_updater` | admin-only external update check | external HTTP to GitHub — not e2e-suitable | ⛔ |
+| `github_updater` | admin-only external update check | external HTTP to GitHub, not e2e-suitable | ⛔ |
 
 ## Special queries
 
@@ -50,21 +50,22 @@ Legend: ✅ covered · ⛔ not e2e-suitable
 
 ## Spec files
 
-- `theme-active.spec.js` — smoke, design tokens, header/footer (pre-existing)
-- `blocks.spec.js` — group-card, group-slider (pre-existing)
-- `patterns.spec.js` — front page, orkesten, pattern + category registration (pre-existing)
-- `content-blocks.spec.js` — concert-details, flyer-callout, program-list, post-nav (NEW)
-- `masonry.spec.js` — masonry packing, responsive column counts, load-more batching (NEW)
-- `mobile.spec.js` — at 390px: navigation overlay opens/closes with the pages and the
+- `theme-active.spec.js`: smoke, design tokens, header/footer (pre-existing)
+- `blocks.spec.js`: group-card, group-slider (pre-existing)
+- `patterns.spec.js`: front page, orkesten, pattern + category registration (pre-existing)
+- `content-blocks.spec.js`: concert-details, flyer-callout, program-list, post-nav (NEW)
+- `masonry.spec.js`: masonry packing, responsive column counts, load-more batching (NEW)
+- `mobile.spec.js` (at 390px): navigation overlay opens/closes with the pages and the
   "Word lid" link, standalone CTA hidden, hero columns stacked, and no horizontal scroll
   on any front-end route; plus the desktop counterpart of the header swap at 1280px.
   Runs twice: in the `chromium` project and in `mobile-safari` (iPhone 17 profile on
   WebKit, with taps instead of clicks; Escape and the desktop check are skipped there) (NEW)
-- `queries.spec.js` — feature, category archive, search (NEW)
-- `editor.spec.js` — paper canvas, 736px width (both post-scoped), block styles (NEW)
-- `interactions.spec.js` — soli-notes click burst (NEW)
-- `php-errors.spec.js` — every front-end route (front page, posts page, single, search, 404) resolves its template + header/footer parts and renders with no PHP warning/notice/deprecation, plus a guard asserting `WP_DEBUG` is really on in the tests env (NEW)
-- `debug-mode.spec.js` — reads `WP_DEBUG` and `WP_DEBUG_DISPLAY` off the Site Health
+- `queries.spec.js`: feature, category archive, search (NEW)
+- `word-lid.spec.js`: the Word lid page's three chooser tiles point at sections that exist, a mouse click anywhere on a tile follows its link, fees/steps/FAQ are present, and the header button leads to `/word-lid/` (NEW)
+- `editor.spec.js`: paper canvas, 736px width (both post-scoped), block styles (NEW)
+- `interactions.spec.js`: soli-notes click burst (NEW)
+- `php-errors.spec.js`: every front-end route (front page, posts page, single, search, 404) resolves its template + header/footer parts and renders with no PHP warning/notice/deprecation, plus a guard asserting `WP_DEBUG` is really on in the tests env (NEW)
+- `debug-mode.spec.js`: reads `WP_DEBUG` and `WP_DEBUG_DISPLAY` off the Site Health
   Info tab and fails unless both report enabled, so the diagnostics assertions above
   cannot go vacuous when wp-env's tests-env defaults win over the root-level config (NEW)
 
@@ -85,7 +86,7 @@ Legend: ✅ covered · ⛔ not e2e-suitable
      second test from the same file re-runs `beforeAll` while the module-level
      ID array still holds the previous group's deleted IDs. `afterAll` then
      DELETEd a stale ID, hit `rest_post_invalid_id`, threw, and abandoned the
-     rest of the cleanup — leaking content from run to run.
+     rest of the cleanup, leaking content from run to run.
   2. Specs posted fixed titles and let WordPress derive the slug.
      `wp_unique_post_slug()` is not race-safe, so concurrent inserts of the same
      title can be handed the *same* slug; two workers then resolved one URL and

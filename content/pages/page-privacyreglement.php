@@ -56,7 +56,7 @@
 
 	<!-- wp:list -->
 	<ul class="wp-block-list">
-		<!-- wp:list-item --><li>Activiteiten die, gelet op de doelstelling van de vereniging, gebruikelijk zijn — zoals inschrijving voor het lidmaatschap;</li><!-- /wp:list-item -->
+		<!-- wp:list-item --><li>Activiteiten die, gelet op de doelstelling van de vereniging, gebruikelijk zijn, zoals inschrijving voor het lidmaatschap;</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Betrokkenen voorzien van de juiste contactinformatie bij deelname aan activiteiten binnen de vereniging;</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Het berekenen, vastleggen en innen van contributies, donaties, bijdragen van de Vrienden van Soli en sponsorbijdragen, en andere activiteiten van intern beheer;</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li>Het verzenden van informatie over Soli-activiteiten en daarmee samenhangende PR-activiteiten, bijvoorbeeld nieuwsbrieven en bevestigingen bij inschrijving;</li><!-- /wp:list-item -->
@@ -117,7 +117,7 @@
 		<!-- wp:list-item --><li><strong>Recht op informatie:</strong> vragen of uw persoonsgegevens worden verwerkt.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li><strong>Inzagerecht:</strong> controleren of, en op welke manier, uw gegevens worden verwerkt.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li><strong>Correctierecht:</strong> onjuiste gegevens laten corrigeren.</li><!-- /wp:list-item -->
-		<!-- wp:list-item --><li><strong>Recht van verzet:</strong> vragen om uw gegevens niet meer te gebruiken — daarmee vervalt het lidmaatschap.</li><!-- /wp:list-item -->
+		<!-- wp:list-item --><li><strong>Recht van verzet:</strong> vragen om uw gegevens niet meer te gebruiken. Daarmee vervalt het lidmaatschap.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li><strong>Recht om vergeten te worden:</strong> gegevens laten verwijderen waar de verwerking op toestemming berust.</li><!-- /wp:list-item -->
 		<!-- wp:list-item --><li><strong>Recht op bezwaar:</strong> bezwaar maken tegen de verwerking; de vereniging voldoet hieraan, tenzij er gerechtvaardigde gronden voor de verwerking zijn.</li><!-- /wp:list-item -->
 	</ul>

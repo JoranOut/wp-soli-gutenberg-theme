@@ -7,7 +7,11 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -21,15 +25,15 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De muziekstijl en de relatief kleine omvang lenen zich prima voor optredens op braderie&euml;n, dorpsfeesten en in caf&eacute;s &mdash; het Klein Orkest staat garant voor een spetterend optreden.</p>
+		<p>De muziekstijl en de relatief kleine omvang lenen zich prima voor optredens op braderie&euml;n, dorpsfeesten en in caf&eacute;s. Het Klein Orkest staat garant voor een spetterend optreden.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
 		<p>Het orkest speelt in harmoniebezetting: hout- en koperblazers en slagwerk. Het instapniveau is het B-diploma; leerlingen stromen vanuit het opleidingsorkest door naar het Klein Orkest.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/groepsfoto.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Het Klein Orkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het Klein Orkest: swingend en afwisselend.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Het Klein Orkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het Klein Orkest: swingend en afwisselend.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->

@@ -15,11 +15,11 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Het bestuur van Soli bestaat uit minimaal zes leden, benoemd door de jaarlijkse ledenvergadering. De meesten spelen zelf mee in een van de orkesten &mdash; besturen doe je bij Soli met een instrument onder handbereik.</p>
+	<p class="soli-page-lede">Het bestuur van Soli bestaat uit minimaal zes leden, benoemd door de jaarlijkse ledenvergadering. De meesten spelen zelf mee in een van de orkesten: besturen doe je bij Soli met een instrument onder handbereik.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:paragraph {"textColor":"muted"} -->
-	<p class="has-muted-color has-text-color">Elk bestuurslid wordt voor drie jaar benoemd en kan daarna worden herbenoemd. Om de continu&iuml;teit te bewaken geldt een vast schema van aftreden, waarbij de leden van het Dagelijks Bestuur nooit tegelijk aftreden. De statuten staan toe dat maximaal twee externe, niet-spelende leden worden benoemd. Elk bestuurslid is bovendien commissaris van minimaal &eacute;&eacute;n geleding &mdash; van Harmonie tot Slagwerkgroep &mdash; en contactpersoon voor een van de vele commissies. Het Algemeen Bestuur vergadert maandelijks, op de tweede woensdag.</p>
+	<p class="has-muted-color has-text-color">Elk bestuurslid wordt voor drie jaar benoemd en kan daarna worden herbenoemd. Om de continu&iuml;teit te bewaken geldt een vast schema van aftreden, waarbij de leden van het Dagelijks Bestuur nooit tegelijk aftreden. De statuten staan toe dat maximaal twee externe, niet-spelende leden worden benoemd. Elk bestuurslid is bovendien commissaris van minimaal &eacute;&eacute;n geleding (van Harmonie tot Slagwerkgroep) en contactpersoon voor een van de vele commissies. Het Algemeen Bestuur vergadert maandelijks, op de tweede woensdag.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -48,7 +48,7 @@
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Secretariaat', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Katja Warns<br><a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Suzanne Mulder &amp; Katja Warns<br><a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
@@ -97,10 +97,6 @@
 					<!-- /wp:group -->
 				</div>
 				<!-- /wp:group -->
-
-				<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-				<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Samenstelling sinds de ledenvergadering van 12 mei 2023.', 'soli-gutenberg-theme' ); ?></p>
-				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -119,7 +115,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Het bestuur zoekt nog één of meer vrijwilligers die als algemeen bestuurslid willen toetreden. Inhoud en tijdsbesteding zijn bespreekbaar — het bestuur vergadert één keer per maand.', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl"><?php esc_html_e( 'Mail het secretariaat →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Het bestuur zoekt nog één of meer vrijwilligers die als algemeen bestuurslid willen toetreden. Inhoud en tijdsbesteding zijn bespreekbaar. Het bestuur vergadert één keer per maand.', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl"><?php esc_html_e( 'Mail het secretariaat →', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

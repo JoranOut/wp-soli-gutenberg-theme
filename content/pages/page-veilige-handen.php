@@ -15,7 +15,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Iedereen moet zich bij Soli prettig en veilig kunnen voelen: leden, vrijwilligers, medewerkers en bezoekers. Sinds eind 2013 zorgt een werkgroep &mdash; opgericht vanuit de Algemene Ledenvergadering &mdash; ervoor dat je bij Soli in veilige handen bent.</p>
+	<p class="soli-page-lede">Iedereen moet zich bij Soli prettig en veilig kunnen voelen: leden, vrijwilligers, medewerkers en bezoekers. Sinds eind 2013 zorgt een werkgroep, opgericht vanuit de Algemene Ledenvergadering, ervoor dat je bij Soli in veilige handen bent.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
@@ -25,8 +25,20 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Is er iets dat je in vertrouwen wilt delen, of wil je gewoon even praten? Onze vertrouwenspersonen Cees Meinhardt, Annemieke Wieleman en Rian Schelvis zijn er voor je:', 'soli-gutenberg-theme' ); ?> <a href="mailto:vertrouwenspersoon@soli.nl">vertrouwenspersoon@soli.nl</a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Is er iets dat je in vertrouwen wilt delen, of wil je gewoon even praten? Onze vertrouwenspersonen Rian Schelvis en Annemieke Wieleman zijn er voor je:', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
+
+		<!-- wp:soli/members-only -->
+		<!-- wp:paragraph {"fontSize":"small"} -->
+		<p class="has-small-font-size"><a href="mailto:rianschelvis@gmail.com">rianschelvis@gmail.com</a><br><a href="mailto:awieleman@gmail.com">awieleman@gmail.com</a></p>
+		<!-- /wp:paragraph -->
+		<!-- /wp:soli/members-only -->
+
+		<!-- wp:soli/members-only {"mode":"guests"} -->
+		<!-- wp:paragraph {"fontSize":"small"} -->
+		<p class="has-small-font-size"><a href="{login_url}"><?php esc_html_e( 'Log in op Mijn Soli', 'soli-gutenberg-theme' ); ?></a> <?php esc_html_e( 'om de vertrouwenspersonen te mailen.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+		<!-- /wp:soli/members-only -->
 	</div>
 	<!-- /wp:group -->
 </section>
@@ -43,7 +55,7 @@
 	<!-- /wp:paragraph -->
 
 	<!-- wp:paragraph -->
-	<p>Sinds 2015 ondertekenen alle vrijwilligers en vaste medewerkers &mdash; instructeurs en dirigenten &mdash; deze gedragscode. Grensoverschrijdend gedrag valt er niet volledig mee te voorkomen, maar het geeft ons een gemeenschappelijk kader om elkaar aan te spreken op ongewenste zaken. Bij een veroordeling door een externe tuchtcommissie volgt bovendien registratie, zodat ook andere verenigingen kennis kunnen nemen van iemands verleden. Met het tekenen van de gedragscode geef je het bestuur tegelijk toestemming om een Verklaring Omtrent Gedrag (VOG) voor je aan te vragen bij Justis.</p>
+	<p>Sinds 2015 ondertekenen alle vrijwilligers en vaste medewerkers (instructeurs en dirigenten) deze gedragscode. Grensoverschrijdend gedrag valt er niet volledig mee te voorkomen, maar het geeft ons een gemeenschappelijk kader om elkaar aan te spreken op ongewenste zaken. Bij een veroordeling door een externe tuchtcommissie volgt bovendien registratie, zodat ook andere verenigingen kennis kunnen nemen van iemands verleden. Met het tekenen van de gedragscode geef je het bestuur tegelijk toestemming om een Verklaring Omtrent Gedrag (VOG) voor je aan te vragen bij Justis.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -55,7 +67,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"textColor":"muted"} -->
-	<p class="has-muted-color has-text-color">Iedereen die Soli bezoekt onderschrijft de doelstellingen en het huishoudelijk reglement en houdt zich aan deze omgangsregels. Wie dat doet, is van harte welkom. Prettig en veilig samen muziek maken kan alleen als je elkaar in je waarde laat en met respect behandelt: alle vormen van ongelijkwaardige behandeling — pesten, machtsmisbruik, discriminerende, racistische, seksistische of (seksueel) intimiderende gedragingen of opmerkingen — vinden wij ontoelaatbaar.</p>
+	<p class="has-muted-color has-text-color">Iedereen die Soli bezoekt onderschrijft de doelstellingen en het huishoudelijk reglement en houdt zich aan deze omgangsregels. Wie dat doet, is van harte welkom. Prettig en veilig samen muziek maken kan alleen als je elkaar in je waarde laat en met respect behandelt: alle vormen van ongelijkwaardige behandeling vinden wij ontoelaatbaar: pesten, machtsmisbruik, discriminerende, racistische, seksistische of (seksueel) intimiderende gedragingen of opmerkingen.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":{"left":"var:preset|spacing|60"}}}} -->
@@ -68,7 +80,7 @@
 				<!-- wp:list-item --><li>Ik houd rekening met de grenzen die de ander aangeeft.</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Ik val de ander niet lastig en berokken de ander geen schade.</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Ik maak op geen enkele wijze misbruik van mijn machtspositie.</li><!-- /wp:list-item -->
-				<!-- wp:list-item --><li>Ik scheld niet en maak geen gemene grappen of opmerkingen over anderen — ook niet via sociale media.</li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li>Ik scheld niet en maak geen gemene grappen of opmerkingen over anderen, ook niet via sociale media.</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Ik negeer de ander niet en doe niet mee aan pesten, uitlachen of roddelen.</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Ik vecht niet, gebruik geen geweld, bedreig de ander niet en neem geen wapens mee.</li><!-- /wp:list-item -->
 			</ul>
@@ -93,7 +105,7 @@
 	<!-- /wp:columns -->
 
 	<!-- wp:paragraph {"textColor":"muted","fontSize":"small","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
-	<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Niet alles wat anderen kan kwetsen is in regels te vangen — dat iets hier niet genoemd wordt, betekent niet dat het wél toelaatbaar is.', 'soli-gutenberg-theme' ); ?></p>
+	<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Niet alles wat anderen kan kwetsen is in regels te vangen. Dat iets hier niet genoemd wordt, betekent niet dat het wél toelaatbaar is.', 'soli-gutenberg-theme' ); ?></p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -128,7 +140,13 @@
 			<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"22px"}}} --><h3 class="wp-block-heading" style="font-size:22px"><?php esc_html_e( 'Vertrouwenspersonen', 'soli-gutenberg-theme' ); ?></h3><!-- /wp:heading -->
 			<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 			<div class="wp-block-group soli-fact">
-				<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Cees Meinhardt<br>Annemieke Wieleman<br>Rian Schelvis<br><a href="mailto:vertrouwenspersoon@soli.nl">vertrouwenspersoon@soli.nl</a></p><!-- /wp:paragraph -->
+				<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Rian Schelvis<br>Annemieke Wieleman</p><!-- /wp:paragraph -->
+				<!-- wp:soli/members-only -->
+				<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="mailto:rianschelvis@gmail.com">rianschelvis@gmail.com</a><br><a href="mailto:awieleman@gmail.com">awieleman@gmail.com</a></p><!-- /wp:paragraph -->
+				<!-- /wp:soli/members-only -->
+				<!-- wp:soli/members-only {"mode":"guests"} -->
+				<!-- wp:paragraph {"className":"soli-fact-note"} --><p class="soli-fact-note"><a href="{login_url}"><?php esc_html_e( 'Log in op Mijn Soli', 'soli-gutenberg-theme' ); ?></a> <?php esc_html_e( 'om de vertrouwenspersonen te mailen.', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+				<!-- /wp:soli/members-only -->
 			</div>
 			<!-- /wp:group -->
 			<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->

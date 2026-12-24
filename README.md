@@ -16,7 +16,7 @@
 ~Current Version: 0.1.0~
 -->
 
-Block theme (Full Site Editing) for [soli.nl](https://soli.nl) — Muziekvereniging Soli, Driehuis, sinds 1909.
+Block theme (Full Site Editing) for [soli.nl](https://soli.nl): Muziekvereniging Soli, Driehuis, sinds 1909.
 
 ## What this theme provides
 
@@ -24,8 +24,8 @@ Block theme (Full Site Editing) for [soli.nl](https://soli.nl) — Muziekverenig
 - **Templates**: front page, news index (`home`), single post, archive, generic page, and a custom **Groepspagina** template for orchestra/group detail pages.
 - **Patterns** (category *Soli*): full-page starter patterns for Home, Orkesten en groepen, group detail, Vereniging, Agenda and Mijn Soli, plus section patterns (hero, news, CTA, group cards).
 - **Custom blocks** (bundled, built from `src/blocks/` to `build/`):
-  - `soli/group-card` — card bound to a selected page (featured image, title, excerpt, rehearsal-time pill).
-  - `soli/group-slider` — animated group carousel (Interactivity API).
+  - `soli/group-card`: card bound to a selected page (featured image, title, excerpt, rehearsal-time pill).
+  - `soli/group-slider`: animated group carousel (Interactivity API).
 
 ## Out of scope (placeholders)
 

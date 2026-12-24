@@ -7,21 +7,25 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Tijdens de kerstdagen is Soli overal te vinden. De hele vereniging komt in feeststemming &mdash; en dat hoor je.</p>
+		<p class="soli-page-lede">Tijdens de kerstdagen is Soli overal te vinden. De hele vereniging komt in feeststemming, en dat hoor je.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
 		<p>Op kerstavond spelen twee gelegenheidsorkesten van Soli op verschillende plekken, de harmonie speelt geregeld in Heliomare, en de Funband heeft een eigen kerstrepertoire. Voor de opluistering van een kerstfeest of gewoon wat extra kerstsfeer helpt Soli graag.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/kerst.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Een kerstensemble van Soli speelt in kerstsfeer', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Soli in kerstsfeer.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Een kerstensemble van Soli speelt in kerstsfeer', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Soli in kerstsfeer.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 	</div>
 	<!-- /wp:column -->

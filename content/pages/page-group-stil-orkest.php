@@ -8,6 +8,8 @@
  */
 
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -22,9 +24,9 @@
 
 		<!-- wp:list -->
 		<ul class="wp-block-list">
-			<!-- wp:list-item --><li><strong>S</strong>til orkest &mdash; er wordt geen enkele noot gespeeld.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>L</strong>udiek &mdash; in complete marsorkest-outfit en gepresenteerd als echte oude bejaarden zaaien de heren verwarring, en het uitblijven van muziek zorgt gegarandeerd voor een glimlach bij het publiek.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>I</strong>nnovatief &mdash; met een kleine bezetting van vijf tot zeven muzikanten cre&euml;ert het orkest in een theaterachtige setting aandacht, voor de vereniging &eacute;n voor opdrachtgevers.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>S</strong>til orkest: er wordt geen enkele noot gespeeld.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>L</strong>udiek: in complete marsorkest-outfit en gepresenteerd als echte oude bejaarden zaaien de heren verwarring, en het uitblijven van muziek zorgt gegarandeerd voor een glimlach bij het publiek.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>I</strong>nnovatief: met een kleine bezetting van vijf tot zeven muzikanten cre&euml;ert het orkest in een theaterachtige setting aandacht, voor de vereniging &eacute;n voor opdrachtgevers.</li><!-- /wp:list-item -->
 		</ul>
 		<!-- /wp:list -->
 

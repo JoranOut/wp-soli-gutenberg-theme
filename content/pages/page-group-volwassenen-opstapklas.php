@@ -7,13 +7,17 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Altijd al een instrument willen leren spelen? Bij Soli begin je gewoon &mdash; hoe oud je ook bent. In de volwassenen opstapklas maak je vanaf je eerste lessen al samen muziek.</p>
+		<p class="soli-page-lede">Altijd al een instrument willen leren spelen? Bij Soli begin je gewoon, hoe oud je ook bent. In de volwassenen opstapklas maak je vanaf je eerste lessen al samen muziek.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -21,11 +25,11 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Heb je het A-diploma gehaald, dan stroom je door naar het opleidingsorkest &mdash; waar jong en oud samen spelen.</p>
+		<p>Heb je het A-diploma gehaald, dan stroom je door naar het opleidingsorkest, waar jong en oud samen spelen.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/volwassenen.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Volwassen beginners spelen samen koperinstrumenten tijdens een workshop', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'Beginnen kan altijd.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Volwassen beginners spelen samen koperinstrumenten tijdens een workshop', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Beginnen kan altijd.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->

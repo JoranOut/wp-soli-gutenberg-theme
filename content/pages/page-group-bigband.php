@@ -7,6 +7,8 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 $soli_bb_cta = array(
 	'buttonText'  => __( 'Kom eens langs →', 'soli-gutenberg-theme' ),
 	'dialogTitle' => __( 'Meespelen met de bigband', 'soli-gutenberg-theme' ),
@@ -18,6 +20,8 @@ $soli_bb_cta = array(
 	),
 );
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:group {"tagName":"section","anchor":"bigband-video","align":"full","className":"soli-video-stage","backgroundColor":"ink","textColor":"cream","layout":{"type":"constrained"}} -->
 <section id="bigband-video" class="wp-block-group alignfull soli-video-stage has-cream-color has-ink-background-color has-text-color has-background">
 	<!-- wp:columns {"verticalAlignment":"bottom","className":"soli-video-stage-head"} -->
@@ -178,10 +182,10 @@ https://www.youtube.com/watch?v=BNz8ttRs9Gw
 </section>
 <!-- /wp:group -->
 
-<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/bigband.jpg' ) ); ?>","dimRatio":0,"isUserOverlayColor":true,"minHeight":520,"align":"full","className":"soli-promo-band","layout":{"type":"constrained"}} -->
+<!-- wp:cover {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"url":"<?php echo esc_url( Placeholder_Image::src( 'full' ) ); ?>","dimRatio":0,"isUserOverlayColor":true,"minHeight":520,"align":"full","className":"soli-promo-band","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull soli-promo-band" style="min-height:520px">
 	<span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span>
-	<img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/bigband.jpg' ) ); ?>" data-object-fit="cover"/>
+	<img class="wp-block-cover__image-background <?php echo esc_attr( Placeholder_Image::image_class() ); ?>" alt="" src="<?php echo esc_url( Placeholder_Image::src( 'full' ) ); ?>" data-object-fit="cover"/>
 	<div class="wp-block-cover__inner-container">
 		<!-- wp:group {"className":"soli-promo-inner","layout":{"type":"default"}} -->
 		<div class="wp-block-group soli-promo-inner">

@@ -7,25 +7,32 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">De blokfluitklas is de eerste stap de muziek in. Kinderen leren er blokfluit spelen en noten lezen &mdash; en vooral: hoe leuk het is om samen muziek te maken.</p>
+		<p class="soli-page-lede">De blokfluitklas is de eerste stap de muziek in. Kinderen leren er blokfluit spelen en noten lezen. En vooral: hoe leuk het is om samen muziek te maken.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
 		<p>Onderweg maken ze ook kennis met de andere instrumenten die Soli in huis heeft. Zo ontdekt je kind vanzelf wat het na de blokfluit het liefst wil spelen: een trompet, een klarinet, slagwerk?</p>
 		<!-- /wp:paragraph -->
 
+		<?php echo Dino_Image::band( array( 'trompet', 'klarinet', 'trom' ), false, '40' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
+
 		<!-- wp:paragraph -->
 		<p>De lessen worden gegeven door Helen van Wolferen, op donderdag van 18.00 tot 18.30 uur in het Soli Muziekcentrum. De cursus start op 2 oktober 2025 en loopt door tot 22 januari 2026; in de herfst- en kerstvakantie is er geen les.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/blokfluit.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Kinderen van de blokfluitklas tijdens de les', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'De blokfluitklas: de eerste noten, samen.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Kinderen van de blokfluitklas tijdens de les', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'De blokfluitklas: de eerste noten, samen.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 	</div>
 	<!-- /wp:column -->
@@ -66,7 +73,7 @@
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Kosten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '€ 90,00 — inclusief blokfluit en muziek', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '€ 90,00 (inclusief blokfluit en muziek)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>

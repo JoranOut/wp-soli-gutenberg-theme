@@ -7,6 +7,9 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
@@ -15,7 +18,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Het JAT &mdash; voluit het Jeugd Activiteiten Team &mdash; is de jeugdcommissie van Soli. Zij organiseren voor de jeugdleden precies die dingen die helemaal niets met repeteren te maken hebben.</p>
+	<p class="soli-page-lede">Het JAT (voluit het Jeugd Activiteiten Team) is de jeugdcommissie van Soli. Zij organiseren voor de jeugdleden precies die dingen die helemaal niets met repeteren te maken hebben.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -44,13 +47,17 @@
 			<!-- wp:paragraph -->
 			<p><?php esc_html_e( 'Meer weten over wat er aankomt? Houd de aankondigingen in het Solicentrum goed in de gaten.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
+
+			<?php echo Dino_Image::band( array( 'trompet', 'saxofoon-geel', 'trom' ), false, '40' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
 		</div>
 		<!-- /wp:column -->
 
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:image {"sizeSlug":"large","className":"soli-card-media"} -->
-			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/trumpet-kids.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Jeugdleden van Soli hebben plezier tijdens een JAT-activiteit', 'soli-gutenberg-theme' ); ?>"/></figure>
+			<?php echo Dino_Image::block( 'twirl', '', 'soli-dino-perch' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
+
+			<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media"} -->
+			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Jeugdleden van Soli hebben plezier tijdens een JAT-activiteit', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->

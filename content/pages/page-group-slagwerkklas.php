@@ -7,7 +7,12 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -17,22 +22,24 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De opleiding verzorgen we in eigen huis. Beginners spelen onder leiding van Wendy Palomeque op maandagavond in het Soli Muziekcentrum, en &eacute;&eacute;n keer per week spelen we samen. Zijn de eerste stappen gezet, dan promoveer je naar de tweede groep &mdash; die af en toe zelfs al meedoet met optredens van de slagwerkgroep.</p>
+		<p>De opleiding verzorgen we in eigen huis. Beginners spelen onder leiding van Wendy Palomeque op maandagavond in het Soli Muziekcentrum, en &eacute;&eacute;n keer per week spelen we samen. Zijn de eerste stappen gezet, dan promoveer je naar de tweede groep, die af en toe zelfs al meedoet met optredens van de slagwerkgroep.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/groepen/slagwerkklas.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Leerlingen van de slagwerkklas achter hun instrumenten', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'De slagwerkklas aan het werk.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Leerlingen van de slagwerkklas achter hun instrumenten', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'De slagwerkklas aan het werk.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
-		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
-		<div class="wp-block-group is-style-soli-card has-paper-background-color has-background" style="margin-top:var(--wp--preset--spacing--50)">
+		<!-- wp:group {"className":"is-style-soli-kids","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|70"}}}} -->
+		<div class="wp-block-group is-style-soli-kids has-paper-background-color has-background" style="margin-top:var(--wp--preset--spacing--70)">
 			<!-- wp:paragraph {"className":"soli-eyebrow"} -->
 			<p class="soli-eyebrow"><?php esc_html_e( 'Meedoen?', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'Kom eens kijken op maandagavond. Meespelen mag meteen — trommels genoeg.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'Kom eens kijken op maandagavond. Meespelen mag meteen: trommels genoeg.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
+
+			<?php echo Dino_Image::block( 'trom', '', 'soli-dino-peek' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
 		</div>
 		<!-- /wp:group -->
 	</div>

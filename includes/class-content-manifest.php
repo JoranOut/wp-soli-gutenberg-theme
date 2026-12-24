@@ -3,8 +3,8 @@
  * The site's content manifest: which pages, groups and demo posts exist.
  *
  * Single source of truth for both the wp-admin setup screen and bin/setup.sh
- * (which calls into Site_Initializer via `wp eval`). Data only — no side
- * effects — so it stays cheap to load on every request.
+ * (which calls into Site_Initializer via `wp eval`). Data only, no side
+ * effects, so it stays cheap to load on every request.
  *
  * One-off page bodies live in content/pages/, not patterns/: they are rendered
  * once into the page they create, so they never show up in the inserter.
@@ -61,8 +61,9 @@ final class Content_Manifest {
 	 *
 	 * Order matters: a page listed as another page's `parent` must come first,
 	 * and the group pages must exist before `home` because the home slider bakes
-	 * in literal page IDs. Keys: slug, title, parent (slug or ''), template, and
-	 * either content (inline markup) or file (a file in content/pages/).
+	 * in literal page IDs. Keys: slug, title, parent (key or ''), template, and
+	 * either content (inline markup) or file (a file in content/pages/). key
+	 * defaults to the slug and only differs where two pages share a slug.
 	 * after_groups delays rendering the file until the group pages exist,
 	 * because the overview looks them up by slug.
 	 *
@@ -95,11 +96,12 @@ final class Content_Manifest {
 				'file'     => 'page-vereniging',
 			),
 			array(
-				'slug'     => 'mijn-pagina',
-				'title'    => 'Mijn Soli',
-				'parent'   => '',
-				'template' => 'page-canvas',
-				'file'     => 'page-mijn-pagina',
+				'slug'         => 'mijn-pagina',
+				'title'        => 'Mijn Soli',
+				'parent'       => '',
+				'template'     => 'page-canvas',
+				'file'         => 'page-mijn-pagina',
+				'members_only' => true,
 			),
 			array(
 				'slug'         => 'orkesten-en-groepen',
@@ -124,18 +126,18 @@ final class Content_Manifest {
 				'file'     => 'page-privacyreglement',
 			),
 			array(
-				'slug'     => 'lessen',
-				'title'    => 'Muzieklessen',
-				'parent'   => '',
-				'template' => '',
-				'content'  => self::stub( 'Bij Soli volg je muziekles op elk niveau: van blokfluitklas en opstapklas tot een volwaardige HaFaBra-opleiding met professionele docenten. Bekijk alle opleidingsgroepen bij <a href="/orkesten-en-groepen/">Orkesten en groepen</a>.' ),
-			),
-			array(
 				'slug'     => 'steun',
 				'title'    => 'Steun Soli',
 				'parent'   => '',
-				'template' => '',
-				'content'  => self::stub( 'Soli draait op leden, vrijwilligers en vrienden. Steun de vereniging als <a href="/vereniging/vrienden-van-soli/">Vriend van Soli</a> of met een gift.' ),
+				'template' => 'page-canvas',
+				'file'     => 'page-steun',
+			),
+			array(
+				'slug'     => 'word-lid',
+				'title'    => 'Word lid',
+				'parent'   => '',
+				'template' => 'page-canvas',
+				'file'     => 'page-word-lid',
 			),
 			array(
 				'slug'     => 'bestuur',
@@ -221,6 +223,120 @@ final class Content_Manifest {
 				'template' => 'page-canvas',
 				'file'     => 'page-gezocht',
 			),
+			// Taken over from soli.nl, restyled in the theme's idiom.
+			array(
+				'slug'     => 'orkesten',
+				'title'    => 'Orkesten',
+				'parent'   => 'orkesten-en-groepen',
+				'template' => 'page-canvas',
+				'file'     => 'page-groepen-orkesten',
+			),
+			array(
+				'slug'     => 'ensembles',
+				'title'    => 'Ensembles',
+				'parent'   => 'orkesten-en-groepen',
+				'template' => 'page-canvas',
+				'file'     => 'page-groepen-ensembles',
+			),
+			array(
+				'slug'     => 'opleidingsgroepen-2',
+				'title'    => 'Opleidingsgroepen',
+				'parent'   => 'orkesten-en-groepen',
+				'template' => 'page-canvas',
+				'file'     => 'page-groepen-opleidingsgroepen',
+			),
+			array(
+				'key'      => 'groepen-overig',
+				'slug'     => 'overig',
+				'title'    => 'Overig',
+				'parent'   => 'orkesten-en-groepen',
+				'template' => 'page-canvas',
+				'file'     => 'page-groepen-overig',
+			),
+			array(
+				'slug'     => 'young-soli',
+				'title'    => 'Young Soli',
+				'parent'   => 'groepen-overig',
+				'template' => 'page-canvas',
+				'file'     => 'page-young-soli',
+			),
+			array(
+				'slug'     => 'leden',
+				'title'    => 'Leden',
+				'parent'   => 'vereniging',
+				'template' => 'page-canvas',
+				'file'     => 'page-leden',
+			),
+			array(
+				'key'      => 'vereniging-overig',
+				'slug'     => 'overig',
+				'title'    => 'Overig',
+				'parent'   => 'vereniging',
+				'template' => 'page-canvas',
+				'file'     => 'page-vereniging-overig',
+			),
+			array(
+				'slug'     => 'project-meer-muziek-in-de-klas',
+				'title'    => 'Project \'Meer Muziek in de klas\'',
+				'parent'   => 'vereniging-overig',
+				'template' => 'page-canvas',
+				'file'     => 'page-meer-muziek-in-de-klas',
+			),
+			array(
+				'slug'     => 'automatische-incasso',
+				'title'    => 'Automatische incasso',
+				'parent'   => 'lidmaatschap',
+				'template' => 'page-canvas',
+				'file'     => 'page-automatische-incasso',
+			),
+			array(
+				'slug'     => 'algemeen',
+				'title'    => 'Algemeen',
+				'parent'   => 'in-veilige-handen',
+				'template' => 'page-canvas',
+				'file'     => 'page-veilige-handen-algemeen',
+			),
+			array(
+				'slug'     => 'informatie',
+				'title'    => 'Informatie',
+				'parent'   => 'in-veilige-handen',
+				'template' => 'page-canvas',
+				'file'     => 'page-veilige-handen-informatie',
+			),
+			array(
+				'slug'     => 'meldprotocol',
+				'title'    => 'Meldprotocol',
+				'parent'   => 'in-veilige-handen',
+				'template' => 'page-canvas',
+				'file'     => 'page-veilige-handen-meldprotocol',
+			),
+			array(
+				'slug'     => 'omgangsregels',
+				'title'    => 'Omgangsregels',
+				'parent'   => 'in-veilige-handen',
+				'template' => 'page-canvas',
+				'file'     => 'page-veilige-handen-omgangsregels',
+			),
+		);
+	}
+
+	/**
+	 * Real news posts taken over from soli.nl, created by init-pages.
+	 *
+	 * Unlike news_posts() these are not demo content, so they belong on a real
+	 * site. Keys: slug, title, date, excerpt, file (in content/pages/).
+	 *
+	 * @return array<int, array<string, string>> Post definitions.
+	 */
+	public static function posts(): array {
+		return array(
+			array(
+				'slug'    => 'op-weg-naar-het-concours-2020',
+				'title'   => 'Op weg naar het concours 2020',
+				'date'    => '2020-03-14 13:28:33',
+				'excerpt' => 'Op zaterdag 28 november 2020 doet het harmonieorkest mee aan het concours in Zutphen. In deze eerste aflevering bespreken we de werken die we die dag spelen.',
+				'file'    => 'post-concours-2020',
+			),
 		);
 	}
 
@@ -267,6 +383,7 @@ final class Content_Manifest {
 				'title'     => 'Oud Goud',
 				'rehearsal' => 'wo (oneven weken) · 11:00',
 				'image'     => 'groepen/oud-goud.jpg',
+				'excerpt'   => 'Ontspannen musiceren voor senioren: de Kennemer Harmoniekapel speelt al sinds 1980.',
 			),
 			array(
 				'slug'      => 'funband',

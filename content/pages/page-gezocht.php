@@ -15,7 +15,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Zoals elke grote vereniging is Soli altijd op zoek naar verse krachten &mdash; vrijwilligers, bestuursleden &eacute;n muzikanten. Dit zijn op dit moment onze grootste vraagstukken.</p>
+	<p class="soli-page-lede">Zoals elke grote vereniging is Soli altijd op zoek naar verse krachten: vrijwilligers, bestuursleden &eacute;n muzikanten. Hieronder lees je waar je kunt instappen.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -47,57 +47,43 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"textColor":"muted"} -->
-	<p class="has-muted-color has-text-color">We zoeken altijd muzikanten die onze passie voor muziek delen. Bij deze groepen is op dit moment extra plek:</p>
+	<p class="has-muted-color has-text-color"><?php esc_html_e( 'Soli heeft veel leden, maar ook veel orkesten en groepen. Daarom zoeken we altijd muzikanten. Elk orkest en elke groep kan je goed gebruiken, of je nu net begint of je instrument na jaren weer oppakt.', 'soli-gutenberg-theme' ); ?></p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:group {"align":"wide","layout":{"type":"grid","minimumColumnWidth":"18rem"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"}}} -->
 	<div class="wp-block-group alignwide" style="margin-top:var(--wp--preset--spacing--40)">
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Harmonieorkest', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/harmonie-orkest/' ) ); ?>"><?php esc_html_e( 'trombone, hoorn en trompet →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Orkesten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/orkesten/' ) ); ?>"><?php esc_html_e( 'Harmonie, Klein Orkest, Bigband, Oud Goud en Slagwerkgroep →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Klein Orkest', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/klein-orkest/' ) ); ?>"><?php esc_html_e( 'klarinet en hoorn →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Ensembles', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/ensembles/' ) ); ?>"><?php esc_html_e( 'Marsorkest, Funband, Stil Orkest en meer →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Bigband', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/bigband/' ) ); ?>"><?php esc_html_e( '1e trompet en trombone →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Opleidingsgroepen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/opleidingsgroepen-2/' ) ); ?>"><?php esc_html_e( 'Opleidingsorkest, samenspelklas en meer →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
 		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Oud Goud', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/oud-goud/' ) ); ?>"><?php esc_html_e( 'hoorn, hobo, sax, trompet, slagwerk →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
-		</div>
-		<!-- /wp:group -->
-
-		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
-		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Marsorkest', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/marsorkest/' ) ); ?>"><?php esc_html_e( 'kopersectie →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
-		</div>
-		<!-- /wp:group -->
-
-		<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
-		<div class="wp-block-group is-style-soli-panel">
-			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Slagwerkgroep', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/slagwerkgroep/' ) ); ?>"><?php esc_html_e( 'iedereen vanaf groep 5 →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Overig', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/overig/' ) ); ?>"><?php esc_html_e( 'TwirlTeam en andere groepen →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
 
 	<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
-	<p style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Onzeker welk orkest het beste bij je past? Ons secretariaat denkt graag mee:', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p>
+	<p style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Op elke groepspagina staat wanneer en waar de groep repeteert. Kom gerust een keer meespelen. Twijfel je welke groep bij je past? Ons secretariaat denkt graag mee:', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a>. <?php esc_html_e( 'De contactpersoon van elke groep vind je op de', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'contactpagina', 'soli-gutenberg-theme' ); ?></a>.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

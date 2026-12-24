@@ -7,6 +7,8 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 // Resolves a group page by slug at render time so the overview shows real,
 // linked cards wherever the pages exist; without a match the card is emitted
 // empty and the editor's page picker takes over (visitors see nothing).
@@ -22,10 +24,10 @@ $soli_group_card = static function ( $slug, $rehearsal ) {
 	printf( '<!-- wp:soli/group-card %s /-->', wp_json_encode( $soli_card_attrs ) );
 };
 ?>
-<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/harmonie-concours.jpg' ) ); ?>","dimRatio":60,"overlayColor":"maroon-dark","isUserOverlayColor":true,"minHeight":360,"align":"full","layout":{"type":"constrained"}} -->
+<!-- wp:cover {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"url":"<?php echo esc_url( Placeholder_Image::src( 'full' ) ); ?>","dimRatio":60,"overlayColor":"maroon-dark","isUserOverlayColor":true,"minHeight":360,"align":"full","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull" style="min-height:360px">
 	<span aria-hidden="true" class="wp-block-cover__background has-maroon-dark-background-color has-background-dim-60 has-background-dim"></span>
-	<img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/harmonie-concours.jpg' ) ); ?>" data-object-fit="cover"/>
+	<img class="wp-block-cover__image-background <?php echo esc_attr( Placeholder_Image::image_class() ); ?>" alt="" src="<?php echo esc_url( Placeholder_Image::src( 'full' ) ); ?>" data-object-fit="cover"/>
 	<div class="wp-block-cover__inner-container">
 		<!-- wp:heading {"level":1,"fontSize":"huge","textColor":"white"} -->
 		<h1 class="wp-block-heading has-white-color has-text-color has-huge-font-size">Orkesten en groepen</h1>

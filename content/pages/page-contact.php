@@ -15,7 +15,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Bij Soli kom je zelden bij de verkeerde uit &mdash; we helpen je graag verder. Weet je niet zeker wie je moet hebben? Mail het secretariaat, dan komt je vraag vanzelf op de goede plek.</p>
+	<p class="soli-page-lede">Bij Soli kom je zelden bij de verkeerde uit. We helpen je graag verder. Weet je niet zeker wie je moet hebben? Mail het secretariaat, dan komt je vraag vanzelf op de goede plek.</p>
 	<!-- /wp:paragraph -->
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":{"left":"var:preset|spacing|30"}}}} -->
@@ -31,7 +31,8 @@
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Secretariaat', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Katja Warns<br><a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a><br>+31 6 53 12 56 46</p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Suzanne Mulder &amp; Katja Warns<br><a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a><br>+31 6 53 12 56 46<br><br><strong>Postadres</strong></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">De Ruyterstraat 130<br>1971 BK IJmuiden</p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 			</div>
@@ -108,14 +109,20 @@
 				<!-- /wp:group -->
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
-					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Ledenadministratie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Mariëtte de Vries · <a href="mailto:ledenadministratie@soli.nl">ledenadministratie@soli.nl</a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Secretariaat', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Suzanne Mulder &amp; Katja Warns · <a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
-					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'PR', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Bernadette Duineveld · <a href="mailto:pr@soli.nl">pr@soli.nl</a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Opleidingen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Marian Miessen · <a href="mailto:opleidingen@soli.nl">opleidingen@soli.nl</a></p><!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
+				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
+				<div class="wp-block-group soli-fact">
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Algemeen bestuursleden', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Helen van Wolferen &amp; Annelies Kamerling</p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 			</div>
@@ -143,7 +150,7 @@
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Opleidingsorkest', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Helma Sintenie · <a href="mailto:opleidingsorkest@soli.nl">opleidingsorkest@soli.nl</a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Heleen van Kan · <a href="mailto:opleidingsorkest@soli.nl">opleidingsorkest@soli.nl</a></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -204,6 +211,18 @@
 			<div class="wp-block-group soli-fact-list">
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Ledenadministratie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Mariëtte de Vries · <a href="mailto:ledenadministratie@soli.nl">ledenadministratie@soli.nl</a></p><!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
+				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
+				<div class="wp-block-group soli-fact">
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'PR', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Bernadette Duineveld · <a href="mailto:pr@soli.nl">pr@soli.nl</a></p><!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
+				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
+				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Instrumenten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">a.i. Peter Oudendijk · <a href="mailto:instrumenten@soli.nl">instrumenten@soli.nl</a></p><!-- /wp:paragraph -->
 				</div>
@@ -223,7 +242,13 @@
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Vertrouwenspersonen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Cees Meinhardt, Annemieke Wieleman &amp; Rian Schelvis<br><a href="mailto:vertrouwenspersoon@soli.nl">vertrouwenspersoon@soli.nl</a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Rian Schelvis &amp; Annemieke Wieleman</p><!-- /wp:paragraph -->
+					<!-- wp:soli/members-only -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="mailto:rianschelvis@gmail.com">rianschelvis@gmail.com</a><br><a href="mailto:awieleman@gmail.com">awieleman@gmail.com</a></p><!-- /wp:paragraph -->
+					<!-- /wp:soli/members-only -->
+					<!-- wp:soli/members-only {"mode":"guests"} -->
+					<!-- wp:paragraph {"className":"soli-fact-note"} --><p class="soli-fact-note"><a href="{login_url}"><?php esc_html_e( 'Log in op Mijn Soli', 'soli-gutenberg-theme' ); ?></a> <?php esc_html_e( 'om de vertrouwenspersonen te mailen.', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- /wp:soli/members-only -->
 				</div>
 				<!-- /wp:group -->
 			</div>
@@ -272,7 +297,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Stuur je vraag naar het secretariaat — dan zorgt Katja dat hij bij de juiste persoon terechtkomt.', 'soli-gutenberg-theme' ); ?></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Stuur je vraag naar het secretariaat, dan zorgt Katja dat hij bij de juiste persoon terechtkomt.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 <?php

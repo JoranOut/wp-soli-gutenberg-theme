@@ -7,7 +7,12 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
+<!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
+
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide">
 	<!-- wp:column {"className":"soli-fb-main"} -->
@@ -17,7 +22,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De samenspelklas staat onder leiding van dirigent Helen van Wolferen. Je zit hier in het traject naar het HaFaBra A-diploma: een landelijk erkend diploma met theorie en praktijk. Gemiddeld doen leerlingen daar twee tot drie jaar over &mdash; het hangt af van je instrument, je talent en je inzet. Heb je het A-diploma binnen, dan stroom je aan het begin van het nieuwe cursusjaar door naar het opleidingsorkest.</p>
+		<p>De samenspelklas staat onder leiding van dirigent Helen van Wolferen. Je zit hier in het traject naar het HaFaBra A-diploma: een landelijk erkend diploma met theorie en praktijk. Gemiddeld doen leerlingen daar twee tot drie jaar over. Dat hangt af van je instrument, je talent en je inzet. Heb je het A-diploma binnen, dan stroom je aan het begin van het nieuwe cursusjaar door naar het opleidingsorkest.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -25,11 +30,13 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Alle blaas- en slagwerkinstrumenten zijn welkom. Kom gerust eens kijken op donderdagavond &mdash; samenspelen is niet alleen heel leuk, je leert er ook nog eens veel van.</p>
+		<p>Alle blaas- en slagwerkinstrumenten zijn welkom. Kom gerust eens kijken op donderdagavond. Samenspelen is niet alleen heel leuk, je leert er ook nog eens veel van.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:image {"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/trumpet-kids.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Leerlingen van de samenspelklas repeteren samen in het Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?>"/><figcaption class="wp-element-caption"><?php esc_html_e( 'De samenspelklas: op weg naar het A-diploma.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<?php echo Dino_Image::band( array( 'saxofoon-oranje', 'euphonium', 'trombone', 'trom' ), false, '40' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
+
+		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Leerlingen van de samenspelklas repeteren samen in het Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'De samenspelklas: op weg naar het A-diploma.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 	</div>
 	<!-- /wp:column -->

@@ -15,7 +15,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Bij Soli krijg je een instrument in bruikleen &mdash; zonder hoge aanschafkosten dus. Daar willen we met z'n allen zo lang mogelijk plezier van hebben, dus: wees er zuinig op.</p>
+	<p class="soli-page-lede">Bij Soli krijg je een instrument in bruikleen, zonder hoge aanschafkosten dus. Daar willen we met z'n allen zo lang mogelijk plezier van hebben, dus: wees er zuinig op.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

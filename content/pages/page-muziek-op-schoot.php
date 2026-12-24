@@ -7,6 +7,8 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Dino_Image;
+
 ?>
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
@@ -15,7 +17,7 @@
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->
-	<p class="soli-page-lede">Voor kleine kinderen zijn zingen en dansen pure levensvreugde &mdash; en prachtig om te zien. Bij Muziek op Schoot deel je dat plezier met je (klein)kind, onder leiding van een gediplomeerd docente.</p>
+	<p class="soli-page-lede">Voor kleine kinderen zijn zingen en dansen pure levensvreugde, en prachtig om te zien. Bij Muziek op Schoot deel je dat plezier met je (klein)kind, onder leiding van een gediplomeerd docente.</p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->
@@ -31,17 +33,19 @@
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph -->
-			<p>In elke les staan liedjes centraal die aansluiten bij wat je kindje al kan. We werken veel met tastbare materialen &mdash; ballen, doeken, lintjes, blokken, schoenen, hoeden &mdash; en zingen liedjes voor beweging (kruipen, lopen, fietsen) en voor dagelijkse dingen als tandenpoetsen. Aan het eind van elke les spelen we op een echt instrumentje: het ene keer fluitjes of sambaballen, de andere keer trommels, xylofoontjes of bellenkransen.</p>
+			<p>In elke les staan liedjes centraal die aansluiten bij wat je kindje al kan. We werken veel met tastbare materialen (ballen, doeken, lintjes, blokken, schoenen, hoeden) en zingen liedjes voor beweging (kruipen, lopen, fietsen) en voor dagelijkse dingen als tandenpoetsen. Aan het eind van elke les spelen we op een echt instrumentje: het ene keer fluitjes of sambaballen, de andere keer trommels, xylofoontjes of bellenkransen.</p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph -->
-			<p>Naast bekende liedjes leer je samen veel nieuwe. Zo werk je spelenderwijs aan de taalontwikkeling, het gehoor en de motoriek van je kind &mdash; en heb je als (groot)ouder meteen contact met andere (groot)ouders. Maar het belangrijkste blijft het lijntje dat ontstaat tussen jou en je kind op het moment dat het begint te zingen. De sfeer? Voor de kinderen is het &eacute;&eacute;n groot feest.</p>
+			<p>Naast bekende liedjes leer je samen veel nieuwe. Zo werk je spelenderwijs aan de taalontwikkeling, het gehoor en de motoriek van je kind, en heb je als (groot)ouder meteen contact met andere (groot)ouders. Maar het belangrijkste blijft het lijntje dat ontstaat tussen jou en je kind op het moment dat het begint te zingen. De sfeer? Voor de kinderen is het &eacute;&eacute;n groot feest.</p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
+			<?php echo Dino_Image::block( 'dwarsfluit', '', 'soli-dino-perch' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
+
 			<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group is-style-soli-panel">
 				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"22px"}}} -->

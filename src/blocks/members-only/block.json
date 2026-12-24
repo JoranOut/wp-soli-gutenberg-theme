@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "soli/members-only",
+	"version": "0.1.0",
+	"title": "Alleen voor leden",
+	"category": "design",
+	"icon": "lock",
+	"description": "Toont de onderliggende blokken alleen aan ingelogde leden, of juist alleen aan bezoekers die niet zijn ingelogd. Verborgen inhoud komt niet in de HTML. In de bezoekersstand wordt {login_url} vervangen door de inloglink.",
+	"keywords": [ "leden", "ingelogd", "login", "verbergen", "members" ],
+	"textdomain": "soli-gutenberg-theme",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"mode": {
+			"type": "string",
+			"enum": [ "members", "guests" ],
+			"default": "members"
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

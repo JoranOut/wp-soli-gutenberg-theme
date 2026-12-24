@@ -1,5 +1,5 @@
 /**
- * Soli — playful musical-note click burst.
+ * Soli: playful musical-note click burst.
  *
  * Port of the static mockup's agenda-notes.js: every click anywhere on the page
  * bursts 4–6 musical notes that float up and fade. Colors use the theme palette
