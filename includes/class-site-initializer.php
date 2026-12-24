@@ -4,6 +4,9 @@
  *
  * Idempotent throughout: every page and post is matched by slug first, so
  * re-running only fills gaps and never duplicates or overwrites edited content.
+ * Overwriting is a separate, explicit run (see init_pages()): it rewrites the
+ * existing post in place, so IDs, children and menu links survive and the
+ * replaced content stays behind as a revision.
  *
  * Capability checks live in the caller (Setup_Screen), not here, so the same
  * code path is reusable from WP-CLI where there is no current user.
@@ -24,34 +27,140 @@ defined( 'ABSPATH' ) || exit;
 final class Site_Initializer {
 
 	/**
-	 * Create the page structure: pages, hierarchy, templates, front/posts page.
+	 * Keys to overwrite in the current run, true for every changed item.
 	 *
-	 * Deliberately excludes demo photos and news posts — this runs on real sites.
+	 * @var bool|string[]
+	 */
+	private static $overwrite = array();
+
+	/**
+	 * Whether the current run only compares and writes nothing.
+	 *
+	 * @var bool
+	 */
+	private static $dry_run = false;
+
+	/**
+	 * Items whose stored version differs from the theme, key => post ID.
+	 *
+	 * @var array<string, int>
+	 */
+	private static $changed = array();
+
+	/**
+	 * Items overwritten in the current run.
+	 *
+	 * @var string[]
+	 */
+	private static $overwritten = array();
+
+	/**
+	 * Create the page structure: pages, hierarchy, templates, front/posts/privacy
+	 * page, plus the real news posts from Content_Manifest::posts().
+	 *
+	 * Deliberately excludes demo photos and demo news: this runs on real sites.
+	 *
+	 * @param bool|string[] $overwrite Keys (as changed_items() returns them) whose
+	 *                                 existing page or post gets the theme version,
+	 *                                 true for every changed one.
+	 * @return array{created: string[], skipped: string[], overwritten: string[]} Report.
+	 */
+	public static function init_pages( $overwrite = array() ): array {
+		self::$overwrite   = $overwrite;
+		self::$overwritten = array();
+
+		try {
+			$report = self::run();
+		} finally {
+			self::$overwrite = array();
+		}
+
+		$report['overwritten'] = self::$overwritten;
+
+		return $report;
+	}
+
+	/**
+	 * Pages and posts whose content, title, parent or template differs from
+	 * what the theme would create now. Writes nothing.
+	 *
+	 * @return array<string, int> Key => post ID.
+	 */
+	public static function changed_items(): array {
+		self::$dry_run = true;
+		self::$changed = array();
+
+		try {
+			self::run();
+		} finally {
+			self::$dry_run = false;
+		}
+
+		return self::$changed;
+	}
+
+	/**
+	 * One pass over the manifest, shared by init_pages() and changed_items().
 	 *
 	 * @return array{created: string[], skipped: string[]} Report.
 	 */
-	public static function init_pages(): array {
+	private static function run(): array {
 		$report = array(
 			'created' => array(),
 			'skipped' => array(),
 		);
 
-		$ids = array();
+		// First, because the content files below embed its attachment ID.
+		$imported    = false;
+		$placeholder = self::$dry_run ? Placeholder_Image::id() : Placeholder_Image::ensure( $imported );
+		if ( $imported ) {
+			$report['created'][] = 'tijdelijke afbeelding';
+		}
+
+		$ids      = array();
+		$deferred = array();
 
 		foreach ( Content_Manifest::pages() as $page ) {
+			$key    = $page['key'] ?? $page['slug'];
 			$parent = ( '' !== $page['parent'] && isset( $ids[ $page['parent'] ] ) )
 				? $ids[ $page['parent'] ]
 				: 0;
 
+			$defer   = ! empty( $page['after_groups'] );
+			$content = static function () use ( $page ): string {
+				return isset( $page['file'] )
+					? Block_Content::render_file( $page['file'] )
+					: $page['content'];
+			};
+
 			$result = self::ensure_page(
+				$key,
 				$page['slug'],
 				$page['title'],
-				$page['content'],
+				$defer ? static fn(): string => '' : $content,
 				$parent,
-				$page['template']
+				$page['template'],
+				$ids,
+				! $defer
 			);
 
-			$ids[ $page['slug'] ] = $result['id'];
+			if ( $defer && $result['id'] > 0 ) {
+				$deferred[ $key ] = array(
+					'id'       => $result['id'],
+					'created'  => $result['created'],
+					'content'  => $content,
+					'title'    => $page['title'],
+					'parent'   => $parent,
+					'template' => $page['template'],
+				);
+			}
+
+			// Also applied to existing pages, so a site set up earlier gets the gate.
+			if ( ! empty( $page['members_only'] ) && $result['id'] > 0 && ! self::$dry_run ) {
+				update_post_meta( $result['id'], Members_Only::META_KEY, '1' );
+			}
+
+			$ids[ $key ] = $result['id'];
 			$report[ $result['created'] ? 'created' : 'skipped' ][] = $page['slug'];
 		}
 
@@ -62,25 +171,60 @@ final class Site_Initializer {
 		foreach ( Content_Manifest::groups() as $group ) {
 			$result = self::ensure_page(
 				$group['slug'],
+				$group['slug'],
 				$group['title'],
-				Content_Manifest::pattern( 'page-group-' . $group['slug'] ),
+				static fn(): string => Block_Content::render_file( 'page-group-' . $group['slug'] ),
 				$orkesten,
-				$group['template'] ?? 'page-group'
+				$group['template'] ?? 'page-group',
+				$ids + $group_ids
 			);
 
 			$group_ids[ $group['slug'] ] = $result['id'];
 			$report[ $result['created'] ? 'created' : 'skipped' ][] = $group['slug'];
 		}
 
+		foreach ( $deferred as $key => $page ) {
+			if ( ! $page['created'] ) {
+				self::replace( $key, $page['id'], $page['content'], $page['title'], $page['parent'], $page['template'] );
+			} elseif ( ! self::$dry_run ) {
+				wp_update_post(
+					array(
+						'ID'           => $page['id'],
+						'post_content' => wp_slash( Block_Content::expand_patterns( ( $page['content'] )() ) ),
+					)
+				);
+			}
+		}
+
 		// Home last: the slider bakes in the group page IDs resolved above.
 		$home = self::ensure_page(
 			'home',
+			'home',
 			'Home',
-			Content_Manifest::home_content( $group_ids ),
+			static fn(): string => Content_Manifest::home_content( $group_ids ),
 			0,
 			''
 		);
 		$report[ $home['created'] ? 'created' : 'skipped' ][] = 'home';
+
+		$post_ids = array();
+		foreach ( Content_Manifest::posts() as $post ) {
+			$result = self::ensure_post( $post );
+			$report[ $result['created'] ? 'created' : 'skipped' ][] = $post['slug'];
+
+			$post_ids[ $post['slug'] ] = $result['id'];
+		}
+
+		if ( self::$dry_run ) {
+			return $report;
+		}
+
+		// Last, so a healed overview page finds the group pages it links to.
+		foreach ( array_merge( $ids, $group_ids, array( 'home' => $home['id'] ) ) as $slug => $page_id ) {
+			if ( $page_id > 0 && self::expand_existing( $page_id ) ) {
+				$report['created'][] = $slug . ' (patroonverwijzing uitgeklapt)';
+			}
+		}
 
 		if ( $home['id'] > 0 ) {
 			update_option( 'show_on_front', 'page' );
@@ -89,6 +233,17 @@ final class Site_Initializer {
 		if ( ! empty( $ids['nieuws'] ) ) {
 			update_option( 'page_for_posts', $ids['nieuws'] );
 		}
+		if ( ! empty( $ids['privacy'] ) ) {
+			update_option( 'wp_page_for_privacy_policy', $ids['privacy'] );
+		}
+
+		// Group pages feed the hero and the group cards, posts the single
+		// template and the news cards; the other pages never show a thumbnail.
+		foreach ( array_merge( $group_ids, $post_ids ) as $slug => $post_id ) {
+			if ( self::set_placeholder_thumbnail( $post_id, $placeholder ) ) {
+				$report['created'][] = $slug . ' (tijdelijke afbeelding)';
+			}
+		}
 
 		return $report;
 	}
@@ -96,7 +251,7 @@ final class Site_Initializer {
 	/**
 	 * Seed the demo content: group photos, group excerpts and the news archive.
 	 *
-	 * Local/demo only — this puts mockup news and stock photography on the site.
+	 * Local/demo only: this puts mockup news and stock photography on the site.
 	 *
 	 * @return array{created: string[], skipped: string[]} Report.
 	 */
@@ -153,22 +308,41 @@ final class Site_Initializer {
 	}
 
 	/**
-	 * Create a page once, matched by slug.
+	 * Create a page once, matched by slug (see find_page()).
 	 *
-	 * @param string $slug     Page slug.
-	 * @param string $title    Page title.
-	 * @param string $content  Block markup.
-	 * @param int    $parent   Parent page ID, 0 for top level.
-	 * @param string $template Block template slug from theme.json customTemplates.
+	 * The content is a callable so files are only rendered for pages that are
+	 * actually created. Pattern references are expanded before saving, so the
+	 * page owns its blocks and later theme changes to a pattern leave it alone.
+	 *
+	 * @param string   $key      Manifest key, unique where slugs are not.
+	 * @param string   $slug     Page slug.
+	 * @param string   $title    Page title.
+	 * @param callable $content  Returns block markup.
+	 * @param int      $parent   Parent page ID, 0 for top level.
+	 * @param string   $template Block template slug from theme.json customTemplates.
+	 * @param int[]    $claimed  Pages already matched to other manifest entries.
+	 * @param bool     $replace  Compare and overwrite an existing page here; false
+	 *                           when the caller does that later.
 	 * @return array{id: int, created: bool} The page ID and whether it was just created.
 	 */
-	private static function ensure_page( string $slug, string $title, string $content, int $parent, string $template ): array {
-		$existing = self::find_by_slug( $slug, 'page' );
+	private static function ensure_page( string $key, string $slug, string $title, callable $content, int $parent, string $template, array $claimed = array(), bool $replace = true ): array {
+		$existing = self::find_page( $slug, $parent, $claimed );
 
 		if ( $existing > 0 ) {
+			if ( $replace ) {
+				self::replace( $key, $existing, $content, $title, $parent, $template );
+			}
+
 			return array(
 				'id'      => $existing,
 				'created' => false,
+			);
+		}
+
+		if ( self::$dry_run ) {
+			return array(
+				'id'      => 0,
+				'created' => true,
 			);
 		}
 
@@ -180,7 +354,7 @@ final class Site_Initializer {
 				'post_name'    => $slug,
 				'post_title'   => $title,
 				'post_parent'  => $parent,
-				'post_content' => wp_slash( $content ),
+				'post_content' => wp_slash( Block_Content::expand_patterns( $content() ) ),
 			),
 			true
 		);
@@ -210,11 +384,23 @@ final class Site_Initializer {
 	 */
 	private static function ensure_post( array $post ): array {
 		$existing = self::find_by_slug( $post['slug'], 'post' );
+		$content  = static function () use ( $post ): string {
+			return isset( $post['file'] ) ? Block_Content::render_file( $post['file'] ) : $post['content'];
+		};
 
 		if ( $existing > 0 ) {
+			self::replace( $post['slug'], $existing, $content, $post['title'], 0, $post['template'] ?? '' );
+
 			return array(
 				'id'      => $existing,
 				'created' => false,
+			);
+		}
+
+		if ( self::$dry_run ) {
+			return array(
+				'id'      => 0,
+				'created' => true,
 			);
 		}
 
@@ -226,7 +412,7 @@ final class Site_Initializer {
 				'post_title'   => $post['title'],
 				'post_date'    => $post['date'],
 				'post_excerpt' => wp_slash( $post['excerpt'] ),
-				'post_content' => wp_slash( $post['content'] ),
+				'post_content' => wp_slash( Block_Content::expand_patterns( $content() ) ),
 			),
 			true
 		);
@@ -246,6 +432,152 @@ final class Site_Initializer {
 			'id'      => (int) $id,
 			'created' => true,
 		);
+	}
+
+	/**
+	 * Compare an existing page or post with the theme version and, when asked
+	 * for, overwrite it. wp_update_post() keeps the old version as a revision.
+	 *
+	 * Posts pass parent 0, which is also what they store.
+	 *
+	 * @param string   $key      Manifest key.
+	 * @param int      $id       Existing post ID.
+	 * @param callable $content  Returns block markup.
+	 * @param string   $title    Title from the manifest.
+	 * @param int      $parent   Parent page ID from the manifest.
+	 * @param string   $template Template slug, '' for the default.
+	 * @return void
+	 */
+	private static function replace( string $key, int $id, callable $content, string $title, int $parent, string $template ): void {
+		$wanted = true === self::$overwrite || in_array( $key, (array) self::$overwrite, true );
+		if ( ! self::$dry_run && ! $wanted ) {
+			return;
+		}
+
+		$post   = get_post( $id );
+		$markup = Block_Content::expand_patterns( $content() );
+
+		$same = self::normalize( $post->post_content ) === self::normalize( $markup )
+			&& $post->post_title === $title
+			&& (int) $post->post_parent === $parent
+			&& get_page_template_slug( $id ) === $template;
+
+		if ( $same ) {
+			return;
+		}
+
+		if ( self::$dry_run ) {
+			self::$changed[ $key ] = $id;
+			return;
+		}
+
+		$updated = wp_update_post(
+			array(
+				'ID'           => $id,
+				'post_title'   => wp_slash( $title ),
+				'post_parent'  => $parent,
+				'post_content' => wp_slash( $markup ),
+			),
+			true
+		);
+
+		if ( is_wp_error( $updated ) ) {
+			return;
+		}
+
+		if ( '' === $template ) {
+			delete_post_meta( $id, '_wp_page_template' );
+		} else {
+			update_post_meta( $id, '_wp_page_template', $template );
+		}
+
+		self::$overwritten[] = $key;
+	}
+
+	/**
+	 * Content as compared by replace(). The editor and the REST API re-save
+	 * without the indentation of the content files, swap entities (&rsquo; for ’)
+	 * and re-encode block attributes (\u2192 for →), so none of that counts.
+	 *
+	 * @param string $content Block markup.
+	 * @return string Normalized markup.
+	 */
+	private static function normalize( string $content ): string {
+		$content = serialize_blocks( parse_blocks( $content ) );
+		$content = html_entity_decode( $content, ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+		$content = preg_replace( '/\s+/u', ' ', $content );
+
+		return trim( preg_replace( '/>\s+</', '><', $content ) );
+	}
+
+	/**
+	 * Expand pattern references left in a page by an earlier version of the
+	 * initializer, which stored references instead of blocks. Once those
+	 * patterns left patterns/ such a page would render empty.
+	 *
+	 * @param int $page_id Page ID.
+	 * @return bool True when the page was rewritten.
+	 */
+	private static function expand_existing( int $page_id ): bool {
+		$content = (string) get_post_field( 'post_content', $page_id, 'raw' );
+		if ( ! Block_Content::has_pattern_reference( $content ) ) {
+			return false;
+		}
+
+		$expanded = Block_Content::expand_patterns( $content );
+		if ( $expanded === $content ) {
+			return false;
+		}
+
+		$updated = wp_update_post(
+			array(
+				'ID'           => $page_id,
+				'post_content' => wp_slash( $expanded ),
+			),
+			true
+		);
+
+		return ! is_wp_error( $updated );
+	}
+
+	/**
+	 * Find a page by slug, preferring one under the given parent.
+	 *
+	 * Two pages may share a slug under different parents (both
+	 * /orkesten-en-groepen/overig/ and /vereniging/overig/ exist). A same-parent match wins;
+	 * otherwise any page with the slug that no other entry claimed, so pages
+	 * that live elsewhere on an existing site are still adopted.
+	 *
+	 * @param string $slug    Page slug.
+	 * @param int    $parent  Expected parent ID.
+	 * @param int[]  $claimed Pages already matched to other manifest entries.
+	 * @return int Page ID, or 0 when not found.
+	 */
+	private static function find_page( string $slug, int $parent, array $claimed ): int {
+		$found = get_posts(
+			array(
+				'post_type'        => 'page',
+				'name'             => $slug,
+				'post_status'      => 'any',
+				'numberposts'      => -1,
+				'fields'           => 'ids',
+				'suppress_filters' => false,
+			)
+		);
+
+		foreach ( $found as $id ) {
+			if ( wp_get_post_parent_id( $id ) === $parent ) {
+				return (int) $id;
+			}
+		}
+
+		foreach ( $found as $id ) {
+			if ( ! in_array( (int) $id, $claimed, true ) ) {
+				return (int) $id;
+			}
+		}
+
+		return 0;
 	}
 
 	/**
@@ -274,6 +606,21 @@ final class Site_Initializer {
 	}
 
 	/**
+	 * Give a post the placeholder as thumbnail when it has none.
+	 *
+	 * @param int $post_id     Post or page ID.
+	 * @param int $placeholder Placeholder attachment ID.
+	 * @return bool True when the thumbnail was set.
+	 */
+	private static function set_placeholder_thumbnail( int $post_id, int $placeholder ): bool {
+		if ( $post_id <= 0 || $placeholder <= 0 || has_post_thumbnail( $post_id ) ) {
+			return false;
+		}
+
+		return (bool) set_post_thumbnail( $post_id, $placeholder );
+	}
+
+	/**
 	 * Attach a demo photo from the theme as the featured image, once.
 	 *
 	 * @param int    $post_id Target post or page.
@@ -282,6 +629,11 @@ final class Site_Initializer {
 	 */
 	private static function set_featured( int $post_id, string $image ): bool {
 		$existing = (int) get_post_thumbnail_id( $post_id );
+
+		// The placeholder only stands in until a real photo arrives.
+		if ( $existing && Placeholder_Image::is_thumbnail_of( $post_id ) ) {
+			$existing = 0;
+		}
 
 		if ( $existing ) {
 			$file = get_attached_file( $existing );

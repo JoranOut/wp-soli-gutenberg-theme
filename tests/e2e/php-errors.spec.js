@@ -6,8 +6,8 @@ const { test, expect } = require( './fixtures' );
  *
  * This spec is only meaningful when `WP_DEBUG` is true *in the tests
  * environment*. wp-env does not carry the top-level `config` block of
- * `.wp-env.json` into the tests environment — it forces `WP_DEBUG` to false
- * there — so `.wp-env.json` declares the debug constants a second time under
+ * `.wp-env.json` into the tests environment (it forces `WP_DEBUG` to false
+ * there), so `.wp-env.json` declares the debug constants a second time under
  * `env.tests.config`. Without that block WordPress lowers `error_reporting`
  * below E_WARNING and these assertions silently pass over real warnings.
  */
@@ -49,7 +49,7 @@ async function expectNoPhpDiagnostics( page, route ) {
 test.describe( 'Front-end renders without PHP diagnostics', () => {
 	/**
 	 * Each route also names a selector that only resolves when the intended
-	 * template — and the header/footer template parts it pulls in — actually
+	 * template (and the header/footer template parts it pulls in) actually
 	 * loaded, so a missing or renamed template fails here rather than passing
 	 * as "no errors on a blank page".
 	 */
@@ -70,6 +70,18 @@ test.describe( 'Front-end renders without PHP diagnostics', () => {
 			// covered on a site bin/setup.sh has not seeded.
 			path: null,
 			marker: 'main .soli-post-title',
+		},
+		{
+			name: 'single post (single-maroon.html)',
+			path: null,
+			template: 'single-maroon',
+			marker: 'main .soli-post-band .soli-post-title',
+		},
+		{
+			name: 'single post (single-brief.html)',
+			path: null,
+			template: 'single-brief',
+			marker: 'main .soli-post-brief .soli-post-title',
 		},
 		{
 			name: 'search results (search.html)',
@@ -94,6 +106,7 @@ test.describe( 'Front-end renders without PHP diagnostics', () => {
 						'<!-- wp:paragraph --><p>Inhoud voor de single template.</p><!-- /wp:paragraph -->',
 					// Back-dated so it does not disturb the newest news pages.
 					date: '2017-02-01T10:00:00',
+					...( route.template ? { template: route.template } : {} ),
 				} );
 				target = new URL( post.link ).pathname;
 			}

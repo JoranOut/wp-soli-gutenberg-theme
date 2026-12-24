@@ -49,7 +49,7 @@
 			<!-- wp:list {"style":{"typography":{"fontSize":"14px"}}} -->
 			<ul style="font-size:14px" class="wp-block-list">
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/' ) ); ?>"><?php esc_html_e( 'Over Soli', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
-				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/#lid-worden' ) ); ?>"><?php esc_html_e( 'Lid worden', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Lid worden', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Muziekcentrum', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/eregalerij/' ) ); ?>"><?php esc_html_e( 'Eregalerij', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 			</ul>
@@ -66,7 +66,7 @@
 			<!-- wp:list {"style":{"typography":{"fontSize":"14px"}}} -->
 			<ul style="font-size:14px" class="wp-block-list">
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/' ) ); ?>"><?php esc_html_e( 'Orkesten en groepen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
-				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/lessen/' ) ); ?>"><?php esc_html_e( 'Muzieklessen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Muzieklessen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Agenda', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/nieuws/' ) ); ?>"><?php esc_html_e( 'Nieuws', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 			</ul>
@@ -85,7 +85,7 @@
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'Opleidingen:', 'soli-gutenberg-theme' ); ?> <a href="mailto:opleidingen@soli.nl">opleidingen@soli.nl</a></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'Secretariaat:', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:social-links {"iconColor":"ink","iconColorValue":"#1a1a2e","iconBackgroundColor":"cream","iconBackgroundColorValue":"#faf6ee","size":"has-small-icon-size"} -->

@@ -16,10 +16,18 @@ defined( 'ABSPATH' ) || exit;
 define( 'SOLI_GUTENBERG_THEME__VERSION', '0.1.0' );
 
 require_once get_template_directory() . '/includes/class-content-manifest.php';
+require_once get_template_directory() . '/includes/class-block-content.php';
+require_once get_template_directory() . '/includes/class-placeholder-image.php';
+require_once get_template_directory() . '/includes/class-dino-image.php';
 require_once get_template_directory() . '/includes/class-site-initializer.php';
+require_once get_template_directory() . '/includes/class-main-menu.php';
 require_once get_template_directory() . '/includes/class-setup-screen.php';
+require_once get_template_directory() . '/includes/class-attachment-info.php';
+require_once get_template_directory() . '/includes/class-members-only.php';
 
 \Soli\GutenbergTheme\Setup_Screen::register();
+\Soli\GutenbergTheme\Attachment_Info::register();
+\Soli\GutenbergTheme\Members_Only::register();
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	require_once get_template_directory() . '/includes/class-cli.php';
@@ -95,7 +103,7 @@ add_filter( 'query_loop_block_query_vars', 'soli_gutenberg_theme_fix_query_offse
  *
  * Scoping lives entirely in the URL rather than in a registry, because core/query
  * declares `namespace` as an attribute but does not expose it via providesContext
- * (verified against WP 7.0) — so PHP cannot otherwise tell two loops apart. With
+ * (verified against WP 7.0), so PHP cannot otherwise tell two loops apart. With
  * no scope param the term applies to every non-inherited loop on the page, which
  * is the common single-loop case.
  *
@@ -195,7 +203,7 @@ add_action( 'wp_enqueue_scripts', 'soli_gutenberg_theme_enqueue_styles' );
  * content size. This injects an editor-only style that caps the writing column
  * to the same width. Scoped to the post editor (via the editor context's post
  * type) so pages and the site/template editor keep their own widths. Added
- * through block_editor_settings_all — rather than the shared editor stylesheet —
+ * through block_editor_settings_all (rather than the shared editor stylesheet)
  * so it loads after the theme.json global styles and reliably wins the cascade.
  *
  * @param array                    $settings Block editor settings.
@@ -232,6 +240,27 @@ function soli_gutenberg_theme_register_blocks(): void {
 	}
 }
 add_action( 'init', 'soli_gutenberg_theme_register_blocks' );
+
+/**
+ * Load the inline file-chip format (src/formats/file-chip) in the editor.
+ */
+function soli_gutenberg_theme_enqueue_formats(): void {
+	$asset_file = get_theme_file_path( 'build/formats/file-chip.asset.php' );
+	if ( ! file_exists( $asset_file ) ) {
+		return;
+	}
+	$asset = require $asset_file;
+
+	wp_enqueue_script(
+		'soli-file-chip',
+		get_theme_file_uri( 'build/formats/file-chip.js' ),
+		$asset['dependencies'],
+		$asset['version'],
+		true
+	);
+	wp_set_script_translations( 'soli-file-chip', 'soli-gutenberg-theme', get_template_directory() . '/languages' );
+}
+add_action( 'enqueue_block_editor_assets', 'soli_gutenberg_theme_enqueue_formats' );
 
 /**
  * Register block style variations.
@@ -354,8 +383,37 @@ function soli_gutenberg_theme_register_block_styles(): void {
 		)
 	);
 
+	// Kids card: the warmer, rounder card on children's pages. A dino image
+	// with class soli-dino-peek inside stands on its top edge (soli.css).
+	register_block_style(
+		'core/group',
+		array(
+			'name'       => 'soli-kids',
+			'label'      => __( 'Kinderkaart', 'soli-gutenberg-theme' ),
+			'style_data' => array(
+				'color'   => array(
+					'background' => 'var:preset|color|paper',
+				),
+				'border'  => array(
+					'color'  => 'var:preset|color|sand',
+					'width'  => '2px',
+					'style'  => 'solid',
+					'radius' => '22px 22px 6px 22px',
+				),
+				'spacing' => array(
+					'padding' => array(
+						'top'    => 'var:preset|spacing|40',
+						'right'  => 'var:preset|spacing|40',
+						'bottom' => 'var:preset|spacing|40',
+						'left'   => 'var:preset|spacing|40',
+					),
+				),
+			),
+		)
+	);
+
 	// Soli quote: gold left rule with an italic display pull-quote (styled in
-	// soli.css — a left-only border + font change can't be expressed as style_data).
+	// soli.css; a left-only border + font change can't be expressed as style_data).
 	register_block_style(
 		'core/quote',
 		array(
@@ -464,3 +522,21 @@ function soli_gutenberg_theme_youtube_nocookie( $html ) {
 	return $tags->get_updated_html();
 }
 add_filter( 'embed_oembed_html', 'soli_gutenberg_theme_youtube_nocookie' );
+
+/**
+ * The group hero shows the excerpt only when one was written by hand; an
+ * automatic excerpt would repeat the opening of the content right below it.
+ *
+ * @param string $block_content Rendered block.
+ * @param array  $block         Parsed block.
+ * @return string
+ */
+function soli_gutenberg_theme_hero_manual_excerpt( string $block_content, array $block ): string {
+	$class = (string) ( $block['attrs']['className'] ?? '' );
+	if ( ! str_contains( $class, 'soli-group-hero-lede' ) ) {
+		return $block_content;
+	}
+
+	return has_excerpt() ? $block_content : '';
+}
+add_filter( 'render_block_core/post-excerpt', 'soli_gutenberg_theme_hero_manual_excerpt', 10, 2 );

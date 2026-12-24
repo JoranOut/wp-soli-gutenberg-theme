@@ -58,7 +58,7 @@ test.describe( 'Mobile header', () => {
 
 		const cta = menu.locator( '.soli-mobile-cta a' );
 		await expect( cta ).toBeVisible();
-		await expect( cta ).toHaveAttribute( 'href', /\/vereniging\/#lid-worden$/ );
+		await expect( cta ).toHaveAttribute( 'href', /\/word-lid\/$/ );
 
 		await press( page.locator( closeButton ), hasTouch );
 		await expect( menu ).not.toHaveClass( /is-menu-open/ );

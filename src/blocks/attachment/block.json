@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "soli/attachment",
+	"version": "0.1.0",
+	"title": "Bijlage",
+	"category": "media",
+	"icon": "media-document",
+	"description": "Een bestand uit de mediabibliotheek als kaart met type, grootte en een downloadknop. Werkt voor pdf, afbeeldingen, audio, video en kantoorbestanden.",
+	"keywords": [ "pdf", "bestand", "download", "document", "bijlage", "file" ],
+	"textdomain": "soli-gutenberg-theme",
+	"attributes": {
+		"id": {
+			"type": "number",
+			"default": 0
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide" ],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

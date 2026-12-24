@@ -31,13 +31,13 @@ test.describe( 'Query Loop search', () => {
 		const category = await content.category();
 
 		const seed = [
-			// Title match for "trompetsolo" — oldest, so only relevance lifts it.
+			// Title match for "trompetsolo". Oldest, so only relevance lifts it.
 			{
 				title: 'E2E Trompetsolo van de maand',
 				content: 'Een bericht.',
 				date: '2017-04-01T10:00:00',
 			},
-			// Content-only match — newest, so date-order would put it first.
+			// Content-only match. Newest, so date-order would put it first.
 			{
 				title: 'E2E Fanfare uit Driehuis',
 				content: 'Met een trompetsolo halverwege.',

@@ -3,7 +3,7 @@ const { test, expect } = require( './fixtures' );
 /**
  * Template-level queries: the home feature post, category archives and search
  * results. (home.html's news grid + offset pagination live in masonry.spec.js;
- * index.html is WordPress's bare fallback — with archive.html/search.html/
+ * index.html is WordPress's bare fallback: with archive.html/search.html/
  * home.html present it is not reachable in normal browsing, and its inherited
  * loop is exercised by the archive and search cases below.)
  *

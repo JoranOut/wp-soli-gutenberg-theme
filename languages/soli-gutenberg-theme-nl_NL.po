@@ -26,8 +26,8 @@ msgstr "https://github.com/JoranOut/wp-soli-gutenberg-theme"
 
 #. Description of the theme
 #: style.css
-msgid "Block theme (Full Site Editing) for soli.nl — Muziekvereniging Soli, Driehuis, sinds 1909."
-msgstr "Block theme (Full Site Editing) for soli.nl — Muziekvereniging Soli, Driehuis, sinds 1909."
+msgid "Block theme (Full Site Editing) for soli.nl: Muziekvereniging Soli, Driehuis, sinds 1909."
+msgstr "Block theme (Full Site Editing) for soli.nl: Muziekvereniging Soli, Driehuis, sinds 1909."
 
 #. Author of the theme
 #: style.css
@@ -280,12 +280,12 @@ msgid "Driehuis"
 msgstr "Driehuis"
 
 #: patterns/hidden-footer.php:88
-msgid "Opleidingen:"
-msgstr "Opleidingen:"
+msgid "Secretariaat:"
+msgstr "Secretariaat:"
 
 #: patterns/hidden-footer.php:108
-msgid "© Muziekvereniging Soli — Alle rechten voorbehouden."
-msgstr "© Muziekvereniging Soli — Alle rechten voorbehouden."
+msgid "© Muziekvereniging Soli. Alle rechten voorbehouden."
+msgstr "© Muziekvereniging Soli. Alle rechten voorbehouden."
 
 #: patterns/hidden-footer.php:112
 msgid "Privacy"
@@ -326,8 +326,8 @@ msgstr "“Binnenkort in de agenda” met voorbeeldrijen; wordt later vervangen 
 
 #: patterns/home-agenda-teaser.php:72
 #: patterns/page-agenda.php:131
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-list (wp-soli-event-plugin)."
-msgstr "Voorbeeldweergave — wordt vervangen door soli/event-view-list (wp-soli-event-plugin)."
+msgid "Voorbeeldweergave, wordt vervangen door soli/event-view-list (wp-soli-event-plugin)."
+msgstr "Voorbeeldweergave, wordt vervangen door soli/event-view-list (wp-soli-event-plugin)."
 
 #: patterns/home-groups-slider.php
 msgctxt "Pattern title"
@@ -387,8 +387,8 @@ msgid "Concerten en repetities"
 msgstr "Concerten en repetities"
 
 #: patterns/page-agenda.php:93
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-calendar (wp-soli-event-plugin)."
-msgstr "Voorbeeldweergave — wordt vervangen door soli/event-view-calendar (wp-soli-event-plugin)."
+msgid "Voorbeeldweergave, wordt vervangen door soli/event-view-calendar (wp-soli-event-plugin)."
+msgstr "Voorbeeldweergave, wordt vervangen door soli/event-view-calendar (wp-soli-event-plugin)."
 
 #: patterns/page-group.php
 msgctxt "Pattern title"
@@ -449,16 +449,16 @@ msgid "Mededelingen"
 msgstr "Mededelingen"
 
 #: patterns/page-mijn-pagina.php:116
-msgid "Voorbeeldweergave — “Mijn mededelingen” wordt geleverd door een Soli-plugin."
-msgstr "Voorbeeldweergave — “Mijn mededelingen” wordt geleverd door een Soli-plugin."
+msgid "Voorbeeldweergave: “Mijn mededelingen” wordt geleverd door een Soli-plugin."
+msgstr "Voorbeeldweergave: “Mijn mededelingen” wordt geleverd door een Soli-plugin."
 
 #: patterns/page-mijn-pagina.php:158
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-list, gefilterd op jouw orkesten (wp-soli-event-plugin)."
-msgstr "Voorbeeldweergave — wordt vervangen door soli/event-view-list, gefilterd op jouw orkesten (wp-soli-event-plugin)."
+msgid "Voorbeeldweergave, wordt vervangen door soli/event-view-list, gefilterd op jouw orkesten (wp-soli-event-plugin)."
+msgstr "Voorbeeldweergave, wordt vervangen door soli/event-view-list, gefilterd op jouw orkesten (wp-soli-event-plugin)."
 
 #: patterns/page-mijn-pagina.php:188
-msgid "Voorbeeldweergave — “Mijn orkesten” volgt uit je lidmaatschap."
-msgstr "Voorbeeldweergave — “Mijn orkesten” volgt uit je lidmaatschap."
+msgid "Voorbeeldweergave: “Mijn orkesten” volgt uit je lidmaatschap."
+msgstr "Voorbeeldweergave: “Mijn orkesten” volgt uit je lidmaatschap."
 
 #: patterns/page-orkesten.php
 msgctxt "Pattern title"

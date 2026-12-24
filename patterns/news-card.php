@@ -4,7 +4,7 @@
  * Slug: soli-gutenberg-theme/news-card
  * Categories: soli, query
  * Block Types: core/post-template
- * Description: De Soli-nieuwskaart (uitgelichte afbeelding, datum, titel, samenvatting) voor gebruik binnen een berichtenlijst — grid, masonry of kolom.
+ * Description: De Soli-nieuwskaart (uitgelichte afbeelding, datum, titel, samenvatting) voor gebruik binnen een berichtenlijst: grid, masonry of kolom.
  *
  * Insert this inside a core/post-template so every loop in the theme renders the
  * same card. The card carries no layout of its own: the surrounding

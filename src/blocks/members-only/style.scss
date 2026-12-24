@@ -1,0 +1,10 @@
+// The wrapper sits inside flow layouts (fact cards, prose); keep it from adding spacing of its own.
+.wp-block-soli-members-only {
+	> :first-child {
+		margin-block-start: 0;
+	}
+
+	> :last-child {
+		margin-block-end: 0;
+	}
+}

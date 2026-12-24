@@ -9,7 +9,7 @@ const base = require( '@wordpress/e2e-test-utils-playwright' );
  *
  * 1. Fixtures lived in `test.beforeAll` with the created IDs in module scope.
  *    Under `fullyParallel` every test is its own group, so a worker that picks
- *    up a second test from the same file runs `beforeAll` again — while the
+ *    up a second test from the same file runs `beforeAll` again while the
  *    module-level array still holds the previous group's (already deleted) IDs.
  *    `afterAll` then DELETEd a stale ID, got `rest_post_invalid_id`, threw, and
  *    abandoned the rest of the cleanup. Leaked content accumulated from run to
@@ -20,7 +20,7 @@ const base = require( '@wordpress/e2e-test-utils-playwright' );
  *    `wp_unique_post_slug()` is not race-safe: concurrent inserts of the same
  *    title all read the same "highest suffix in use" and can be handed the same
  *    slug. Two workers then resolved the same URL and each saw the other's
- *    content — which is what made the counts wobble. Every helper here sends an
+ *    content, which is what made the counts wobble. Every helper here sends an
  *    explicit process-unique slug, so WordPress never has to deduplicate.
  *
  * Teardown deletes in reverse creation order and tolerates an already-removed
@@ -48,7 +48,7 @@ function uniqueSlug( prefix ) {
  * Adjacency (`get_previous_post()`/`get_next_post()`, behind soli/post-nav) is
  * computed over every post on the site and cannot be narrowed by category, so it
  * is only deterministic if nothing else sits between the posts under test.
- * Each call hands out a distinct hour of 2011 — a year no spec publishes into —
+ * Each call hands out a distinct hour of 2011 (a year no spec publishes into),
  * derived from the pid, the worker index and the call sequence, so two parallel
  * workers can never be handed the same one.
  *
