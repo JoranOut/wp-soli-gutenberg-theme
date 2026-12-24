@@ -79,10 +79,6 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Gratis, zonder account</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
 <li>In drie stappen geregeld</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
