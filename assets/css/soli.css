@@ -2410,6 +2410,22 @@ main:has(.wp-block-soli-image-carousel) :is(.soli-post-mat, .soli-post-band__ima
 	display: none;
 }
 
+/* Aankondiging featured image: the whole poster, uncropped, overlapping the
+   sand head in the ticket's place. The ticket then sits below it. */
+.wp-block-post-featured-image.soli-post-poster-image {
+	position: relative;
+	box-sizing: border-box;
+	margin-block-start: -4.5rem;
+}
+
+.wp-block-post-featured-image.soli-post-poster-image img {
+	max-height: none;
+}
+
+main:has(.soli-post-poster-image img):not(:has(.wp-block-soli-image-carousel)) .soli-post-content--announcement > .soli-ticket-strip:first-child {
+	margin-block-start: var(--wp--preset--spacing--50);
+}
+
 /* Maroon band: centred head on the maroon gradient, featured image in a white
    frame that overlaps the band's lower edge. */
 .soli-post-band {
