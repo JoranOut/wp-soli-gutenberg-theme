@@ -58,7 +58,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Kies wat je wilt volgen: concerten, repetities of alleen je eigen orkest. Je agenda-app houdt daarna alles zelf bij. Verandert er een datum of tijd? Dan zie je dat meteen.</p>
+<p>Kies wat je wilt volgen: alles, alleen de concerten of alleen je eigen orkest. Je agenda-app houdt het daarna zelf bij. Verandert er een datum of tijd? Dan zie je dat meteen.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
