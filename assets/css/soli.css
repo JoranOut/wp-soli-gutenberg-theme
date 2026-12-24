@@ -1,5 +1,5 @@
 /*
- * Soli Gutenberg Theme — signature styles that theme.json cannot express.
+ * Soli Gutenberg Theme: signature styles that theme.json cannot express.
  * Everything else (colors, typography, spacing, buttons) lives in theme.json.
  */
 
@@ -108,6 +108,12 @@ body:not(.home) {
 	flex: 1 0 auto;
 }
 
+/* Breathing room above the footer on pages and posts, unless main already
+   ends in a coloured full-width band (the post pager), which meets the footer. */
+body:is(.page, .single):not(.home) .wp-site-blocks > main:not(:has(> .alignfull.has-background:last-child)) {
+	padding-bottom: var(--wp--preset--spacing--60);
+}
+
 /* Sections render flush against each other (mockup separates them with
    hairline borders, not gaps). The footer sits flush too, so the page's
    cream canvas is never exposed as a gap above the dark footer. */
@@ -151,7 +157,7 @@ body:not(.home) {
 	}
 }
 
-/* Footer nav lists — plain rows, no disc bullets (mockup). */
+/* Footer nav lists: plain rows, no disc bullets (mockup). */
 footer .wp-block-list {
 	list-style: none;
 	margin: 0;
@@ -166,11 +172,17 @@ footer .wp-block-list li {
 	font-weight: 300;
 }
 
-/* Page hero title on light sections — maroon, with a short gold rule beneath
+/* Page hero title on light sections: maroon, with a short gold rule beneath
    (mockup .og-title / news + vereniging heros). White-on-cover heros keep their
    own color and don't use this class. */
 .soli-page-title {
 	color: var(--wp--preset--color--maroon);
+}
+
+/* Safety net for a single word wider than a phone: break it rather than
+   scroll sideways. The huge preset already shrinks to 44px on phones. */
+.has-huge-font-size {
+	overflow-wrap: break-word;
 }
 
 .soli-page-title::after {
@@ -182,7 +194,7 @@ footer .wp-block-list li {
 	background: var(--wp--preset--color--gold);
 }
 
-/* Panel — card with a full-bleed maroon title bar (mockup sidebar cards,
+/* Panel: card with a full-bleed maroon title bar (mockup sidebar cards,
    "onderliggende pagina's", "Mijn orkesten"). Base surface comes from the
    is-style-soli-panel block style (padding stripped); this lays out the header
    band and pads the body. */
@@ -212,7 +224,7 @@ footer .wp-block-list li {
 	padding-bottom: 1.5rem;
 }
 
-/* Link rows inside a panel — divided rows, no bullets, arrow pushed right. */
+/* Link rows inside a panel: divided rows, no bullets, arrow pushed right. */
 .is-style-soli-panel ul.wp-block-list {
 	list-style: none;
 	margin: 0;
@@ -287,7 +299,7 @@ h2 + .soli-lead,
 	column-gap: 2rem;
 }
 
-/* Section lead paragraph — slightly larger, relaxed, soft ink. */
+/* Section lead paragraph: slightly larger, relaxed, soft ink. */
 .soli-lead {
 	font-size: 18px;
 	line-height: 1.625;
@@ -295,7 +307,7 @@ h2 + .soli-lead,
 	max-width: 44ch;
 }
 
-/* Page lede — the opening paragraph of a page: a half-step heavier serif in
+/* Page lede, the opening paragraph of a page: a half-step heavier serif in
    maroon-dark, so the intro reads as the club's voice instead of merely
    bigger body text. */
 .soli-page-lede {
@@ -310,7 +322,7 @@ h2 + .soli-lead,
 	margin-right: auto !important;
 }
 
-/* Ink callout — closing CTA card on info pages: the footer's dark ink returns
+/* Ink callout, the closing CTA card on info pages: the footer's dark ink returns
    mid-page, over a tinted club photo (same treatment as the Mijn Soli
    spotlight). Links go cream, the action button gold on ink. */
 .soli-card-ink {
@@ -369,7 +381,7 @@ h2 + .soli-lead,
 	}
 }
 
-/* Read-more links (query loops) — maroon uppercase with underline. */
+/* Read-more links (query loops): maroon uppercase with underline. */
 .wp-block-post-excerpt__more-link {
 	font-family: var(--wp--preset--font-family--sans);
 	font-size: 12px;
@@ -427,7 +439,7 @@ h2 + .soli-lead,
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Hero — photo at 70% opacity over the ink base, gradient overlay on top (mockup). */
+/* Hero: photo at 70% opacity over the ink base, gradient overlay on top (mockup). */
 .soli-hero {
 	background-color: var(--wp--preset--color--ink);
 }
@@ -436,9 +448,15 @@ h2 + .soli-lead,
 	opacity: 0.7;
 }
 
-/* Hero title — "De IJmuider" as a dark watermark on the photo, gold italic second line. */
+/* Hero title: cream first line, gold italic second line. */
 .soli-hero-title {
-	color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--cream);
+}
+
+/* contentPosition (bottom left) gives the inner container width:auto, which
+   drops the constrained layout and pins the text to the viewport edge. */
+.wp-block-cover.soli-hero.has-custom-content-position.has-custom-content-position .wp-block-cover__inner-container {
+	width: 100%;
 }
 
 .soli-hero-title em {
@@ -450,39 +468,7 @@ h2 + .soli-lead,
 	max-width: 52ch;
 }
 
-/* Hero concert-program card details. */
-.soli-program-eyebrow {
-	font-family: var(--wp--preset--font-family--sans);
-	font-size: 11.5px;
-	font-weight: 600;
-	letter-spacing: var(--wp--custom--letter-spacing--eyebrow);
-	text-transform: uppercase;
-	color: var(--wp--preset--color--maroon);
-}
-
-.soli-program-label {
-	min-width: 92px;
-	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
-	font-weight: 500;
-	letter-spacing: var(--wp--custom--letter-spacing--label);
-	text-transform: uppercase;
-	color: var(--wp--preset--color--muted);
-	padding-top: 0.2em;
-}
-
-.soli-program-link a {
-	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
-	font-weight: 600;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
-	color: var(--wp--preset--color--gold);
-	text-decoration: underline;
-	text-underline-offset: 5px;
-}
-
-/* Agenda list — white card with divided event rows (mockup .soli-agenda). */
+/* Agenda list: white card with divided event rows (mockup .soli-agenda). */
 .soli-agenda-list {
 	background: var(--wp--preset--color--white);
 	border: 1px solid var(--wp--preset--color--line);
@@ -509,7 +495,7 @@ h2 + .soli-lead,
 	padding-left: 1.25rem;
 }
 
-/* Mijn Soli — avatar circle with initials. */
+/* Mijn Soli: avatar circle with initials. */
 .soli-avatar {
 	width: 68px;
 	height: 68px;
@@ -525,7 +511,7 @@ h2 + .soli-lead,
 	color: #fff;
 }
 
-/* Mijn Soli — white quick-links bar on the maroon hero. */
+/* Mijn Soli: white quick-links bar on the maroon hero. */
 .soli-quicklinks {
 	background: #fff;
 	border-radius: var(--wp--custom--card-radius);
@@ -551,7 +537,7 @@ h2 + .soli-lead,
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Mijn Soli — stat pill on the maroon hero. */
+/* Mijn Soli: stat pill on the maroon hero. */
 .soli-stat-pill {
 	display: inline-block;
 	padding: 0.3rem 0.8rem;
@@ -565,7 +551,7 @@ h2 + .soli-lead,
 	color: #fff;
 }
 
-/* Home news — feature card (image flush to the card edges). Stretches to the
+/* Home news: feature card (image flush to the card edges). Stretches to the
    full height of its column (the stacked small-card column is taller); the
    photo grows to absorb the extra space instead of leaving a gap. */
 .wp-block-column:has(.soli-news-feature) > .wp-block-query,
@@ -607,29 +593,11 @@ h2 + .soli-lead,
 	margin-top: 1rem;
 }
 
-/* Calendar placeholder table — equal columns, calendar-like cells. */
-.soli-cal-placeholder table {
-	table-layout: fixed;
-	border-color: var(--wp--preset--color--line);
-}
-
-.soli-cal-placeholder td {
-	height: 4.5rem;
-	vertical-align: top;
-	font-family: var(--wp--preset--font-family--sans);
-}
-
-.soli-cal-placeholder th {
-	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
-	text-transform: uppercase;
-	letter-spacing: var(--wp--custom--letter-spacing--label);
-	color: var(--wp--preset--color--muted);
-}
-
-.soli-cal-placeholder strong {
-	color: var(--wp--preset--color--maroon);
-	font-size: 12px;
+/* Sections around wp-soli-event-plugin blocks. Without the plugin those blocks
+   render nothing, so hide the section instead of leaving a band with only a
+   heading. The editor keeps showing it. */
+body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-list, [data-events_per_page], .block-event-view-calendar, .soli-cal-subscribe, .soli-next-concert)) {
+	display: none;
 }
 
 /* Small note under placeholder sections that plugins will replace. */
@@ -737,7 +705,7 @@ h2 + .soli-lead,
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Group page hero — gold uppercase breadcrumb on the maroon cover. */
+/* Group page hero: gold uppercase breadcrumb on the maroon cover. */
 .soli-group-hero-back {
 	margin-bottom: 0.7rem;
 }
@@ -754,7 +722,7 @@ h2 + .soli-lead,
 	color: #fff;
 }
 
-/* Group page hero lede — capped to the content measure, aligned left (the
+/* Group page hero lede: capped to the content measure, aligned left (the
    constrained hero layout would otherwise center a block narrower than the
    content width). */
 /* Cap the lede's text measure (550px) while the block keeps filling the
@@ -763,7 +731,7 @@ h2 + .soli-lead,
 	max-width: 550px;
 }
 
-/* Funband — narrow content measure (550px) with compact side cards (330px),
+/* Funband: narrow content measure (550px) with compact side cards (330px),
    and no drop shadow on the cards. */
 .soli-fb-main > * {
 	max-width: 550px;
@@ -774,7 +742,7 @@ h2 + .soli-lead,
 	box-shadow: none;
 }
 
-/* Group page — video embed placeholder (dark 16:9 card). */
+/* Group page: video embed placeholder (dark 16:9 card). */
 .soli-embed {
 	aspect-ratio: 16 / 9;
 	margin-top: 2rem;
@@ -792,7 +760,7 @@ h2 + .soli-lead,
 }
 
 /* ---------------------------------------------------------------------------
-   Mijn Soli — hero welcome. */
+   Mijn Soli: hero welcome. */
 .soli-mp-hi {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
@@ -825,7 +793,7 @@ h2 + .soli-lead,
 	color: #fff;
 }
 
-/* Mijn Soli — spotlight (next rehearsal) card. */
+/* Mijn Soli: spotlight (next rehearsal) card. */
 .soli-spotlight {
 	position: relative;
 	overflow: hidden;
@@ -868,7 +836,7 @@ h2 + .soli-lead,
 	flex: 0 0 auto;
 }
 
-/* Mijn Soli / news — feature card (flush image on top, padded body). */
+/* Mijn Soli / news: feature card (flush image on top, padded body). */
 .soli-mp-feature {
 	overflow: hidden;
 }
@@ -941,7 +909,7 @@ h2 + .soli-lead,
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Flat white card with a maroon text title (mockup .mp-panel) — used for
+/* Flat white card with a maroon text title (mockup .mp-panel), used for
    "Mijn orkesten". No maroon header bar, no drop shadow. */
 .soli-flat-panel {
 	padding: 1.4rem 1.5rem;
@@ -956,7 +924,7 @@ h2 + .soli-lead,
 	font-weight: 400;
 }
 
-/* Mijn Soli — "Mijn orkesten" rows (name + meeting time). */
+/* Mijn Soli: "Mijn orkesten" rows (name + meeting time). */
 .soli-orkesten-list {
 	list-style: none;
 	margin: 0;
@@ -997,7 +965,7 @@ h2 + .soli-lead,
 	white-space: nowrap;
 }
 
-/* Mijn Soli — "Vertrouwenspersonen" disclosure. */
+/* Mijn Soli: "Vertrouwenspersonen" disclosure. */
 .soli-details .wp-block-details {
 	background: var(--wp--preset--color--white);
 	border: 1px solid var(--wp--preset--color--line);
@@ -1023,7 +991,7 @@ h2 + .soli-lead,
 	padding-bottom: 1.2rem;
 }
 
-/* Nieuws — "Meer nieuws →" load-more button (styled pagination-next). */
+/* Nieuws: "Meer nieuws →" load-more button (styled pagination-next). */
 .soli-more-news .wp-block-query-pagination {
 	margin: 0;
 }
@@ -1088,7 +1056,7 @@ a.soli-more-button:hover::after {
 	}
 }
 
-/* Soli quote — editorial pull-quote (core/quote variation is-style-soli-quote):
+/* Soli quote, an editorial pull-quote (core/quote variation is-style-soli-quote):
    an oversized gold quotation mark opens the italic display text. */
 .wp-block-quote.is-style-soli-quote {
 	margin-block: 3rem;
@@ -1133,7 +1101,7 @@ a.soli-more-button:hover::after {
 		border-color 0.18s ease;
 }
 
-/* Outline-maroon button (block style, functions.php) — style_data gives the
+/* Outline-maroon button (block style, functions.php): style_data gives the
    resting transparent/maroon look; the hover fill lives here. Target the stable
    base class, NOT the per-instance is-style-outline-maroon--N class WordPress
    auto-generates (its number varies per page). The base-class selector
@@ -1149,7 +1117,7 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--cream);
 }
 
-/* Kruimelpad (breadcrumb) — small uppercase links above the post title. */
+/* Kruimelpad (breadcrumb): small uppercase links above the post title. */
 .soli-breadcrumb {
 	font-family: var(--wp--preset--font-family--sans);
 	font-size: 12.5px;
@@ -1172,7 +1140,7 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--line);
 }
 
-/* Single-post hero (single.html) — big display title, gold-rule byline,
+/* Single-post hero (single.html): big display title, gold-rule byline,
    framed featured image (mockup blog post header). */
 .soli-post-title {
 	font-family: var(--wp--preset--font-family--display);
@@ -1210,7 +1178,7 @@ a.soli-more-button:hover::after {
 		0 30px 60px -30px rgba(26, 26, 46, 0.25);
 }
 
-/* Post sidebar (single.html) — sticky Concertagenda / Word lid cards. */
+/* Post sidebar (single.html): sticky Concertagenda / Word lid cards. */
 .soli-post-aside__inner {
 	display: flex;
 	flex-direction: column;
@@ -1233,7 +1201,7 @@ a.soli-more-button:hover::after {
 
 /* ---------------------------------------------------------------------------
    Fotoverslag & Aankondiging post templates (single-fotoverslag.html /
-   single-aankondiging.html) — shared back link, then each template's own
+   single-aankondiging.html): shared back link, then each template's own
    head treatment and content pieces (mockup post designs "fotoverslag" and
    "affiche"). */
 
@@ -1292,7 +1260,7 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Setlist note — paper card opened by a gold music note before the label. */
+/* Setlist note: paper card opened by a gold music note before the label. */
 .soli-post-setlist {
 	max-width: 60ch;
 	margin: 2rem 0 0;
@@ -1366,7 +1334,7 @@ a.soli-more-button:hover::after {
 	}
 }
 
-/* Cross-link card to the related orchestra/group page — a single paragraph
+/* Cross-link card to the related orchestra/group page: a single paragraph
    whose link wraps three stacked spans, so the whole card is one click target. */
 .soli-post-next {
 	margin: 3.5rem 0 4.5rem;
@@ -1416,7 +1384,7 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Aankondiging head — sand band, centred pill + title + lede. */
+/* Aankondiging head: sand band, centred pill + title + lede. */
 .soli-post-head--poster {
 	text-align: center;
 }
@@ -1468,7 +1436,7 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--ink);
 }
 
-/* Ticket strip (soli/post-event-ticket pattern) — overlaps the sand head
+/* Ticket strip (soli/post-event-ticket pattern): overlaps the sand head
    like an admission ticket. Relies on being the first block in post-content. */
 .soli-ticket-strip {
 	position: relative;
@@ -1575,7 +1543,7 @@ a.soli-more-button:hover::after {
 }
 
 /* ---------------------------------------------------------------------------
-   Inline icon glyphs — SVGs shared with wp-soli-event-plugin
+   Inline icon glyphs: SVGs shared with wp-soli-event-plugin
    (assets/images/icons/), rendered as CSS masks so they take currentColor.
    Add .soli-ic plus one modifier to any inline element; the glyph draws
    before the text. */
@@ -1607,7 +1575,7 @@ a.soli-more-button:hover::after {
 	--soli-ic: url("../images/icons/music.svg");
 }
 
-/* Vereniging — "waarom lid worden" reason rows: gold music-note glyph in the
+/* Vereniging, "waarom lid worden" reason rows: gold music-note glyph in the
    left rail, heading + body in the right column. */
 .soli-reason {
 	display: grid;
@@ -1898,5 +1866,1169 @@ a.soli-more-button:hover::after {
 
 	.soli-promo-band .wp-block-cover__inner-container {
 		padding-top: 9rem;
+	}
+}
+
+/* Inline file chip (format soli/file-chip): type badge and size come from data
+   attributes that Attachment_Info::refresh_chips() keeps current. The repeated
+   class outranks the keyword-linker plugin's guitar-string link style (0,3,5). */
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip {
+	position: static;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 1px 12px 1px 4px;
+	font: 500 0.875em/1.6 var(--wp--preset--font-family--sans);
+	color: var(--wp--preset--color--ink);
+	text-decoration: none !important;
+	vertical-align: baseline;
+	background: var(--wp--preset--color--paper);
+	border: 1px solid var(--wp--preset--color--sand);
+	border-radius: 999px;
+	transition: border-color 0.15s ease;
+}
+
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip:hover,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip:focus-visible {
+	background: var(--wp--preset--color--paper);
+	border-color: var(--wp--preset--color--maroon);
+}
+
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip::before,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip::after,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip:hover::before,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip:hover::after {
+	position: static;
+	opacity: 1;
+	animation: none;
+	transform: none;
+	content: none;
+}
+
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip[data-type]::before,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip[data-type]:hover::before {
+	content: attr(data-type);
+	padding: 4px 7px;
+	font: 700 9px/1 var(--wp--preset--font-family--sans);
+	letter-spacing: 0.08em;
+	color: #fff;
+	background: var(--wp--preset--color--maroon);
+	border-radius: 999px;
+}
+
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip[data-size]:not([data-size=""])::after,
+a.soli-file-chip.soli-file-chip.soli-file-chip.soli-file-chip[data-size]:not([data-size=""]):hover::after {
+	content: attr(data-size);
+	font-size: 0.86em;
+	color: var(--wp--preset--color--muted);
+}
+
+/* Oud Goud, a nod to the harmoniekapel's own site: a gold hairline broken
+   by a diamond holding a music note. Gold stays a drawn object here. */
+.soli-oud-goud hr.wp-block-separator.soli-og-divider {
+	position: relative;
+	width: 100%;
+	height: 26px;
+	margin: var(--wp--preset--spacing--50) 0 0;
+	border: 0;
+	opacity: 1;
+	background:
+		linear-gradient(var(--wp--preset--color--gold), var(--wp--preset--color--gold)) left center / calc(50% - 24px) 1px no-repeat,
+		linear-gradient(var(--wp--preset--color--gold), var(--wp--preset--color--gold)) right center / calc(50% - 24px) 1px no-repeat;
+}
+
+.soli-oud-goud hr.wp-block-separator.soli-og-divider::before,
+.soli-oud-goud hr.wp-block-separator.soli-og-divider::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+}
+
+.soli-oud-goud hr.wp-block-separator.soli-og-divider::before {
+	width: 20px;
+	height: 20px;
+	border: 1px solid var(--wp--preset--color--gold);
+	transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.soli-oud-goud hr.wp-block-separator.soli-og-divider::after {
+	width: 12px;
+	height: 12px;
+	background-color: var(--wp--preset--color--gold);
+	transform: translate(-50%, -50%);
+	-webkit-mask: url("../images/icons/music.svg") center / contain no-repeat;
+	mask: url("../images/icons/music.svg") center / contain no-repeat;
+}
+
+.soli-oud-goud .soli-og-divider + * {
+	margin-top: var(--wp--preset--spacing--40) !important;
+}
+
+.soli-oud-goud .soli-og-divider + .wp-block-quote.is-style-soli-quote {
+	margin: var(--wp--preset--spacing--30) 0 var(--wp--preset--spacing--50);
+}
+
+/* Oud Goud: white-and-gold variant of the group page, after their old site.
+   Maroon stays only in the hero's back link. Gold is drawn (rules, borders,
+   button fill under ink text), never used as text on a light ground. */
+body:has(.soli-oud-goud) .soli-group-hero {
+	border-bottom: 1px solid var(--wp--preset--color--gold);
+}
+
+body:has(.soli-oud-goud) .soli-group-hero > .wp-block-cover__background {
+	background: linear-gradient(90deg, var(--wp--preset--color--cream) 0%, var(--wp--preset--color--cream) 40%, rgba(250, 246, 238, 0.86) 100%) !important;
+	opacity: 1 !important;
+}
+
+body:has(.soli-oud-goud) .soli-group-hero .wp-block-post-title,
+body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-lede {
+	color: var(--wp--preset--color--ink) !important;
+}
+
+body:has(.soli-oud-goud) .soli-group-hero .wp-block-post-title::after {
+	content: "";
+	display: block;
+	width: 44px;
+	height: 3px;
+	margin-top: 1.1rem;
+	background: var(--wp--preset--color--gold);
+}
+
+body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a {
+	color: var(--wp--preset--color--maroon);
+}
+
+body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .soli-page-lede {
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .soli-eyebrow {
+	color: var(--wp--preset--color--muted);
+}
+
+.soli-oud-goud .is-style-soli-panel {
+	background: #fff;
+	border-top: 3px solid var(--wp--preset--color--gold);
+}
+
+.soli-oud-goud .is-style-soli-panel > :first-child {
+	padding-top: 1.25rem;
+	padding-bottom: 0;
+	background: none;
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .is-style-soli-panel > :first-child::after {
+	content: "";
+	display: block;
+	width: 36px;
+	height: 2px;
+	margin-top: 0.6rem;
+	background: var(--wp--preset--color--gold);
+}
+
+/* The Oud Goud emblem heads the Praktisch panel; the title below it takes
+   over the header treatment (ink title, gold dash). */
+.soli-oud-goud .is-style-soli-panel > .soli-og-logo:first-child {
+	margin: 0 auto;
+	padding: 1.5rem 1.5rem 0;
+}
+
+.soli-oud-goud .is-style-soli-panel > .soli-og-logo:first-child::after {
+	content: none;
+}
+
+.soli-oud-goud .is-style-soli-panel > .soli-og-logo + .wp-block-heading {
+	margin-top: 0;
+	padding-top: 1.25rem;
+	font-weight: 400;
+}
+
+.soli-oud-goud .is-style-soli-panel > .soli-og-logo + .wp-block-heading + * {
+	padding-top: 1.25rem;
+}
+
+.soli-oud-goud .is-style-soli-panel > .soli-og-logo + .wp-block-heading::after {
+	content: "";
+	display: block;
+	width: 36px;
+	height: 2px;
+	margin-top: 0.6rem;
+	background: var(--wp--preset--color--gold);
+}
+
+.soli-oud-goud .soli-tag-list li {
+	background: #fff;
+	border: 1px solid var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .wp-block-soli-email-cta .soli-email-cta__button {
+	background: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .wp-block-soli-email-cta .soli-email-cta__button:hover,
+.soli-oud-goud .wp-block-soli-email-cta .soli-email-cta__button:focus-visible {
+	background: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--cream);
+}
+
+/* Oud Goud: conductor portrait in the sidebar panel. */
+.soli-oud-goud .soli-og-portrait {
+	margin: 0 0 0.9rem;
+}
+
+.soli-oud-goud .soli-og-portrait img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: var(--wp--custom--card-radius);
+	box-shadow: 0 0 0 1px var(--wp--preset--color--gold);
+}
+
+/* Oud Goud: repertoire and video links as a quiet two-column programme.
+   The title carries the link; the <em> below it holds composer or date. */
+.soli-oud-goud ul.wp-block-list.soli-og-list {
+	columns: 2 15rem;
+	column-gap: var(--wp--preset--spacing--50);
+	margin-top: 0.75rem;
+	padding: 0;
+	list-style: none;
+}
+
+.soli-oud-goud .soli-og-list li {
+	break-inside: avoid;
+	padding: 0.7rem 0;
+	border-bottom: 1px dashed var(--wp--preset--color--sand);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: var(--wp--preset--color--ink);
+}
+
+/* These titles read as headings, so they opt out of the keyword-linker's red
+   string (it skips real headings itself). Its selector outweighs ours, hence
+   the !important. */
+.soli-oud-goud .soli-og-list li a {
+	padding-bottom: 0 !important;
+	background: none !important;
+	font-weight: inherit !important;
+	color: inherit;
+}
+
+.soli-oud-goud .soli-og-list li a::before,
+.soli-oud-goud .soli-og-list li a::after {
+	content: none !important;
+}
+
+.soli-oud-goud .soli-og-list li a:hover,
+.soli-oud-goud .soli-og-list li a:focus-visible {
+	box-shadow: 0 2px 0 var(--wp--preset--color--gold);
+}
+
+/* Repertoire: a play mark at the row's end when the piece has a recording. */
+.soli-oud-goud .soli-og-repertoire li:has(a) {
+	position: relative;
+	padding-right: 2rem;
+}
+
+.soli-oud-goud .soli-og-repertoire li:has(a)::after {
+	content: "";
+	position: absolute;
+	top: 0.85rem;
+	right: 0;
+	width: 18px;
+	height: 18px;
+	background-color: var(--wp--preset--color--gold);
+	-webkit-mask: url("../images/icons/play.svg") center / contain no-repeat;
+	mask: url("../images/icons/play.svg") center / contain no-repeat;
+	pointer-events: none;
+}
+
+.soli-oud-goud .soli-og-repertoire li:has(a:hover)::after,
+.soli-oud-goud .soli-og-repertoire li:has(a:focus-visible)::after {
+	background-color: var(--wp--preset--color--ink);
+}
+
+.soli-oud-goud .soli-og-list li em {
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+	color: var(--wp--preset--color--muted);
+}
+
+/* ---------------------------------------------------------------------------
+   Kids pages: the dino illustrations (assets/images/dinos, core/image with
+   class soli-dino) and the kids card (block style is-style-soli-kids). */
+
+.wp-block-image.soli-dino {
+	margin: 0;
+}
+
+.wp-block-image.soli-dino img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 0;
+	transform-origin: 50% 92%;
+}
+
+.is-style-soli-kids {
+	position: relative;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.is-style-soli-kids:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(26, 26, 46, 0.1);
+}
+
+.is-style-soli-kids > p:not(.soli-eyebrow) {
+	max-width: 62ch;
+}
+
+/* A dino standing on the top edge of a kids card, at the right. The image is
+   the card's last child so the flow gap does not push the eyebrow down. The
+   card's top margin must clear the part of the dino above the edge, whatever
+   margin the editor set, hence !important over the inline style. */
+.wp-block-image.soli-dino-peek {
+	position: absolute;
+	right: 1rem;
+	bottom: calc(100% - 34px);
+	width: 140px;
+	margin: 0 !important;
+}
+
+.wp-block-group.is-style-soli-kids:has(> .soli-dino-peek) {
+	margin-block-start: 7.25rem !important;
+}
+
+/* Floated next to a page title. A constrained section floats .alignright to
+   its padding edge; the margin pulls it back to the content edge. */
+/* A dino standing on top of the sidebar panel or card right below it. */
+.wp-block-image.soli-dino-perch {
+	width: clamp(110px, 45%, 170px);
+	margin: 0 auto -10px !important;
+	position: relative;
+	z-index: 1;
+}
+
+.wp-block-image.soli-dino-perch + * {
+	margin-block-start: 0 !important;
+}
+
+/* A row of dinos on a gold stage line; with captions it becomes the
+   "kies je instrument" band. */
+.wp-block-group.soli-dino-band {
+	gap: 0.25rem 0.75rem;
+	align-items: flex-end;
+	justify-content: center;
+}
+
+.soli-dino-band > .wp-block-image.soli-dino {
+	flex: 1 1 0;
+	min-width: 0;
+	max-width: 140px;
+	margin: 0;
+}
+
+.soli-dino-band > .soli-dino:nth-child(odd) img {
+	rotate: -2deg;
+}
+
+.soli-dino-band > .soli-dino:nth-child(even) img {
+	rotate: 2deg;
+}
+
+.soli-dino-band:not(:has(figcaption)) {
+	padding-bottom: 0.4rem;
+	background: linear-gradient(var(--wp--preset--color--gold), var(--wp--preset--color--gold)) bottom center / min(100%, 34rem) 2px no-repeat;
+}
+
+.soli-dino-band figcaption {
+	margin: 0.35rem 0 0;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	text-align: center;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-dino-band figcaption::before {
+	content: "";
+	display: block;
+	width: 24px;
+	height: 2px;
+	margin: 0 auto 0.45rem;
+	background: var(--wp--preset--color--gold);
+}
+
+/* A dino linked to a video carries a small play badge. */
+.soli-dino-band > .soli-dino > a {
+	position: relative;
+	display: block;
+	border-radius: 0.5rem;
+}
+
+.soli-dino-band > .soli-dino > a::after {
+	content: "";
+	position: absolute;
+	right: 4%;
+	bottom: 4%;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	background: var(--wp--preset--color--maroon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3.5 2.2v5.6L8 5z' fill='white'/%3E%3C/svg%3E") center / 14px no-repeat;
+	box-shadow: 0 2px 6px rgba(26, 26, 46, 0.25);
+	transition: transform 0.2s ease;
+}
+
+.soli-dino-band > .soli-dino > a:hover::after,
+.soli-dino-band > .soli-dino > a:focus-visible::after {
+	transform: scale(1.15);
+}
+
+.soli-dino-band > .soli-dino > a:focus-visible {
+	outline: 2px solid var(--wp--preset--color--maroon);
+	outline-offset: 4px;
+}
+
+@container soli (max-width: 599.98px) {
+	.wp-block-group.soli-dino-band {
+		gap: 0.25rem 0.5rem;
+	}
+
+	/* Labelled bands go four to a row so the instrument names fit. */
+	.soli-dino-band:has(figcaption) > .wp-block-image.soli-dino {
+		flex: 0 0 calc((100% - 1.5rem) / 4);
+	}
+
+	.soli-dino-band figcaption {
+		font-size: 10px;
+		letter-spacing: 0.04em;
+	}
+
+	.wp-block-image.soli-dino-peek {
+		width: 110px;
+		bottom: calc(100% - 26px);
+	}
+
+	.wp-block-group.is-style-soli-kids:has(> .soli-dino-peek) {
+		margin-block-start: 6rem !important;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.soli-dino:hover img,
+	.is-style-soli-kids:hover .soli-dino img {
+		animation: soli-dino-wiggle 0.7s ease-in-out;
+	}
+}
+
+@keyframes soli-dino-wiggle {
+	0%,
+	100% {
+		transform: none;
+	}
+
+	25% {
+		transform: translateY(-6px) rotate(-4deg);
+	}
+
+	50% {
+		transform: translateY(-2px) rotate(3deg);
+	}
+
+	75% {
+		transform: translateY(-4px) rotate(-2deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.is-style-soli-kids,
+	.is-style-soli-kids:hover {
+		transition: none;
+		transform: none;
+	}
+}
+
+/* ---------------------------------------------------------------------------
+   News post templates: single.html (Programmaboekje), single-maroon.html and
+   single-brief.html. Most posts come from Facebook with one image that is
+   often a portrait poster, so no template crops the featured image. */
+
+.soli-post-byline.soli-post-byline {
+	flex-wrap: wrap;
+	row-gap: 0.4rem;
+}
+
+.soli-post-byline__date {
+	margin: 0;
+	font-weight: 400;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12.5px;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--muted);
+}
+
+.soli-post-byline__date::before {
+	content: "·";
+	margin-right: 1rem;
+}
+
+/* Featured image on a paper mount, centred at its own aspect ratio. */
+.wp-block-post-featured-image.soli-post-mat {
+	display: flex;
+	justify-content: center;
+	padding: clamp(12px, 3cqi, 40px);
+	background: var(--wp--preset--color--paper);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--custom--card-radius);
+}
+
+.wp-block-post-featured-image.soli-post-mat img {
+	width: auto;
+	max-width: 100%;
+	max-height: 640px;
+	border-radius: 4px;
+}
+
+/* A post with an image carousel shows its photos there; the featured image
+   is usually the carousel's first photo, so it would show twice. */
+main:has(.wp-block-soli-image-carousel) :is(.soli-post-mat, .soli-post-band__image, .soli-post-brief__image) {
+	display: none;
+}
+
+/* Maroon band: centred head on the maroon gradient, featured image in a white
+   frame that overlaps the band's lower edge. */
+.soli-post-band {
+	text-align: center;
+	padding-bottom: var(--wp--preset--spacing--60);
+}
+
+main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-band-media .soli-post-band__image) {
+	padding-bottom: clamp(7.5rem, 16cqi, 11rem);
+}
+
+.soli-post-band .soli-post-back a,
+.soli-post-band .soli-post-back a:hover {
+	color: var(--wp--preset--color--gold);
+}
+
+.soli-post-band__date {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	letter-spacing: 0.26em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--gold);
+}
+
+.soli-post-title.soli-post-title--band {
+	max-width: 20ch;
+	margin-inline: auto;
+	color: var(--wp--preset--color--cream);
+}
+
+.soli-post-title--band::after {
+	content: "";
+	display: block;
+	width: 44px;
+	height: 3px;
+	margin: 1.6rem auto 0;
+	background: var(--wp--preset--color--gold);
+}
+
+.soli-post-band-media .soli-post-band__image {
+	width: fit-content;
+	margin: calc(-1 * clamp(5.5rem, 12cqi, 8.5rem)) auto 0;
+	padding: 10px;
+	background: var(--wp--preset--color--white);
+	border-radius: var(--wp--custom--card-radius);
+	box-shadow: 0 40px 70px -35px rgba(26, 26, 46, 0.55);
+}
+
+.soli-post-band-media .soli-post-band__image img {
+	width: auto;
+	max-width: 100%;
+	max-height: 620px;
+	border-radius: 6px;
+}
+
+/* Brief: text first. Date between hairlines, centred title with a gold
+   ornament, drop cap, and the featured image after the text. */
+.soli-post-brief__date {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin: 0;
+	text-align: center;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--muted);
+}
+
+.soli-post-brief__date::before,
+.soli-post-brief__date::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: var(--wp--preset--color--line);
+}
+
+.soli-post-title.soli-post-title--brief {
+	max-width: 20ch;
+	margin-inline: auto;
+	font-size: clamp(32px, 4cqi, 50px);
+}
+
+.soli-post-title--brief::after {
+	content: "♪ ♪ ♪" / "";
+	display: block;
+	margin-top: 1.2rem;
+	text-indent: 0.6em;
+	font-family: var(--wp--preset--font-family--serif);
+	font-size: 24px;
+	letter-spacing: 0.6em;
+	color: var(--wp--preset--color--gold);
+}
+
+.soli-post-content--brief {
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.soli-post-content--brief > p {
+	font-size: 18px;
+	line-height: 1.65;
+}
+
+/* No drop cap on a one-paragraph post: a single line then wraps around it. */
+.soli-post-content--brief > p:first-child:not(:last-child)::first-letter {
+	float: left;
+	padding: 0.12em 0.12em 0 0;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: 3.6em;
+	line-height: 0.8;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-post-brief .soli-post-brief__image {
+	width: fit-content;
+	margin-top: var(--wp--preset--spacing--50);
+	margin-inline: auto;
+}
+
+.soli-post-brief .soli-post-brief__image img {
+	width: auto;
+	max-width: 100%;
+	max-height: 560px;
+	border-radius: var(--wp--custom--card-radius);
+	box-shadow: 0 0 0 1px var(--wp--preset--color--line),
+		0 30px 60px -30px rgba(26, 26, 46, 0.25);
+}
+
+/* ---------------------------------------------------------------------------
+   Word lid (content/pages/page-word-lid.php). Each section is a full-width
+   scene with a lot of air around one idea; the chooser at the top jumps to the
+   section for players, children or adult beginners. */
+
+.soli-join-scene {
+	scroll-margin-top: 3rem;
+}
+
+.soli-join-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	align-content: center;
+	min-height: min(calc(100svh - 6rem), 980px);
+}
+
+/* Grid items with auto inline margins shrink to fit; keep the constrained widths. */
+.soli-join-hero > * {
+	width: 100%;
+}
+
+.soli-join-title.soli-join-title {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: clamp(48px, 7vw, 104px);
+	font-weight: 700;
+	line-height: 0.95;
+	letter-spacing: -0.025em;
+	color: var(--wp--preset--color--ink);
+}
+
+.soli-join-title em {
+	font-weight: 400;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-lede {
+	max-width: 52ch;
+	font-size: clamp(18px, 1.5vw, 21px);
+	line-height: 1.6;
+	color: #3a3a3e;
+}
+
+.wp-block-column > .soli-join-intro ~ p {
+	max-width: 52ch;
+	font-size: clamp(18px, 1.5vw, 21px);
+	line-height: 1.6;
+	color: #3a3a3e;
+}
+
+/* One scale on this page: 12 labels, 14 pills and notes, 16 body, lede. */
+.soli-join-scene .soli-tag-list li {
+	font-size: 14px;
+}
+
+.soli-join-scene .soli-fact-value {
+	font-size: 16px;
+}
+
+.soli-join-scene .soli-card-ink .has-large-font-size {
+	font-size: clamp(18px, 1.5vw, 21px) !important;
+}
+
+.soli-join-why .soli-join-lede {
+	color: rgba(255, 255, 255, 0.85);
+}
+
+.soli-join-intro > .wp-block-heading {
+	margin-top: 0.25rem;
+}
+
+/* Chooser: three tiles, each wholly clickable through its title link.
+   auto-fit instead of core's auto-fill, so three tiles span the row. */
+.soli-join-choices.soli-join-choices {
+	grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+}
+
+.soli-join-stats.soli-join-stats {
+	grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+}
+
+/* Stacked tiles: room for the dino above the kids tile. */
+@container soli (max-width: 599.98px) {
+	.soli-join-choices.soli-join-choices {
+		row-gap: 5rem;
+	}
+
+	.wp-block-image.soli-join-choice__dino {
+		width: 92px;
+		bottom: calc(100% - 22px);
+	}
+}
+
+.soli-join-choice {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40) var(--wp--preset--spacing--40);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--custom--card-radius);
+	background: var(--wp--preset--color--white);
+	transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.soli-join-choice > * {
+	margin: 0;
+}
+
+.soli-join-choice:hover,
+.soli-join-choice:focus-within {
+	transform: translateY(-4px);
+	border-color: var(--wp--preset--color--maroon);
+	box-shadow: 0 18px 40px -24px rgba(26, 26, 46, 0.35);
+}
+
+.soli-join-choice:has(a:focus-visible) {
+	outline: 3px solid var(--wp--preset--color--maroon);
+	outline-offset: 3px;
+}
+
+.soli-join-choice__who {
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-choice__title.soli-join-choice__title {
+	font-size: clamp(24px, 2.2vw, 30px);
+	line-height: 1.15;
+}
+
+.soli-join-choice__title a {
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+
+.soli-join-choice__title a:focus-visible {
+	outline: none;
+}
+
+.soli-join-choice__title a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+
+.soli-join-choice__go {
+	margin-top: auto !important;
+	padding-top: 0.75rem;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--maroon);
+}
+
+.wp-block-image.soli-join-choice__dino {
+	position: absolute;
+	right: 0.75rem;
+	bottom: calc(100% - 28px);
+	width: 112px;
+	margin: 0 !important;
+	pointer-events: none;
+}
+
+.soli-join-choice--kids:hover .soli-dino img {
+	animation: soli-dino-wiggle 0.7s ease-in-out;
+}
+
+.soli-join-hero__note {
+	margin-top: var(--wp--preset--spacing--40) !important;
+}
+
+/* Orchestra finder: printed-programme rows divided by hairlines. */
+.soli-join-orks {
+	border-top: 1px solid var(--wp--preset--color--line);
+}
+
+.soli-join-ork {
+	display: grid;
+	gap: 0.5rem;
+	padding: 1.5rem 0;
+	border-bottom: 1px solid var(--wp--preset--color--line);
+}
+
+.soli-join-ork > * {
+	margin: 0;
+}
+
+.soli-join-ork__name.soli-join-ork__name {
+	font-size: 22px;
+	line-height: 1.15;
+}
+
+.soli-join-ork__name a {
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+
+.soli-join-ork__name a:hover,
+.soli-join-ork__name a:focus-visible {
+	color: var(--wp--preset--color--maroon);
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.15em;
+}
+
+.soli-join-ork__about {
+	max-width: 56ch;
+	color: #3a3a3e;
+}
+
+.soli-join-ork__tags.soli-join-ork__tags {
+	margin: 0;
+}
+
+.soli-join-ork__tags li {
+	white-space: nowrap;
+}
+
+@container soli (min-width: 782px) {
+	.soli-join-ork {
+		grid-template-columns: 15rem 1fr auto;
+		align-items: baseline;
+		column-gap: var(--wp--preset--spacing--50);
+	}
+
+	.soli-join-ork__tags.soli-join-ork__tags {
+		justify-content: flex-end;
+	}
+}
+
+.soli-join-actions .wp-block-soli-email-cta {
+	margin: 0;
+}
+
+.soli-join-skip a {
+	font-family: var(--wp--preset--font-family--sans);
+	color: var(--wp--preset--color--muted);
+	text-decoration: none;
+}
+
+.soli-join-skip a:hover {
+	color: var(--wp--preset--color--maroon);
+}
+
+/* Children's route: each step has its dino standing on a gold rule, like a timeline. */
+.wp-block-image.soli-join-route__dino {
+	padding-bottom: 0.4rem;
+	border-bottom: 2px solid var(--wp--preset--color--gold);
+}
+
+.wp-block-image.soli-join-route__dino img {
+	width: clamp(88px, 9vw, 128px);
+}
+
+.soli-join-route__step > .soli-join-route__dino + * {
+	margin-top: 1.25rem;
+}
+
+.soli-join-route__step > * {
+	margin: 0;
+}
+
+.soli-join-route__when {
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-route__name.soli-join-route__name {
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+.soli-join-route__name a {
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+
+.soli-join-route__name a:hover {
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-route__step p:last-child {
+	color: #3a3a3e;
+}
+
+/* Waarom Soli: big figures in gold on the maroon band (gold is legal here). */
+.soli-join-why a {
+	color: #fff;
+}
+
+.soli-join-stat {
+	margin: 0;
+	padding-top: 1rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.25);
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 14px;
+	line-height: 1.4;
+	color: rgba(255, 255, 255, 0.8);
+}
+
+.soli-join-stat strong {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-family: var(--wp--preset--font-family--display);
+	font-size: clamp(44px, 5vw, 72px);
+	font-weight: 700;
+	line-height: 1;
+	color: var(--wp--preset--color--gold);
+}
+
+/* Fixed, not inline: WordPress makes inline sizes fluid and they drop below body text on phones. */
+.soli-join-scene h3.wp-block-heading,
+.soli-join-scene .is-style-soli-panel > h2.wp-block-heading {
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+/* Grid cells stretch to the row height; keep heading and text together at the top. */
+.soli-join-scene .soli-reason {
+	align-content: start;
+}
+
+.soli-join-reasons p {
+	color: rgba(255, 255, 255, 0.85);
+}
+
+/* Price cards. */
+.soli-join-price {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--custom--card-radius);
+	background: var(--wp--preset--color--white);
+}
+
+.soli-join-price:last-child {
+	background: var(--wp--preset--color--paper);
+	border-color: var(--wp--preset--color--sand);
+}
+
+.soli-join-price > * {
+	margin: 0;
+}
+
+.soli-join-price__amount {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: clamp(42px, 4.5vw, 60px);
+	font-weight: 700;
+	line-height: 1;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-price__amount span {
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: 14px;
+	font-weight: 500;
+	color: var(--wp--preset--color--muted);
+}
+
+.soli-join-price__list {
+	margin-top: 1rem !important;
+	padding: 0;
+	list-style: none;
+}
+
+.soli-join-price__list li {
+	padding: 0.65rem 0;
+	border-top: 1px solid var(--wp--preset--color--line);
+	line-height: 1.45;
+}
+
+.soli-join-price:last-child .soli-join-price__list li {
+	border-top-color: var(--wp--preset--color--sand);
+}
+
+/* Zo werkt muziekles: the usual lesson length set large, the help list beside it. */
+.soli-join-lesson-price {
+	padding-top: var(--wp--preset--spacing--40);
+	border-top: 1px solid var(--wp--preset--color--sand);
+}
+
+.soli-join-lesson-price > .soli-join-price__amount + p {
+	margin-top: 1rem;
+}
+
+.soli-join-helps .soli-reason > * {
+	margin: 0;
+}
+
+.soli-join-helps .soli-reason p {
+	color: #3a3a3e;
+}
+
+/* Sign-up steps. */
+.soli-join-step > * {
+	margin: 0;
+}
+
+.soli-join-step__number {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: 72px;
+	font-weight: 400;
+	font-style: italic;
+	line-height: 1;
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-join-step__title.soli-join-step__title {
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+.soli-join-step p:last-child {
+	color: #3a3a3e;
+}
+
+.soli-join-downloads li {
+	background: var(--wp--preset--color--white);
+}
+
+.soli-join-downloads a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.is-style-soli-panel ul.soli-join-checks {
+	padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.soli-join-downloads li:hover {
+	background: var(--wp--preset--color--sand);
+}
+
+.soli-join-faq summary {
+	font-size: 16px;
+	padding-block: 1.15rem;
+}
+
+/* Scenes rise into view as you scroll; browsers without scroll-driven
+   animations just show them. */
+@media (prefers-reduced-motion: no-preference) {
+	html:has(.soli-join-scene) {
+		scroll-behavior: smooth;
+	}
+
+	@supports (animation-timeline: view()) {
+		.soli-join-scene:not(.soli-join-hero) > * {
+			animation: soli-join-rise linear both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 60%;
+		}
+	}
+}
+
+@keyframes soli-join-rise {
+	from {
+		opacity: 0;
+		transform: translateY(32px);
+	}
+
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.soli-join-choice,
+	.soli-join-choice:hover,
+	.soli-join-choice:focus-within {
+		transition: none;
+		transform: none;
+	}
+
+	.soli-join-choice--kids:hover .soli-dino img {
+		animation: none;
 	}
 }

@@ -3,7 +3,7 @@
  * Appearance → Soli setup: run the site initializer from wp-admin.
  *
  * Exists so the page structure can be installed on a real host (dev.soli.nl,
- * production) where bin/setup.sh — which drives the local wp-env containers —
+ * production) where bin/setup.sh (which drives the local wp-env containers)
  * cannot reach.
  *
  * @package Soli_Gutenberg_Theme
@@ -78,8 +78,12 @@ final class Setup_Screen {
 				$report = Site_Initializer::seed_demo_content();
 			} elseif ( 'menu' === $action ) {
 				$report = Main_Menu::install();
+			} elseif ( 'overwrite' === $action ) {
+				$report = self::overwrite();
 			}
 		}
+
+		$changed = Site_Initializer::changed_items();
 
 		$total    = count( Content_Manifest::pages() ) + count( Content_Manifest::groups() ) + 1;
 		$existing = self::count_existing_pages();
@@ -105,13 +109,54 @@ final class Setup_Screen {
 			<div class="card">
 				<h2><?php esc_html_e( 'Paginastructuur', 'soli-gutenberg-theme' ); ?></h2>
 				<p>
-					<?php esc_html_e( 'Maakt alle pagina\'s aan met de juiste hiërarchie, paginasjablonen en startinhoud uit de thema-patronen, en zet de voorpagina en berichtenpagina goed. Bestaande pagina\'s worden overgeslagen — herhaald uitvoeren is veilig en overschrijft niets.', 'soli-gutenberg-theme' ); ?>
+					<?php esc_html_e( 'Maakt alle pagina\'s aan met de juiste hiërarchie, paginasjablonen en startinhoud uit de thema-patronen, en zet de voorpagina en berichtenpagina goed. Bestaande pagina\'s worden overgeslagen. Herhaald uitvoeren is veilig en overschrijft niets.', 'soli-gutenberg-theme' ); ?>
 				</p>
 				<form method="post">
 					<?php wp_nonce_field( 'soli_setup' ); ?>
 					<input type="hidden" name="soli_action" value="pages" />
 					<?php submit_button( __( 'Paginastructuur aanmaken', 'soli-gutenberg-theme' ), 'primary', 'submit', false ); ?>
 				</form>
+			</div>
+
+			<div class="card soli-setup-overwrite">
+				<h2><?php esc_html_e( 'Pagina\'s terugzetten naar het thema', 'soli-gutenberg-theme' ); ?></h2>
+				<?php if ( empty( $changed ) ) : ?>
+					<p><?php esc_html_e( 'Alle pagina\'s en berichten uit het thema komen overeen met de themaversie.', 'soli-gutenberg-theme' ); ?></p>
+				<?php else : ?>
+					<p>
+						<?php esc_html_e( 'Deze pagina\'s en berichten wijken af van de versie in het thema, bijvoorbeeld omdat iemand ze in de editor heeft aangepast of omdat het thema nieuwere inhoud heeft.', 'soli-gutenberg-theme' ); ?>
+					</p>
+					<div class="notice notice-warning inline">
+						<p>
+							<strong><?php esc_html_e( 'Let op:', 'soli-gutenberg-theme' ); ?></strong>
+							<?php esc_html_e( 'de aangevinkte items krijgen de inhoud, titel, bovenliggende pagina en het sjabloon uit het thema. Wijzigingen die in de editor zijn gemaakt verdwijnen van de site. De huidige versie blijft als revisie bewaard, zodat je die in de editor kunt terugzetten. Adres, kinderpagina\'s en menulinks blijven gewoon werken.', 'soli-gutenberg-theme' ); ?>
+						</p>
+					</div>
+					<form method="post">
+						<?php wp_nonce_field( 'soli_setup' ); ?>
+						<input type="hidden" name="soli_action" value="overwrite" />
+						<fieldset>
+							<legend class="screen-reader-text"><?php esc_html_e( 'Te vervangen items', 'soli-gutenberg-theme' ); ?></legend>
+							<?php foreach ( $changed as $key => $post_id ) : ?>
+								<p>
+									<label>
+										<input type="checkbox" name="soli_overwrite[]" value="<?php echo esc_attr( $key ); ?>" />
+										<?php echo esc_html( get_the_title( $post_id ) ); ?>
+										<code><?php echo esc_html( $key ); ?></code>
+									</label>
+									<a href="<?php echo esc_url( get_permalink( $post_id ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'bekijken', 'soli-gutenberg-theme' ); ?></a>
+								</p>
+							<?php endforeach; ?>
+						</fieldset>
+						<p>
+							<label>
+								<input type="checkbox" name="soli_overwrite_confirm" value="1" required />
+								<?php esc_html_e( 'Ik begrijp dat de aangevinkte items worden overschreven.', 'soli-gutenberg-theme' ); ?>
+							</label>
+						</p>
+						<?php submit_button( __( 'Aangevinkte items vervangen', 'soli-gutenberg-theme' ), 'delete', 'submit', false ); ?>
+					</form>
+				<?php endif; ?>
 			</div>
 
 			<div class="card">
@@ -142,6 +187,40 @@ final class Setup_Screen {
 	}
 
 	/**
+	 * Handle the overwrite form: only items that still differ are touched.
+	 *
+	 * Called after check_admin_referer() in render().
+	 *
+	 * @return array{created: string[], skipped: string[], overwritten?: string[], warnings?: string[]} Run report.
+	 */
+	private static function overwrite(): array {
+		// phpcs:disable WordPress.Security.NonceVerification.Missing -- verified in render().
+		if ( empty( $_POST['soli_overwrite_confirm'] ) ) {
+			return array(
+				'created'  => array(),
+				'skipped'  => array(),
+				'warnings' => array( __( 'Niets vervangen: vink eerst aan dat je begrijpt dat de items worden overschreven.', 'soli-gutenberg-theme' ) ),
+			);
+		}
+
+		$asked = isset( $_POST['soli_overwrite'] ) && is_array( $_POST['soli_overwrite'] )
+			? array_map( 'sanitize_key', wp_unslash( $_POST['soli_overwrite'] ) )
+			: array();
+		// phpcs:enable
+
+		$keys = array_values( array_intersect( array_keys( Site_Initializer::changed_items() ), $asked ) );
+		if ( empty( $keys ) ) {
+			return array(
+				'created'  => array(),
+				'skipped'  => array(),
+				'warnings' => array( __( 'Niets vervangen: er was geen afwijkend item aangevinkt.', 'soli-gutenberg-theme' ) ),
+			);
+		}
+
+		return Site_Initializer::init_pages( $keys );
+	}
+
+	/**
 	 * Print the result of a run.
 	 *
 	 * @param array{created: string[], skipped: string[]} $report Run report.
@@ -162,6 +241,17 @@ final class Setup_Screen {
 		}
 		?>
 		<div class="notice notice-success">
+			<?php if ( ! empty( $report['overwritten'] ) ) : ?>
+				<p>
+					<?php
+					printf(
+						/* translators: %s: comma-separated list of replaced items. */
+						esc_html__( 'Vervangen door de themaversie: %s', 'soli-gutenberg-theme' ),
+						esc_html( implode( ', ', $report['overwritten'] ) )
+					);
+					?>
+				</p>
+			<?php endif; ?>
 			<p>
 				<?php
 				printf(
@@ -205,6 +295,7 @@ final class Setup_Screen {
 			)
 		);
 
-		return count( $found );
+		// Pages sharing a slug elsewhere on the site would push this past the total.
+		return min( count( $found ), count( $slugs ) );
 	}
 }

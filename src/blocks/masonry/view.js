@@ -1,9 +1,9 @@
 /**
- * soli/masonry — Interactivity API store.
+ * soli/masonry: Interactivity API store.
  *
  * Takes the block's items (the children of an inner core/query → post-template,
  * or the block's own direct children as a fallback) and packs them into N
- * columns, appending each item to whichever column is currently shortest —
+ * columns, appending each item to whichever column is currently shortest:
  * true masonry rather than the round-robin of the source tutorial.
  *
  * Column count is responsive (mobile ≤ 600px, tablet ≤ 900px, else desktop),
@@ -100,6 +100,12 @@ function pack( root, ctx ) {
 		root.classList.add( 'is-enhanced' );
 	}
 
+	// Emptying the grid shrinks the page for a moment, and browsers without
+	// scroll anchoring (Safari) then clamp the scroll position to the top of
+	// the grid. Hold the old height while re-packing and restore the scroll.
+	const scrollY = window.scrollY;
+	l.grid.style.minHeight = `${ l.grid.offsetHeight }px`;
+
 	// Rebuild empty columns.
 	l.grid.textContent = '';
 	const columns = [];
@@ -121,6 +127,11 @@ function pack( root, ctx ) {
 			}
 		}
 		target.appendChild( item );
+	}
+
+	l.grid.style.minHeight = '';
+	if ( window.scrollY !== scrollY ) {
+		window.scrollTo( { top: scrollY, behavior: 'instant' } );
 	}
 
 	l.columns = cols;
@@ -159,7 +170,7 @@ function observeImages( root, ctx, nodes ) {
 /**
  * "Meer nieuws" load-more: fetch the next paginated page of the same news
  * index, lift its masonry cards out of the response, append them to the packed
- * items and re-pack — so batches accumulate instead of replacing each other.
+ * items and re-pack, so batches accumulate instead of replacing each other.
  *
  * Progressive enhancement: the button is the core query-pagination-next link,
  * so without JS (or if a fetch fails) it still navigates to the next page.

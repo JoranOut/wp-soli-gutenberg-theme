@@ -6,7 +6,7 @@ test.use( { viewport: { width: 480, height: 900 } } );
 test.describe( 'Soli blocks', () => {
 	/**
 	 * A slider page over two group pages, all created per test by the `content`
-	 * fixture — which also gives them explicit slugs, so two parallel workers
+	 * fixture, which also gives them explicit slugs, so two parallel workers
 	 * cannot be handed the same URL (see tests/e2e/fixtures.js).
 	 *
 	 * @param {Object} content The content fixture.

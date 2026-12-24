@@ -39,14 +39,14 @@
 			<?php // Fallback until the menu is installed. The "Word lid" navigation-link is hidden on desktop (CSS) and only surfaces inside the mobile overlay, mirroring the standalone button below. ?>
 			<!-- wp:navigation {"overlayMenu":"mobile","layout":{"type":"flex","justifyContent":"right"}} -->
 				<!-- wp:page-list /-->
-				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Word lid', 'nav', 'soli-gutenberg-theme' ); ?>","url":"<?php echo esc_url( home_url( '/vereniging/#lid-worden' ) ); ?>","kind":"custom","className":"soli-mobile-cta"} /-->
+				<!-- wp:navigation-link {"label":"<?php echo esc_attr_x( 'Word lid', 'nav', 'soli-gutenberg-theme' ); ?>","url":"<?php echo esc_url( home_url( '/word-lid/' ) ); ?>","kind":"custom","className":"soli-mobile-cta"} /-->
 			<!-- /wp:navigation -->
 			<?php endif; ?>
 
 			<!-- wp:buttons {"className":"soli-header-cta"} -->
 			<div class="wp-block-buttons soli-header-cta">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/vereniging/#lid-worden' ) ); ?>"><?php esc_html_e( 'Word lid', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Word lid', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

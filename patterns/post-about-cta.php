@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Over Soli — afbeelding met tekst en cta
+ * Title: Over Soli: afbeelding met tekst en cta
  * Slug: soli-gutenberg-theme/post-about-cta
  * Categories: soli
  * Description: Afbeelding naast een korte uitleg over Soli met links en een oproep om lid te worden, voor onderaan een aankondiging.
@@ -26,7 +26,7 @@
 		<!-- wp:buttons -->
 		<div class="wp-block-buttons">
 			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/vereniging/#lid-worden' ) ); ?>"><?php esc_html_e( 'Alles over lid worden →', 'soli-gutenberg-theme' ); ?></a></div>
+			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Alles over lid worden →', 'soli-gutenberg-theme' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->

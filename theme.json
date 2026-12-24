@@ -112,7 +112,7 @@
 				{
 					"slug": "huge",
 					"name": "Hero",
-					"size": "clamp(56px, 8vw, 120px)",
+					"size": "clamp(44px, 8vw + 12px, 120px)",
 					"fluid": false
 				}
 			]
@@ -335,6 +335,16 @@
 		{
 			"name": "single-aankondiging",
 			"title": "Aankondiging",
+			"postTypes": [ "post" ]
+		},
+		{
+			"name": "single-maroon",
+			"title": "Bericht met maroon kop",
+			"postTypes": [ "post" ]
+		},
+		{
+			"name": "single-brief",
+			"title": "Bericht als brief",
 			"postTypes": [ "post" ]
 		}
 	]

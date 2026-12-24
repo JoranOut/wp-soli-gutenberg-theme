@@ -7,9 +7,11 @@
  * @package Soli_Gutenberg_Theme
  */
 
+use Soli\GutenbergTheme\Placeholder_Image;
+
 ?>
-<!-- wp:group {"tagName":"section","backgroundColor":"paper","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->
-<section class="wp-block-group alignfull has-paper-background-color has-background" style="padding-top:80px;padding-bottom:80px">
+<!-- wp:group {"tagName":"section","backgroundColor":"white","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->
+<section class="wp-block-group alignfull has-white-background-color has-background" style="padding-top:80px;padding-bottom:80px">
 	<!-- wp:columns {"align":"wide","verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide are-vertically-aligned-center">
 		<!-- wp:column {"verticalAlignment":"center"} -->
@@ -38,8 +40,8 @@
 
 		<!-- wp:column {"verticalAlignment":"center"} -->
 		<div class="wp-block-column is-vertically-aligned-center">
-			<!-- wp:image {"sizeSlug":"large","className":"soli-card-media"} -->
-			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/demo/trumpet-kids.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Jonge muzikanten van Soli tijdens een repetitie', 'soli-gutenberg-theme' ); ?>"/></figure>
+			<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media"} -->
+			<figure class="wp-block-image size-large soli-card-media"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Jonge muzikanten van Soli tijdens een repetitie', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->

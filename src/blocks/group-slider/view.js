@@ -1,5 +1,5 @@
 /**
- * soli/group-slider — Interactivity API store.
+ * soli/group-slider: Interactivity API store.
  *
  * Port of the mockup's soli-slider.js: tiles-per-view is decided by CSS
  * (1–4 across breakpoints); this store measures how many fit, pages by one

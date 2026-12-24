@@ -1,4 +1,4 @@
-/* soli/group-slider — slider chrome (mockup .soli-slider, §6). */
+/* soli/group-slider: slider chrome (mockup .soli-slider, §6). */
 .wp-block-soli-group-slider.soli-slider {
 	position: relative;
 
@@ -12,7 +12,7 @@
 		display: flex;
 	}
 
-	/* Shutter transition — an oversized panel pair that rotates, closes, swaps, opens. */
+	/* Shutter transition: an oversized panel pair that rotates, closes, swaps, opens. */
 	.soli-shutters {
 		position: absolute;
 		inset: -50%;
@@ -92,7 +92,7 @@
 		letter-spacing: 0.04em;
 	}
 
-	/* Name strip — shows every group, doubles as slide nav. */
+	/* Name strip: shows every group, doubles as slide nav. */
 	.soli-slider-nav {
 		display: flex;
 		flex-wrap: wrap;

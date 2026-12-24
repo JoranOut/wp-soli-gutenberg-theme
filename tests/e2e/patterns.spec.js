@@ -6,7 +6,7 @@ test.describe( 'Soli patterns', () => {
 
 		// Hero.
 		await expect(
-			page.locator( 'h1', { hasText: 'De IJmuider' } )
+			page.locator( 'h1', { hasText: 'Samen muziek' } )
 		).toBeVisible();
 
 		// Welcome section.
@@ -14,11 +14,17 @@ test.describe( 'Soli patterns', () => {
 			page.locator( 'h2', { hasText: 'Welkom bij Soli.' } )
 		).toBeVisible();
 
-		// Agenda teaser placeholder rows (event plugin comes later).
-		await expect( page.locator( '.soli-agenda-list' ).first() ).toBeVisible();
-		await expect(
-			page.locator( '.soli-placeholder-note' ).first()
-		).toBeVisible();
+		// Agenda teaser: soli/event-view-list from wp-soli-event-plugin. Without
+		// the plugin the block renders nothing and the band hides itself.
+		await expect( page.getByText( 'Voorbeeldweergave' ) ).toHaveCount( 0 );
+		const teaser = page.locator( '.soli-event-section', {
+			hasText: 'Binnenkort in de agenda',
+		} );
+		if ( await teaser.locator( '[data-events_per_page]' ).count() ) {
+			await expect( teaser ).toBeVisible();
+		} else {
+			await expect( teaser ).toBeHidden();
+		}
 
 		// Group slider with the seeded groups. The seed fills it with every
 		// orchestra/ensemble, so assert a working carousel with several tiles
@@ -35,21 +41,25 @@ test.describe( 'Soli patterns', () => {
 		).toBeVisible();
 	} );
 
-	test( 'orkesten overview and group detail pages render', async ( { page } ) => {
+	test( 'orkesten overview and group detail pages render', async ( {
+		page,
+	} ) => {
 		await page.goto( '/orkesten-en-groepen/' );
 		await expect(
 			page.locator( 'h1', { hasText: 'Orkesten en groepen' } )
 		).toBeVisible();
 
 		// The pattern resolves the seeded group pages by slug, so the overview
-		// must show real linked cards — an empty catalogue is a regression.
+		// must show real linked cards; an empty catalogue is a regression.
 		await expect( page.locator( 'a.soli-og-card' ).first() ).toBeVisible();
 		expect(
 			await page.locator( 'a.soli-og-card' ).count()
 		).toBeGreaterThanOrEqual( 10 );
 
 		await page.goto( '/orkesten-en-groepen/funband/' );
-		await expect( page.locator( 'h1', { hasText: 'Funband' } ) ).toBeVisible();
+		await expect(
+			page.locator( 'h1', { hasText: 'Funband' } )
+		).toBeVisible();
 		await expect(
 			page.locator( 'h2', { hasText: 'Praktisch' } )
 		).toBeVisible();
@@ -59,7 +69,9 @@ test.describe( 'Soli patterns', () => {
 		await page.goto( '/orkesten-en-groepen/bigband/' );
 
 		const stage = page.locator( '.soli-video-stage' );
-		await expect( stage.locator( 'h1', { hasText: 'Bigband' } ) ).toBeVisible();
+		await expect(
+			stage.locator( 'h1', { hasText: 'Bigband' } )
+		).toBeVisible();
 		await expect(
 			stage.locator( '.wp-block-embed-youtube' )
 		).toBeVisible();
@@ -68,13 +80,17 @@ test.describe( 'Soli patterns', () => {
 		// means the page fell back to the Groepspagina hero.
 		await expect( page.locator( 'h1' ) ).toHaveCount( 1 );
 
-		await expect( page.locator( '.soli-video-ticket .soli-fact' ) ).toHaveCount( 4 );
+		await expect(
+			page.locator( '.soli-video-ticket .soli-fact' )
+		).toHaveCount( 4 );
 		await expect( page.locator( '.soli-setlist li' ) ).toHaveCount( 5 );
 
 		// Both promo buttons point at anchors that exist on the page.
 		const promo = page.locator( '.soli-promo-band' );
 		for ( const href of [ '#bigband-meespelen', '#bigband-video' ] ) {
-			await expect( promo.locator( `a[href="${ href }"]` ) ).toBeVisible();
+			await expect(
+				promo.locator( `a[href="${ href }"]` )
+			).toBeVisible();
 			await expect( page.locator( href ) ).toHaveCount( 1 );
 		}
 	} );
@@ -107,18 +123,19 @@ test.describe( 'Soli patterns', () => {
 		expect( src.searchParams.get( 'feature' ) ).toBe( 'oembed' );
 	} );
 
-	test( 'lid-worden section offers a concrete action', async ( { page } ) => {
+	test( 'vereniging sends prospective members to the Word lid page', async ( {
+		page,
+	} ) => {
 		await page.goto( '/vereniging/' );
-		const section = page.locator( '#lid-worden' );
+		await expect( page.locator( '#lid-worden' ) ).toHaveCount( 0 );
 		await expect(
-			section.locator( 'a', { hasText: 'Meld je aan via e-mail' } )
-		).toBeVisible();
-		await expect(
-			section.locator( 'a[href^="mailto:"]' ).first()
-		).toBeVisible();
+			page.locator( 'a', { hasText: 'Waarom lid worden' } )
+		).toHaveAttribute( 'href', /\/word-lid\/$/ );
 	} );
 
-	test( 'theme patterns are registered', async ( { requestUtils } ) => {
+	test( 'reusable patterns are registered, one-off page content is not', async ( {
+		requestUtils,
+	} ) => {
 		const patterns = await requestUtils.rest( {
 			path: '/wp/v2/block-patterns/patterns',
 		} );
@@ -129,10 +146,19 @@ test.describe( 'Soli patterns', () => {
 			'soli-gutenberg-theme/home-welcome',
 			'soli-gutenberg-theme/home-news',
 			'soli-gutenberg-theme/group-section',
-			'soli-gutenberg-theme/page-home',
-			'soli-gutenberg-theme/page-orkesten',
+			'soli-gutenberg-theme/page-group',
+			'soli-gutenberg-theme/post-content-announcement',
 		] ) {
 			expect( names ).toContain( slug );
 		}
+
+		// The setup content in content/pages/ must stay out of the inserter
+		// and the new-page pattern modal.
+		const oneOff = names.filter(
+			( name ) =>
+				name.startsWith( 'soli-gutenberg-theme/page-' ) &&
+				name !== 'soli-gutenberg-theme/page-group'
+		);
+		expect( oneOff ).toEqual( [] );
 	} );
 } );

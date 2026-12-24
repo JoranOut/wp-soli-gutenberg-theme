@@ -2,41 +2,96 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-24T11:56:05+00:00\n"
 "Project-Id-Version: Soli Gutenberg Theme 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/wp-soli-gutenberg-theme\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-15T10:00:04+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: soli-gutenberg-theme\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Theme Name of the theme
-#: style.css
+#: style.css:2
 msgid "Soli Gutenberg Theme"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://github.com/JoranOut/wp-soli-gutenberg-theme"
 msgstr ""
 
 #. Description of the theme
-#: style.css
-msgid "Block theme (Full Site Editing) for soli.nl — Muziekvereniging Soli, Driehuis, sinds 1909."
+#: style.css:6
+msgid "Block theme (Full Site Editing) for soli.nl: Muziekvereniging Soli, Driehuis, sinds 1909."
 msgstr ""
 
 #. Author of the theme
-#: style.css
+#: style.css:4
 msgid "Muziekvereniging Soli"
 msgstr ""
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://soli.nl"
+msgstr ""
+
+#: build/blocks/attachment/render.php:25
+#: build/blocks/attachment/index.js:1
+msgid "Downloaden"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:52
+#: build/blocks/email-cta/render.php:104
+#: build/blocks/email-cta/index.js:1
+msgid "Aan"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:55
+#: build/blocks/email-cta/render.php:109
+#: build/blocks/email-cta/index.js:1
+msgid "CC"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:58
+#: build/blocks/email-cta/render.php:115
+#: build/blocks/email-cta/index.js:1
+msgid "BCC"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:61
+#: build/blocks/email-cta/render.php:121
+#: build/blocks/email-cta/index.js:1
+msgid "Onderwerp"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:98
+msgid "Sluiten"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:133
+#: build/blocks/email-cta/index.js:1
+msgid "Kopieer naar klembord"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:134
+msgid "Gekopieerd!"
+msgstr ""
+
+#: build/blocks/email-cta/render.php:137
+#: build/blocks/email-cta/index.js:1
+msgid "Openen in mailprogramma"
+msgstr ""
+
+#: build/blocks/group-card/render.php:27
+msgid "Groepskaart zonder pagina"
+msgstr ""
+
+#: build/blocks/group-card/render.php:28
+msgid "Kies een gepubliceerde pagina in de editor. Bezoekers zien deze kaart niet."
 msgstr ""
 
 #: build/blocks/group-slider/render.php:73
@@ -47,150 +102,2781 @@ msgstr ""
 msgid "Volgende"
 msgstr ""
 
-#: functions.php:74
-msgid "Outline"
+#: build/blocks/post-nav/render.php:32
+msgid "Berichtnavigatie"
 msgstr ""
 
-#: functions.php:94
-msgid "Gold CTA"
+#: build/blocks/post-search/render.php:33
+#: build/blocks/post-search/render.php:35
+#: patterns/hidden-topbar.php:19
+#: build/blocks/post-search/index.js:1
+msgid "Zoeken"
 msgstr ""
 
-#: functions.php:109
-msgid "Soli card"
+#: build/blocks/post-search/render.php:34
+#: build/blocks/post-search/index.js:1
+msgid "Zoeken…"
 msgstr ""
 
-#: functions.php:138
-msgid "Placeholder"
+#: build/blocks/post-search/render.php:73
+msgid "Wis zoekopdracht"
 msgstr ""
 
-#: functions.php:165
-msgid "Soli"
+#: content/pages/page-agenda.php:17
+msgid "Concerten en repetities"
 msgstr ""
 
-#: functions.php:166
-msgid "Patterns for the Soli website."
+#: content/pages/page-bestuur.php:36
+msgid "Dagelijks Bestuur"
 msgstr ""
 
-#: patterns/cta-booking.php
-msgctxt "Pattern title"
-msgid "Steun Soli / boeken"
+#: content/pages/page-bestuur.php:43
+#: content/pages/page-contact.php:100
+#: content/pages/page-group-oud-goud.php:363
+msgid "Voorzitter"
 msgstr ""
 
-#: patterns/cta-booking.php:18
-msgid "Steun Soli"
+#: content/pages/page-bestuur.php:50
+#: content/pages/page-contact.php:33
+#: content/pages/page-contact.php:112
+#: content/pages/page-group-kerstensembles.php:75
+#: content/pages/page-group-volwassenen-opstapklas.php:101
+msgid "Secretariaat"
 msgstr ""
 
-#: patterns/cta-booking.php:32
-msgid "Steun Soli →"
+#: content/pages/page-bestuur.php:57
+#: content/pages/page-contact.php:106
+msgid "Penningmeester"
 msgstr ""
 
-#: patterns/cta-booking.php:36
-msgid "Boek Soli voor uw feest"
+#: content/pages/page-bestuur.php:73
+msgid "Algemeen Bestuur"
 msgstr ""
 
-#: patterns/cta-booking.php:46
-msgid "Jonge muzikanten van Soli tijdens een repetitie"
+#: content/pages/page-bestuur.php:80
+#: content/pages/page-contact.php:118
+#: patterns/hidden-topbar.php:14
+msgid "Opleidingen"
 msgstr ""
 
-#: patterns/group-detail-aside.php
-msgctxt "Pattern title"
-msgid "Groepsdetail zijbalk"
+#: content/pages/page-bestuur.php:87
+#: content/pages/page-bestuur.php:94
+#: content/pages/page-gezocht.php:32
+msgid "Algemeen bestuurslid"
 msgstr ""
 
-#: patterns/group-detail-aside.php
-msgctxt "Pattern description"
-msgid "“Praktisch” en “Boeken & contact” kaarten voor een groepspagina."
+#: content/pages/page-bestuur.php:114
+msgid "Meedenken en meedoen?"
 msgstr ""
 
+#: content/pages/page-bestuur.php:118
+msgid "Het bestuur zoekt nog één of meer vrijwilligers die als algemeen bestuurslid willen toetreden. Inhoud en tijdsbesteding zijn bespreekbaar. Het bestuur vergadert één keer per maand."
+msgstr ""
+
+#: content/pages/page-bestuur.php:118
+msgid "Mail het secretariaat →"
+msgstr ""
+
+#: content/pages/page-contact.php:28
+msgid "Algemene vragen"
+msgstr ""
+
+#: content/pages/page-contact.php:48
+msgid "Muziekles & lid worden"
+msgstr ""
+
+#: content/pages/page-contact.php:53
+msgid "Hoofd opleidingen"
+msgstr ""
+
+#: content/pages/page-contact.php:67
+msgid "Soli boeken"
+msgstr ""
+
+#: content/pages/page-contact.php:72
+msgid "PR & boekingen"
+msgstr ""
+
+#: content/pages/page-contact.php:73
+msgid "PR en Boekingen →"
+msgstr ""
+
+#: content/pages/page-contact.php:95
+msgid "Bestuur"
+msgstr ""
+
+#: content/pages/page-contact.php:124
+msgid "Algemeen bestuursleden"
+msgstr ""
+
+#: content/pages/page-contact.php:135
+#: content/pages/page-gezocht.php:57
+msgid "Orkesten"
+msgstr ""
+
+#: content/pages/page-contact.php:140
+msgid "Harmonieorkest"
+msgstr ""
+
+#: content/pages/page-contact.php:146
+msgid "Klein Orkest"
+msgstr ""
+
+#: content/pages/page-contact.php:152
+msgid "Opleidingsorkest"
+msgstr ""
+
+#: content/pages/page-contact.php:158
+#: content/pages/page-group-bigband.php:36
+msgid "Bigband"
+msgstr ""
+
+#: content/pages/page-contact.php:164
+msgid "Slagwerkgroep"
+msgstr ""
+
+#: content/pages/page-contact.php:175
+msgid "Ensembles & groepen"
+msgstr ""
+
+#: content/pages/page-contact.php:180
+msgid "Marsorkest"
+msgstr ""
+
+#: content/pages/page-contact.php:186
+msgid "Funband"
+msgstr ""
+
+#: content/pages/page-contact.php:192
+msgid "TwirlTeam"
+msgstr ""
+
+#: content/pages/page-contact.php:198
+msgid "Stil Orkest"
+msgstr ""
+
+#: content/pages/page-contact.php:209
+msgid "Praktische zaken"
+msgstr ""
+
+#: content/pages/page-contact.php:214
+msgid "Ledenadministratie"
+msgstr ""
+
+#: content/pages/page-contact.php:220
+msgid "PR"
+msgstr ""
+
+#: content/pages/page-contact.php:226
+msgid "Instrumenten"
+msgstr ""
+
+#: content/pages/page-contact.php:232
+msgid "Uniformen"
+msgstr ""
+
+#: content/pages/page-contact.php:238
+msgid "Muziekcentrum (verhuur)"
+msgstr ""
+
+#: content/pages/page-contact.php:244
+#: content/pages/page-mijn-pagina.php:114
+#: content/pages/page-veilige-handen.php:140
+msgid "Vertrouwenspersonen"
+msgstr ""
+
+#: content/pages/page-contact.php:250
+#: content/pages/page-veilige-handen.php:39
+#: content/pages/page-veilige-handen.php:148
+msgid "Log in op Mijn Soli"
+msgstr ""
+
+#: content/pages/page-contact.php:250
+#: content/pages/page-veilige-handen.php:39
+#: content/pages/page-veilige-handen.php:148
+msgid "om de vertrouwenspersonen te mailen."
+msgstr ""
+
+#: content/pages/page-contact.php:270
+msgid "Postadres"
+msgstr ""
+
+#: content/pages/page-contact.php:282
+msgid "Langskomen?"
+msgstr ""
+
+#: content/pages/page-contact.php:286
+msgid "Je vindt ons in het Soli Muziekcentrum, direct naast station Driehuis."
+msgstr ""
+
+#: content/pages/page-contact.php:286
+msgid "Adres en routebeschrijving →"
+msgstr ""
+
+#: content/pages/page-contact.php:296
+msgid "Weet je het niet zeker?"
+msgstr ""
+
+#: content/pages/page-contact.php:300
+msgid "Stuur je vraag naar het secretariaat, dan zorgt Katja dat hij bij de juiste persoon terechtkomt."
+msgstr ""
+
+#: content/pages/page-contact.php:305
+msgid "Stel je vraag →"
+msgstr ""
+
+#: content/pages/page-contact.php:306
+msgid "Vraag aan het secretariaat"
+msgstr ""
+
+#: content/pages/page-contact.php:308
+msgid "Vraag via soli.nl"
+msgstr ""
+
+#: content/pages/page-contact.php:309
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Ik heb een vraag:\n"
+"\n"
+"\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-eregalerij.php:28
+msgid "De eregalerij met portretten van de ereleden van Soli"
+msgstr ""
+
+#: content/pages/page-eregalerij.php:28
+msgid "De eregalerij in het Soli Muziekcentrum."
+msgstr ""
+
+#: content/pages/page-eregalerij.php:32
+msgid "Kom je langs in het Muziekcentrum? De eregalerij hangt er in het echt en is zeker de moeite waard."
+msgstr ""
+
+#: content/pages/page-eregalerij.php:32
+msgid "Bezoek het Muziekcentrum →"
+msgstr ""
+
+#: content/pages/page-gezocht.php:28
+#: content/pages/page-group-bigband.php:258
+msgid "Vacature"
+msgstr ""
+
+#: content/pages/page-gezocht.php:36
+msgid "Als algemeen bestuurslid denk je mee over het beleid en pak je taken op die qua inhoud en tijdsbesteding in overleg worden afgestemd. Het bestuur vergadert één keer per maand. Meer weten? Ons secretariaat vertelt je graag meer:"
+msgstr ""
+
+#: content/pages/page-gezocht.php:50
+msgid "Soli heeft veel leden, maar ook veel orkesten en groepen. Daarom zoeken we altijd muzikanten. Elk orkest en elke groep kan je goed gebruiken, of je nu net begint of je instrument na jaren weer oppakt."
+msgstr ""
+
+#: content/pages/page-gezocht.php:58
+msgid "Harmonie, Klein Orkest, Bigband, Oud Goud en Slagwerkgroep →"
+msgstr ""
+
+#: content/pages/page-gezocht.php:64
+msgid "Ensembles"
+msgstr ""
+
+#: content/pages/page-gezocht.php:65
+msgid "Marsorkest, Funband, Stil Orkest en meer →"
+msgstr ""
+
+#: content/pages/page-gezocht.php:71
+msgid "Opleidingsgroepen"
+msgstr ""
+
+#: content/pages/page-gezocht.php:72
+msgid "Opleidingsorkest, samenspelklas en meer →"
+msgstr ""
+
+#: content/pages/page-gezocht.php:78
+msgid "Overig"
+msgstr ""
+
+#: content/pages/page-gezocht.php:79
+msgid "TwirlTeam en andere groepen →"
+msgstr ""
+
+#: content/pages/page-gezocht.php:86
+msgid "Op elke groepspagina staat wanneer en waar de groep repeteert. Kom gerust een keer meespelen. Twijfel je welke groep bij je past? Ons secretariaat denkt graag mee:"
+msgstr ""
+
+#: content/pages/page-gezocht.php:86
+msgid "De contactpersoon van elke groep vind je op de"
+msgstr ""
+
+#: content/pages/page-gezocht.php:86
+msgid "contactpagina"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:13
+msgid "Kom eens langs →"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:14
+msgid "Meespelen met de bigband"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:16
+msgid "Meespelen Bigband Soli"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:17
+msgid ""
+"Beste Marjolein,\n"
+"\n"
+"Graag kom ik een keer langs bij de bigband.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Ervaring:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:32
+msgid "← Orkesten en groepen"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:36
+msgid "swingt."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:44
+msgid "Onder leiding van Daniël Follmann en met vaste zangeres Suzanne van Dam. Druk op play en hoor het zelf."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:54
+msgid "Deep Purple medley, 26 januari 2013."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:54
+msgid "Meer video's op YouTube →"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:66
+#: content/pages/page-group-harmonie-orkest.php:69
+#: content/pages/page-group-klein-orkest.php:73
+#: content/pages/page-group-opleidingsorkest.php:55
+#: content/pages/page-group-oud-goud.php:287
+#: content/pages/page-group-samenspelklas.php:58
+#: content/pages/page-group-slagwerkgroep.php:63
+#: content/variants/harmonie-doorstromers.php:378
+msgid "Dirigent"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:76
+msgid "Zangeres"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:86
+#: content/pages/page-group-funband.php:88
+#: content/pages/page-group-harmonie-orkest.php:76
+#: content/pages/page-group-klein-orkest.php:80
+#: content/pages/page-group-marsorkest.php:76
+#: content/pages/page-group-opleidingsorkest.php:62
+#: content/pages/page-group-oud-goud.php:294
+#: content/pages/page-group-samenspelklas.php:65
+#: content/pages/page-group-slagwerkgroep.php:70
+#: content/variants/harmonie-doorstromers.php:364
+#: patterns/group-detail-aside.php:38
+msgid "Repetitie"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:89
+msgid "woensdag, even weken"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:92
+msgid "20.00-22.30 uur"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:99
+#: content/pages/page-group-harmonie-orkest.php:90
+#: content/pages/page-group-marsorkest.php:83
+#: content/pages/page-group-oud-goud.php:225
+msgid "Repertoire"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:102
+msgid "jazz, film- en tv-muziek"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:114
+msgid "Bigband Soli swingt. Onlangs vierde de band haar tienjarig jubileum met een spetterend concert."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:118
+msgid "De afgelopen jaren speelde de bigband onder meer op het Havenfestival, de Summer Park Sessions en de Christmas Castle Fair. De data van komende optredens vind je in de agenda."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:122
+msgid "Gerepeteerd wordt er op woensdag in de even weken, van 20.00 tot 22.30 uur. Benieuwd naar de sfeer? Kom gerust een keer langs."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:126
+msgid "Gespeeld op"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:150
+#: content/pages/page-group-oud-goud.php:322
+msgid "Op de lessenaars"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:174
+msgid "Het repertoire van dit seizoen: film- en tv-muziek."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:193
+msgid "Tien jaar Bigband Soli"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:197
+msgid "Jij op de 1e trompet."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:197
+msgid "Wij doen de rest."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:201
+msgid "Swing, Bond-thema's en een zaal die meeklapt. Elke even woensdag, en de koffie staat klaar."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:207
+msgid "Ik wil meeswingen →"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:211
+msgid "Eerst luisteren"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:230
+#: content/pages/page-mijn-pagina.php:33
+#: content/pages/page-mijn-pagina.php:172
+#: patterns/hidden-footer.php:70
+msgid "Agenda"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:234
+msgid "Hoor ons live"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:238
+msgid "Van havenfestival tot kerstmarkt: bekijk waar de bigband binnenkort speelt."
+msgstr ""
+
+#: content/pages/page-group-bigband.php:244
+msgid "Naar de agenda"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:262
+msgid "1e trompet en trombone gezocht"
+msgstr ""
+
+#: content/pages/page-group-bigband.php:266
+msgid "Kom een keer luisteren of meespelen op woensdagavond. Contact: Marjolein van Giessen,"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:35
+msgid "Kinderen van de blokfluitklas tijdens de les"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:35
+msgid "De blokfluitklas: de eerste noten, samen."
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:47
+#: content/pages/page-group-funband.php:67
+#: content/pages/page-group-harmonie-orkest.php:62
+#: content/pages/page-group-kerstensembles.php:40
+#: content/pages/page-group-klein-orkest.php:66
+#: content/pages/page-group-marsorkest.php:62
+#: content/pages/page-group-opleidingsorkest.php:48
+#: content/pages/page-group-opstapklas.php:59
+#: content/pages/page-group-oud-goud.php:280
+#: content/pages/page-group-pietenband.php:56
+#: content/pages/page-group-samenspelklas.php:51
+#: content/pages/page-group-slagwerkgroep.php:56
+#: content/pages/page-group-slagwerkklas.php:55
+#: content/pages/page-group-stil-orkest.php:52
+#: content/pages/page-group-twirlteam.php:78
+#: content/pages/page-group-volwassenen-opstapklas.php:56
 #: patterns/group-detail-aside.php:17
 msgid "Praktisch"
 msgstr ""
 
-#: patterns/group-detail-aside.php:21
+#: content/pages/page-group-blokfluitklas.php:54
+#: content/pages/page-group-slagwerkklas.php:62
+msgid "Docent"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:61
+msgid "Les"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:62
+msgid "donderdag 18.00-18.30 uur, Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:68
+msgid "Cursus"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:69
+msgid "2 oktober 2025 t/m 22 januari 2026 (niet in de schoolvakanties)"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:75
+#: content/pages/page-muzieklessen.php:48
+msgid "Kosten"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:76
+msgid "€ 90,00 (inclusief blokfluit en muziek)"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:87
+msgid "Aanmelden"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:91
+msgid "Aanmelden of eerst even overleggen? Mail naar opleidingen@soli.nl."
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:96
+msgid "Meld je kind aan →"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:97
+msgid "Aanmelden blokfluitklas"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:99
+msgid "Aanmelding blokfluitklas"
+msgstr ""
+
+#: content/pages/page-group-blokfluitklas.php:100
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag meld ik mijn kind aan voor de blokfluitklas.\n"
+"\n"
+"Naam kind:\n"
+"Leeftijd:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-funband.php:36
+msgid "De Funband speelt op een boot tijdens een optreden op het water"
+msgstr ""
+
+#: content/pages/page-group-funband.php:36
+msgid "De Funband in actie."
+msgstr ""
+
+#: content/pages/page-group-funband.php:42
+#: content/pages/page-group-harmonie-orkest.php:38
+#: content/pages/page-group-klein-orkest.php:42
+#: content/pages/page-group-oud-goud.php:250
+#: content/pages/page-group-slagwerkgroep.php:38
+#: patterns/page-group.php:33
+msgid "Meespelen?"
+msgstr ""
+
+#. translators: %1$s and %2$s are instrument names rendered in bold.
+#: content/pages/page-group-funband.php:49
+#, php-format
+msgid "Er is nog plek voor een %1$s en een %2$s. Kom gerust eens langs bij een repetitie."
+msgstr ""
+
+#: content/pages/page-group-funband.php:50
+msgid "trompettist / baritonist"
+msgstr ""
+
+#: content/pages/page-group-funband.php:51
+msgid "trombonist"
+msgstr ""
+
+#: content/pages/page-group-funband.php:74
+#: content/pages/page-group-oud-goud.php:309
+#: content/pages/page-group-stil-orkest.php:59
+#: patterns/group-detail-aside.php:24
 msgid "Opgericht"
 msgstr ""
 
-#: patterns/group-detail-aside.php:21
+#: content/pages/page-group-funband.php:81
+#: content/pages/page-group-kerstensembles.php:54
+#: content/pages/page-group-klein-orkest.php:87
+#: content/pages/page-group-opleidingsorkest.php:76
+#: content/pages/page-group-pietenband.php:63
+#: content/pages/page-group-slagwerkgroep.php:77
+#: content/pages/page-group-stil-orkest.php:66
+#: patterns/group-detail-aside.php:31
 msgid "Bezetting"
 msgstr ""
 
-#: patterns/group-detail-aside.php:21
-msgid "Repetitie"
+#: content/pages/page-group-funband.php:82
+#: content/pages/page-group-pietenband.php:64
+#: patterns/group-detail-aside.php:32
+msgid "± 15 muzikanten"
 msgstr ""
 
-#: patterns/group-detail-aside.php:29
+#: content/pages/page-group-funband.php:89
+#: patterns/group-detail-aside.php:39
+msgid "eens per drie weken, vrij/za 19.30-22.00 uur"
+msgstr ""
+
+#: content/pages/page-group-funband.php:100
+#: content/pages/page-group-kerstensembles.php:66
+#: content/pages/page-group-marsorkest.php:95
+#: content/pages/page-group-oud-goud.php:354
+#: content/pages/page-group-pietenband.php:82
+#: content/pages/page-group-stil-orkest.php:85
+#: patterns/group-detail-aside.php:50
 msgid "Boeken & contact"
 msgstr ""
 
-#: patterns/group-detail-aside.php:33
-msgid "Deze groep is te boeken voor elke muzikale gelegenheid."
+#: content/pages/page-group-funband.php:104
+msgid "De Funband is te boeken voor elke muzikale gelegenheid."
 msgstr ""
 
-#: patterns/group-detail-aside.php:37
+#: content/pages/page-group-funband.php:109
+#: content/pages/page-group-harmonie-orkest.php:107
+#: content/pages/page-group-klein-orkest.php:111
+#: content/pages/page-group-marsorkest.php:104
+#: content/pages/page-group-opleidingsorkest.php:93
+#: content/pages/page-group-opstapklas.php:97
+#: content/pages/page-group-samenspelklas.php:100
+#: content/pages/page-group-slagwerkgroep.php:101
+#: content/pages/page-group-stil-orkest.php:90
+#: content/pages/page-group-twirlteam.php:116
+#: patterns/group-detail-aside.php:59
 msgid "Contactpersoon"
 msgstr ""
 
-#: patterns/group-detail-aside.php:43
+#: content/pages/page-group-funband.php:116
+msgid "Boek de Funband →"
+msgstr ""
+
+#: content/pages/page-group-funband.php:117
+msgid "Boek de Funband"
+msgstr ""
+
+#: content/pages/page-group-funband.php:119
+msgid "Boekingsaanvraag Funband"
+msgstr ""
+
+#: content/pages/page-group-funband.php:120
+msgid ""
+"Beste Funband,\n"
+"\n"
+"Graag zou ik de Funband willen boeken voor het volgende evenement:\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"Geschat aantal gasten:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:32
+msgid "Soli Harmonie speelt One O'Clock Jump."
+msgstr ""
+
+#. translators: %s: the instruments the orchestra is looking for, rendered in bold.
+#: content/pages/page-group-harmonie-orkest.php:45
+#, php-format
+msgid "We zoeken vooral %s. HaFaBra B-diploma of een gelijkwaardig niveau is vereist. Kom gerust eens langs op dinsdagavond."
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:46
+msgid "trombonisten, hoornisten en trompettisten"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:77
+msgid "dinsdag 19.30-22.00 uur, Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:83
+#: content/pages/page-group-klein-orkest.php:94
+msgid "Niveau"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:84
+msgid "HaFaBra B-diploma of gelijkwaardig"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:91
+msgid "klassiek, pop- en filmmuziek, concourswerken"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:102
+#: content/pages/page-group-klein-orkest.php:106
+#: content/pages/page-group-slagwerkgroep.php:96
+msgid "Meespelen & contact"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:114
+#: content/pages/page-group-klein-orkest.php:118
+#: content/pages/page-group-opleidingsorkest.php:100
+msgid "Speel een keer mee →"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:115
+msgid "Meespelen met de harmonie"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:117
+msgid "Meespelen harmonieorkest"
+msgstr ""
+
+#: content/pages/page-group-harmonie-orkest.php:118
+msgid ""
+"Beste Helen,\n"
+"\n"
+"Graag kom ik een keer meespelen met het harmonieorkest.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Diploma/niveau:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:28
+msgid "Een kerstensemble van Soli speelt in kerstsfeer"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:28
+msgid "Soli in kerstsfeer."
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:47
+#: content/pages/page-group-pietenband.php:70
+msgid "Seizoen"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:48
+msgid "rond de kerstdagen"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:55
+msgid "op maat, passend bij uw evenement"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:70
+msgid "Neem contact op met ons secretariaat: samen kijken we wat het beste past bij uw evenement."
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:82
+msgid "Boek een kerstensemble →"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:83
+msgid "Boek een kerstensemble"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:85
+msgid "Boekingsaanvraag kerstensemble"
+msgstr ""
+
+#: content/pages/page-group-kerstensembles.php:86
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag zou ik een kerstensemble willen boeken.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:36
+msgid "Het Klein Orkest van Soli tijdens een optreden"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:36
+msgid "Het Klein Orkest: swingend en afwisselend."
+msgstr ""
+
+#. translators: %s: the instruments the orchestra is looking for, rendered in bold.
+#: content/pages/page-group-klein-orkest.php:49
+#, php-format
+msgid "Versterking voor de %s is zeer welkom. Kom gerust eens langs op donderdagavond."
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:50
+msgid "klarinetten en de hoorn"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:81
+msgid "donderdag 19.45-22.00 uur, Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:88
+msgid "± 40 leden (15-65 jaar), harmoniebezetting"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:95
+#: content/variants/harmonie-doorstromers.php:82
+msgid "HaFaBra B-diploma"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:119
+msgid "Meespelen met het Klein Orkest"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:121
+msgid "Meespelen Klein Orkest"
+msgstr ""
+
+#: content/pages/page-group-klein-orkest.php:122
+msgid ""
+"Beste Freek,\n"
+"\n"
+"Graag kom ik een keer meespelen met het Klein Orkest.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Diploma/niveau:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:32
+msgid "Het Marsorkest van Soli speelt tijdens een optocht op straat"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:32
+msgid "Het Marsorkest onderweg."
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:38
+msgid "Meelopen?"
+msgstr ""
+
+#. translators: %s: the section the orchestra is looking for, rendered in bold.
+#: content/pages/page-group-marsorkest.php:45
+#, php-format
+msgid "Versterking is altijd welkom, met name in de %s."
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:46
+msgid "kopersectie"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:69
+msgid "Tambour-maître"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:77
+msgid "om de 4 weken op woensdag vanaf 20.00 uur"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:84
+msgid "moderne nummers en bekende marsen"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:99
+msgid "Het Marsorkest boeken voor een optocht, aubade of serenade? Mail ons, dan nemen we zo snel mogelijk contact op."
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:111
+msgid "Boek het Marsorkest →"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:112
+msgid "Boek het Marsorkest"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:114
+msgid "Boekingsaanvraag Marsorkest"
+msgstr ""
+
+#: content/pages/page-group-marsorkest.php:115
+msgid ""
+"Beste Marsorkest,\n"
+"\n"
+"Graag zou ik het Marsorkest willen boeken.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:36
+msgid "Het opleidingsorkest van Soli tijdens een optreden"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:36
+msgid "Het opleidingsorkest: jong en oud spelen samen."
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:63
+msgid "donderdag 18.30-19.45 uur, Spiegelzaal Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:69
+#: content/pages/page-group-opstapklas.php:66
+#: content/pages/page-group-samenspelklas.php:72
+#: content/pages/page-group-slagwerkgroep.php:84
+#: content/pages/page-group-twirlteam.php:99
+#: content/pages/page-group-volwassenen-opstapklas.php:77
+msgid "Voor wie"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:70
+msgid "muzikanten met een HaFaBra A-diploma"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:77
+msgid "± 15 muzikanten, harmoniebezetting"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:88
+#: content/pages/page-group-opstapklas.php:92
+#: content/pages/page-group-samenspelklas.php:91
+#: content/pages/page-group-slagwerkklas.php:88
+#: content/pages/page-group-twirlteam.php:111
+#: content/pages/page-group-volwassenen-opstapklas.php:96
+msgid "Meedoen & contact"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:101
+msgid "Meespelen met het opleidingsorkest"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:103
+msgid "Meespelen opleidingsorkest"
+msgstr ""
+
+#: content/pages/page-group-opleidingsorkest.php:104
+msgid ""
+"Beste Heleen,\n"
+"\n"
+"Graag kom ik een keer meespelen met het opleidingsorkest.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Diploma/niveau:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:33
+msgid "Kinderen van de opstapklas spelen samen tijdens een repetitie"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:33
+msgid "Samenspelen vanaf je allereerste noten."
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:41
+#: content/pages/page-group-slagwerkklas.php:35
+msgid "Meedoen?"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:67
+msgid "kinderen vanaf ± 9 jaar, na ± 3 maanden muziekles"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:73
+#: content/pages/page-group-volwassenen-opstapklas.php:70
+msgid "Samenspel"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:74
+msgid "één keer per week, in het Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:80
+#: content/pages/page-group-samenspelklas.php:79
+#: content/pages/page-group-slagwerkklas.php:76
+#: content/pages/page-group-volwassenen-opstapklas.php:84
+msgid "Daarna"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:81
+msgid "na een jaar door naar de samenspelklas"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:104
+#: content/pages/page-group-slagwerkklas.php:93
+msgid "Lessen & lidmaatschap"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:105
+#: content/pages/page-group-slagwerkklas.php:94
+msgid "hoofd opleidingen"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:111
+msgid "Doe mee met de opstapklas →"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:112
+msgid "Aanmelden opstapklas"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:114
+msgid "Aanmelding opstapklas"
+msgstr ""
+
+#: content/pages/page-group-opstapklas.php:115
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag meld ik mijn kind aan voor de opstapklas.\n"
+"\n"
+"Naam kind:\n"
+"Leeftijd:\n"
+"Instrument (of wens):\n"
+"Al muziekles? Sinds wanneer:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:15
+msgid "Kom eens luisteren →"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:16
+#: content/pages/page-group-oud-goud.php:18
+msgid "Kennismaken met Oud Goud"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:19
+msgid ""
+"Beste Oud Goud,\n"
+"\n"
+"Graag kom ik een keer luisteren of meespelen.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:26
+msgid "Oud Goud boeken →"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:27
+msgid "Oud Goud boeken"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:29
+msgid "Optreden Oud Goud"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:30
+msgid ""
+"Beste Oud Goud,\n"
+"\n"
+"Graag boeken wij Oud Goud voor een optreden.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:80
+msgid "Liefde voor de muziek en plezier in het samen musiceren: dat brengt de leden van Oud Goud bij elkaar."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:84
+msgid "De Kennemer Harmoniekapel voor ouderen “Oud Goud” werd op 28 mei 1980 in Driehuis opgericht, door senioren die samen actief wilden blijven musiceren. Sinds 1 januari 2023 is Oud Goud officieel onderdeel van Muziekvereniging Soli."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:88
+msgid "Het orkest telt zo’n 35 leden tussen 60 en 85 jaar jong, uit de wijde omtrek: van Castricum tot Hillegom en Zwanenburg. Van hun leeftijd merk je weinig aan het repertoire: klassieke en populaire werken klinken met evenveel plezier en inzet."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:98
+msgid "Een gezellige sfeer, maar we oefenen wel serieus!"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:100
+msgid "Kennemer Harmoniekapel Oud Goud"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:105
+msgid "Waarom Oud Goud?"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:113
+msgid "Samen met leeftijdgenoten"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:116
+msgid "U beoefent uw hobby met gelijkgestemden, in een ontspannen en muzikale omgeving."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:124
+msgid "Je bent nooit te oud om te leren"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:127
+msgid "Oud Goud heeft (zeer) goede muzikanten, en daar steken we graag wat van op."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:135
+msgid "Wisselend repertoire"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:138
+msgid "Niet te vaak, maar wel regelmatig: zo blijft er altijd iets nieuws op de lessenaar."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:146
+msgid "Een gezamenlijke lunch"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:149
+msgid "We repeteren op woensdag van 11.00 tot 14.00 uur en lunchen halverwege samen. Naast de muziek draait het om betrokkenheid bij elkaar en bij de vereniging."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:157
+msgid "Seniorenorkest Oud Goud tijdens een optreden"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:157
+msgid "Oud Goud: samen muziek maken sinds 1980."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:165
+msgid "Hier speelden we"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:169
+msgid "Oud Goud treedt regelmatig op: op festivals, in verzorgingshuizen, bij buurtverenigingen en natuurlijk bij de sfeervolle kerstconcerten."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:175
+msgid "Corso Steken Noordwijkerhout"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:178
+msgid "Voorjaarsconcert Soli"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:181
+msgid "KBO Hillegom"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:184
+msgid "De Zonnebloem"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:187
+msgid "Koffieconcert in de Naaldkerk"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:197
+msgid "Oud Goud in beeld"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:203
+msgid "Oud Goud op het Senioren Muziekfestival in Mijdrecht."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:207
+msgid "Meer filmpjes"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:229
+msgid "Dit ligt er nu op de lessenaars. Klik op een titel om het stuk te beluisteren."
+msgstr ""
+
+#. translators: %s: the instruments the orchestra is looking for, rendered in bold.
+#: content/pages/page-group-oud-goud.php:257
+#, php-format
+msgid "Oud Goud kan altijd muzikanten gebruiken, vooral %s. Uw leeftijd doet er niet zoveel toe; wel dat u eens in de veertien dagen op woensdag kunt repeteren."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:258
+msgid "klarinettisten, hoboïsten, hoornisten, trompettisten en cornettisten"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:276
+msgid "Logo van Oud Goud"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:295
+msgid "woensdag, oneven weken"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:296
+msgid "11.00-14.00 uur, met lunch"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:302
+#: patterns/post-event-ticket.php:41
+msgid "Locatie"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:303
+msgid "Soli-Muziekcentrum, Kerkpad 83, Santpoort-Noord"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:310
+msgid "28 mei 1980, Driehuis"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:311
+msgid "onderdeel van Soli sinds 2023"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:346
+msgid "Uit het studiemateriaal: klassiek en populair door elkaar."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:346
+msgid "Hele repertoire ↓"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:358
+msgid "Organiseert u een festival, een muzikaal samenzijn of een ander evenement? Voor een bescheiden bijdrage zijn wij graag van de partij."
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:375
+msgid "Onze dirigent"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:379
+msgid "Dirigent Paul Martens"
+msgstr ""
+
+#: content/pages/page-group-oud-goud.php:383
+msgid "Paul Martens begon als tienjarige trompettist bij Fanfare St. Joseph in het Limburgse Meers. Na jaren in orkesten door heel Zuid-Limburg en later in de Bollenstreek rondde hij in 2018 zijn studie orkestdirectie aan de Bourdon Hogeschool af. Wat hij wil, is samen met een orkest muziek maken: zo goed mogelijk, in een ontspannen sfeer en met het belang van de muzikant en de vereniging voorop."
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:32
+msgid "De pietenband van Soli speelt tijdens een sinterklaasintocht"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:32
+msgid "De pietenband tijdens een intocht."
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:38
+#: content/variants/harmonie-doorstromers.php:307
+msgid "Goed om te weten"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:42
+msgid "In verband met de maatschappelijke discussie zijn wij niet langer te boeken als zwarte pietenband. We denken graag met u mee hoe we van uw sintviering tóch een muzikaal feest maken."
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:71
+msgid "rond Sinterklaas, door het hele land"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:86
+msgid "Een sinterklaasfeest gepland? Neem contact met ons op."
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:91
+#: build/blocks/email-cta/index.js:1
+msgid "E-mail"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:98
+msgid "Boek de pietenband →"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:99
+msgid "Boek de pietenband"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:101
+msgid "Boekingsaanvraag pietenband"
+msgstr ""
+
+#: content/pages/page-group-pietenband.php:102
+msgid ""
+"Beste pietenband,\n"
+"\n"
+"Graag zou ik de pietenband willen boeken.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:39
+msgid "Leerlingen van de samenspelklas repeteren samen in het Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:39
+msgid "De samenspelklas: op weg naar het A-diploma."
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:66
+msgid "donderdag 18.45-19.30 uur, grote zaal Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:73
+msgid "leerlingen met ± 1-2 jaar les, alle blaas- en slagwerkinstrumenten"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:80
+#: content/pages/page-group-volwassenen-opstapklas.php:85
+msgid "met je A-diploma door naar het opleidingsorkest"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:95
+msgid "Kom eens langs bij een repetitie, of mail ons over lessen, instrument en lidmaatschap."
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:107
+msgid "Kom eens meespelen →"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:108
+msgid "Aanmelden samenspelklas"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:110
+msgid "Aanmelding samenspelklas"
+msgstr ""
+
+#: content/pages/page-group-samenspelklas.php:111
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag kom ik (of komt mijn kind) een keer meespelen met de samenspelklas.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Hoelang al les:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:32
+msgid "De slagwerkgroep van Soli tijdens een concert"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:32
+msgid "De slagwerkgroep: van snaredrum tot marimba."
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:42
+msgid "De groep wil graag groeien. Iedereen is welkom om een paar keer mee te repeteren: jong (vanaf groep 5) en minder jong, ervaren of onervaren. De dirigent en de leden nemen je graag mee de wereld van het slagwerk in."
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:71
+msgid "maandag 20.00 uur (leerlingen eerder), Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:78
+msgid "8 leden en 3 leerlingen in opleiding"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:85
+msgid "iedereen vanaf groep 5, met of zonder ervaring"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:108
+msgid "Kom een keer meedoen →"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:109
+msgid "Meespelen met de slagwerkgroep"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:111
+msgid "Meespelen slagwerkgroep"
+msgstr ""
+
+#: content/pages/page-group-slagwerkgroep.php:112
+msgid ""
+"Beste Peter,\n"
+"\n"
+"Graag kom ik een keer kijken en meedoen bij de slagwerkgroep.\n"
+"\n"
+"Naam:\n"
+"Leeftijd:\n"
+"Ervaring:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:29
+msgid "Leerlingen van de slagwerkklas achter hun instrumenten"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:29
+msgid "De slagwerkklas aan het werk."
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:39
+msgid "Kom eens kijken op maandagavond. Meespelen mag meteen: trommels genoeg."
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:69
+msgid "Les & samenspel"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:70
+msgid "maandagavond, Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:77
+msgid "door naar de tweede groep en de slagwerkgroep"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:100
+msgid "Kom een keer trommelen →"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:101
+msgid "Aanmelden slagwerkklas"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:103
+msgid "Aanmelding slagwerkklas"
+msgstr ""
+
+#: content/pages/page-group-slagwerkklas.php:104
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag kom ik (of komt mijn kind) een keer meedoen met de slagwerkklas.\n"
+"\n"
+"Naam:\n"
+"Leeftijd:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:40
+msgid "De promofilm van het Stil Orkest."
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:60
+msgid "26 mei 2015 (1275 maanden na Soli zelf)"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:67
+msgid "5 tot 7 muzikanten (zonder muziek)"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:73
+#: patterns/post-program-columns.php:69
+#: patterns/post-program-columns.php:81
+msgid "Optreden"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:74
+msgid "20-30 minuten, tegen een bescheiden vergoeding"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:97
+msgid "Boek het Stil Orkest →"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:98
+msgid "Boek het Stil Orkest"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:100
+msgid "Boekingsaanvraag Stil Orkest"
+msgstr ""
+
+#: content/pages/page-group-stil-orkest.php:101
+msgid ""
+"Beste Nico,\n"
+"\n"
+"Graag zou ik het Stil Orkest willen boeken.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:46
+msgid "Het A-team danst I Love Rock 'n Roll."
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:52
+msgid "Enthousiast geworden?"
+msgstr ""
+
+#. translators: %s: "De eerste 4 lessen zijn gratis" rendered in bold.
+#: content/pages/page-group-twirlteam.php:59
+#, php-format
+msgid "Kom een keertje kijken en meedoen. Iedereen vanaf 7 jaar is welkom. %s."
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:60
+msgid "De eerste 4 lessen zijn gratis"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:85
+msgid "Leiding"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:92
+msgid "Training"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:93
+msgid "woensdag 18.30-19.30 of 18.45-20.00 uur (per team), Spiegelzaal"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:100
+msgid "iedereen vanaf 7 jaar; eerste 4 lessen gratis"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:123
+msgid "Kom gratis proeflessen doen →"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:124
+#: content/pages/page-group-twirlteam.php:126
+msgid "Proeflessen TwirlTeam"
+msgstr ""
+
+#: content/pages/page-group-twirlteam.php:127
+msgid ""
+"Beste TwirlTeam,\n"
+"\n"
+"Graag kom ik (of komt mijn kind) een keertje kijken en meedoen.\n"
+"\n"
+"Naam:\n"
+"Leeftijd:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:32
+msgid "Volwassen beginners spelen samen koperinstrumenten tijdens een workshop"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:32
+msgid "Beginnen kan altijd."
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:38
+msgid "Twijfel je nog?"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:42
+msgid "Neem contact op met ons secretariaat om te kijken of de volwassenen opstapklas iets voor jou is. Een instrument krijg je van Soli in bruikleen."
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:63
+msgid "Begeleiding"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:71
+msgid "donderdag 19.45-20.45 uur, Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:78
+msgid "volwassenen die net starten met een muziekopleiding"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:108
+msgid "Probeer het gewoon →"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:109
+msgid "Aanmelden volwassenen opstapklas"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:111
+msgid "Aanmelding volwassenen opstapklas"
+msgstr ""
+
+#: content/pages/page-group-volwassenen-opstapklas.php:112
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag wil ik meedoen met de volwassenen opstapklas.\n"
+"\n"
+"Naam:\n"
+"Instrument (of wens):\n"
+"Ervaring:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:32
+msgid "Onderhoudstips per instrument"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:36
+msgid "In deze boekjes lees je hoe je je instrument in topconditie houdt:"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:41
+msgid "Onderhoud saxofoon (pdf)"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:42
+msgid "Onderhoud koperinstrumenten (pdf)"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:43
+msgid "Onderhoud houtinstrumenten (pdf)"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:44
+msgid "Onderhoud kunststofinstrumenten (pdf)"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:57
+msgid "Iets kapot? Meld het meteen"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:61
+msgid "Is er iets met je instrument? Meld het zo snel mogelijk bij de instrumentencommissie, dan zoeken we samen een oplossing. Let op: zonder schadeformulier kan een reparatie niet worden vergoed."
+msgstr ""
+
+#: content/pages/page-instrumenten.php:66
+msgid "Instrumentencommissie"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:73
+msgid "Meld een schade →"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:74
+msgid "Schade melden"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:76
+msgid "Schademelding instrument"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:77
+msgid ""
+"Beste instrumentencommissie,\n"
+"\n"
+"Graag meld ik een schade aan mijn instrument in bruikleen.\n"
+"\n"
+"Naam:\n"
+"Instrument:\n"
+"Wat is er aan de hand:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-instrumenten.php:96
+msgid "Nog geen instrument? Bij het lidmaatschap kijken we samen welk instrument beschikbaar is."
+msgstr ""
+
+#: content/pages/page-instrumenten.php:96
+msgid "Lees meer over lid worden →"
+msgstr ""
+
+#: content/pages/page-jat.php:48
+msgid "Meer weten over wat er aankomt? Houd de aankondigingen in het Solicentrum goed in de gaten."
+msgstr ""
+
+#: content/pages/page-jat.php:60
+msgid "Jeugdleden van Soli hebben plezier tijdens een JAT-activiteit"
+msgstr ""
+
+#: content/pages/page-jat.php:74
+msgid "Vragen of ideeën?"
+msgstr ""
+
+#: content/pages/page-jat.php:78
+msgid "Mail naar"
+msgstr ""
+
+#: content/pages/page-jat.php:78
+msgid "Groetjes van het JAT: Tim, Jeroen, Lizzy, Angela, Marlies en Irene."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:28
+msgid "Zo word je lid"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:32
+msgid "Vul het aanmeldingsformulier in en stuur het naar de ledenadministratie. We kijken dan of je instrument beschikbaar is en of er plek is in een orkest. Je bent definitief lid zodra beide geregeld zijn. Je krijgt een bevestiging per e-mail."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:37
+msgid "Aanmeldingsformulier (Word)"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:51
+msgid "Eerst alles nalezen?"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:55
+msgid "In het informatieboekje staat alle informatie over Soli overzichtelijk bij elkaar. Als lid ga je akkoord met het huishoudelijk reglement."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:60
+#: content/pages/page-mijn-pagina.php:101
+msgid "Informatieboekje Soli (pdf)"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:61
+#: content/pages/page-mijn-pagina.php:100
+msgid "Huishoudelijk reglement (pdf)"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "Contributie"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "Stil Orkest, Funband & Oud Goud"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "Leden"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "Leden tot 18 en vanaf 65 jaar"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "Gezinscontributie*"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:84
+msgid "n.v.t."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:88
+msgid "* Voor 3 of meer leden uit één gezin, woonachtig op hetzelfde adres. Personen met een eigen inkomen tellen hierbij niet mee als gezinslid."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:98
+msgid "Betalen"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:102
+msgid "De contributie maak je elke maand vooruit over op IBAN NL05 RABO 0145 8568 28, t.n.v. Muziekvereniging Soli."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:114
+msgid "Liever automatisch?"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:118
+msgid "Met een automatische incasso hoef je nergens meer aan te denken: Soli schrijft de contributie per drie maanden af en je krijgt twee weken vooraf een aankondiging per e-mail. Terugboeken kan tot 8 weken na afschrijving."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:123
+msgid "Machtigingsformulier (pdf)"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:128
+msgid "Ingevuld formulier (met het machtigingskenmerk uit je contributieoverzicht) inscannen en mailen naar contributie@soli.nl. Intrekken kan op elk moment met een e-mail naar hetzelfde adres. Betaal je nu met een maandelijkse overboeking? Vergeet die dan niet stop te zetten."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:158
+msgid "Alle prijzen en details staan op de pagina"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:158
+msgid "Muzieklessen →"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:185
+msgid "Opzeggen kan schriftelijk of per e-mail bij de ledenadministratie, graag met vermelding van reden. Het lidmaatschap eindigt per de 1e van de volgende maand; op dat moment lever je alle eigendommen van Soli in."
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:191
+msgid "Vragen?"
+msgstr ""
+
+#: content/pages/page-lidmaatschap.php:195
+msgid "Marian Miessen, hoofd opleidingen, helpt je graag:"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:16
+msgid "Voor leden"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:20
+msgid "Welkom op Mijn Soli"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:24
+msgid "Je groepen, de mededelingen, de taken en de agenda op één plek."
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:31
+#: content/pages/page-mijn-pagina.php:49
+msgid "Mededelingen"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:32
+#: content/pages/page-mijn-pagina.php:152
+msgid "Taken"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:76
+msgid "Geen mededelingen gevonden."
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:95
+#: content/pages/page-veilige-handen.php:127
+msgid "Documenten"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:106
+msgid "De statuten en het vijfjarenplan vraag je op bij het secretariaat:"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:118
+#: content/pages/page-veilige-handen.php:24
+msgid "Even praten?"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:122
+msgid "Is er iets dat je in vertrouwen wilt delen, of wil je gewoon even praten? Neem contact op met een van onze vertrouwenspersonen."
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:127
+msgid "Onze vertrouwenspersonen"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:134
+msgid "Meer over hoe Soli zorgt voor een veilige omgeving lees je op"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:134
+#: patterns/hidden-footer.php:112
+msgid "In veilige handen"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:156
+msgid "Wie doet wat bij Soli? Zoek een taak en zie bij wie je terechtkunt."
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:178
+msgid "Hele agenda →"
+msgstr ""
+
+#: content/pages/page-mijn-pagina.php:196
+msgid "Veelgestelde vragen"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:52
+msgid "Eerstvolgende cursus"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:59
+msgid "Start"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:60
+msgid "vrijdag 28 augustus 2026, 10.45 uur"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:66
+msgid "Omvang & kosten"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:67
+msgid "5 lessen, € 62,50"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:75
+#: patterns/home-welcome.php:28
+msgid "Meld je aan →"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:76
+msgid "Aanmelden Muziek op Schoot"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:78
+msgid "Aanmelding Muziek op Schoot"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:79
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag meld ik mij en mijn (klein)kind aan voor Muziek op Schoot.\n"
+"\n"
+"Naam:\n"
+"Naam en leeftijd kind:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:88
+msgid "Vragen? Mail naar"
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:102
+msgid "Wordt je kind wat groter? Dan is de blokfluitklas een leuke volgende stap."
+msgstr ""
+
+#: content/pages/page-muziek-op-schoot.php:102
+msgid "Bekijk de blokfluitklas →"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:36
+msgid "Het centrum is (niet-commercieel) te huur voor verenigingen en organisaties. Voor inlichtingen mail je Erik Miessen:"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:44
+msgid "Muzikanten van Soli voor het Soli Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:56
+msgid "Zaal huren"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:60
+msgid "Kies een of meer dagen en tijden, en zie meteen welke ruimtes dan al in gebruik zijn. Je aanvraag gaat per e-mail naar het muziekcentrum; we nemen daarna contact met je op."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:77
+msgid "Bezoekadres"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:82
+msgid "Let op: dit is géén postadres. Post stuur je naar het secretariaat (zie de contactpagina)."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:85
+msgid "Tip: Google Maps zet Soli niet altijd op de juiste plek. Gebruik voor de routeplanner eventueel Hagelingerweg 325; het gebouw ligt direct naast station Driehuis."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:92
+msgid "Met het openbaar vervoer"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:97
+msgid "Trein"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:98
+msgid "stoptrein Amsterdam-Uitgeest (via Haarlem), uitstappen op station Driehuis (het gebouw ligt er direct naast)"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:103
+msgid "Bus"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:104
+msgid "lijn 3 (Haarlem-IJmuiden), halte Van den Vondellaan, Driehuis"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:110
+msgid "Plan je reis van deur tot deur via"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:117
+msgid "Met de auto"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:119
+msgid "Neem vanaf de A9 of A22 de afslag IJmuiden en volg de Parkweg. Bij de tweede verkeerslichten linksaf, aan het einde linksaf de Waterloolaan op, richting Driehuis/Santpoort-Noord. Bij beide rotondes rechtdoor over de Van den Vondellaan; direct na de tweede rotonde (vóór het viaduct) rechtsaf en meteen weer links naar de parkeerplaats."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:122
+msgid "Parkeer de auto en neem het fietstunneltje: aan de andere kant ligt het Soli Muziekcentrum aan de rechterkant."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:136
+msgid "Even binnenlopen?"
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:140
+msgid "Op de meeste avonden wordt er gerepeteerd. Loop gerust binnen om de sfeer te proeven."
+msgstr ""
+
+#: content/pages/page-muziekcentrum.php:140
+#: patterns/hero-concert.php:41
+msgid "Bekijk de agenda →"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:27
+msgid "Leeftijd"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:28
+msgid "vanaf 9 jaar"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:34
+msgid "Lessen"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:35
+msgid "aantal en lengte spreek je af met je docent"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:41
+msgid "In bruikleen"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:42
+msgid "instrument én lesboeken"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:49
+msgid "tarief van je docent, leden uit Velsen krijgen tot € 150 subsidie"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:62
+msgid "Kies je instrument"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:66
+msgid "Welke dino ben jij?"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:70
+msgid "Op al deze instrumenten en meer kun je bij Soli les nemen. Twijfel je nog? Kom eens luisteren bij een repetitie, dan hoor je ze allemaal van dichtbij."
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:70
+msgid "Of klik op een dino: dan zie je een filmpje over dat instrument."
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:124
+msgid "Opgeven of meer weten?"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:128
+msgid "Marian Miessen, hoofd opleidingen, denkt graag mee over instrument en docent:"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:133
+msgid "Meld je aan voor muziekles →"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:134
+msgid "Aanmelden muziekles"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:136
+msgid "Aanmelding muziekles"
+msgstr ""
+
+#: content/pages/page-muzieklessen.php:137
+msgid ""
+"Beste Marian,\n"
+"\n"
+"Graag wil ik (of wil mijn kind) muziekles volgen bij Soli.\n"
+"\n"
+"Naam:\n"
+"Leeftijd:\n"
+"Gewenst instrument:\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:40
+#: content/pages/page-pr-boekingen.php:50
+msgid "Optreden aanvragen"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:44
+msgid "Voor inlichtingen over optredens neemt u contact op met ons secretariaat:"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:49
+msgid "Vraag een optreden aan →"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:52
+msgid "Aanvraag optreden Soli"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:53
+msgid ""
+"Beste Soli,\n"
+"\n"
+"Graag zou ik Soli willen boeken voor een optreden.\n"
+"\n"
+"Gelegenheid:\n"
+"Datum:\n"
+"Locatie:\n"
+"Gewenste bezetting (indien bekend):\n"
+"\n"
+"Met vriendelijke groet,"
+msgstr ""
+
+#: content/pages/page-pr-boekingen.php:76
+msgid "Wilt u de vereniging benaderen voor een uitgebreide kennismaking of andere zaken? Mail naar"
+msgstr ""
+
+#: content/pages/page-privacyreglement.php:22
+msgid "Vragen of klachten over hoe Soli met je gegevens omgaat? Neem contact op met het bestuur via"
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:28
+msgid "Is er iets dat je in vertrouwen wilt delen, of wil je gewoon even praten? Onze vertrouwenspersonen Rian Schelvis en Annemieke Wieleman zijn er voor je:"
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:108
+msgid "Niet alles wat anderen kan kwetsen is in regels te vangen. Dat iets hier niet genoemd wordt, betekent niet dat het wél toelaatbaar is."
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:130
+msgid "Meldprotocol (pdf)"
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:131
+msgid "Brochure minderjarige leden (pdf)"
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:132
+msgid "Brochure ouders en begeleiders (pdf)"
+msgstr ""
+
+#: content/pages/page-veilige-handen.php:153
+msgid "Heb je andere vragen over In veilige handen? Mail dan naar"
+msgstr ""
+
+#: content/pages/page-vereniging.php:39
+msgid "Waarom lid worden →"
+msgstr ""
+
+#: content/pages/page-vereniging.php:43
+#: patterns/hidden-footer.php:53
+msgid "Muziekcentrum"
+msgstr ""
+
+#: content/pages/page-vereniging.php:53
+msgid "Groepsfoto van Muziekvereniging Soli voor de muziektent"
+msgstr ""
+
+#: content/pages/page-vereniging.php:73
+msgid "Contact →"
+msgstr ""
+
+#: content/pages/page-vrienden-van-soli.php:50
+msgid "Word vriend van Soli →"
+msgstr ""
+
+#: content/pages/page-vrienden-van-soli.php:60
+msgid "De leden van Soli tijdens een concert voor hun vrienden en donateurs"
+msgstr ""
+
+#: content/pages/page-vrienden-van-soli.php:74
+msgid "Liever kans op prijzen?"
+msgstr ""
+
+#: content/pages/page-vrienden-van-soli.php:78
+msgid "Steun Soli via de Vriendenloterij en maak zelf kans op mooie geldprijzen."
+msgstr ""
+
+#: content/pages/page-vrienden-van-soli.php:78
+msgid "Meer over de VriendenLoterij →"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:11
+msgid "Ik wil doorstromen →"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:12
+msgid "Doorstromen naar de harmonie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:14
+msgid "Ik wil doorstromen naar de harmonie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:15
+msgid ""
+"Hoi Helen,\n"
+"\n"
+"Ik wil graag doorstromen naar de harmonie en kom een keer meespelen op dinsdagavond.\n"
+"\n"
+"Naam:\n"
+"Leeftijd:\n"
+"Instrument:\n"
+"Diploma (of bijna):\n"
+"Ik speel nu in / heb les bij:\n"
+"\n"
+"Groetjes,"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:26
+msgid "Voor jonge muzikanten en hun ouders"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:30
+msgid "Jouw route naar de grote harmonie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:34
+msgid "Je speelt in het opleidingsorkest of zit op les, en je B-diploma komt in zicht. Dan is de harmonie je volgende stap: een groot orkest dat concours speelt in de 1e divisie, met muzikanten die je graag op weg helpen."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:50
+msgid "Waar je nu bent"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:54
+msgid "Opleidingsorkest of les"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:58
+msgid "Hier leer je samenspelen. Je zit in het opleidingsorkest, op muziekles of doet mee met het JAT."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:62
+msgid "Naar het opleidingsorkest"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:78
+msgid "Je ticket"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:86
+msgid "Met je B-diploma, of een gelijkwaardig niveau, kun je in de harmonie meespelen. Bijna zover? Mail ons gerust al eerder."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:90
+msgid "Over muzieklessen en diploma's"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:106
+msgid "Je volgende stap"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:110
+msgid "De harmonie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:114
+msgid "Elke dinsdagavond repeteren onder Vincent van den Bijlaard, concerten in grote zalen en concours in de 1e divisie."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:118
+msgid "Zo zet je de stap ↓"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:134
+msgid "Waarom de harmonie?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:138
+msgid "Groter orkest, groter geluid"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:146
+msgid "Concours in de 1e divisie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:150
+msgid "Een jury, een eigen programma en een orkest dat er maanden naartoe werkt. Lees hoe het ging in"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:150
+msgid "en op"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:150
+msgid "8 november"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:158
+msgid "Grote concerten"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:162
+msgid "Van klassieke concourswerken tot pop- en filmmuziek, voor een volle zaal."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:170
+msgid "Naast ervaren muzikanten"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:174
+msgid "Je zit in je sectie naast mensen die al jaren spelen. Zo leer je in een paar repetities meer dan je denkt."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:188
+msgid "Zo klinkt het: de harmonie speelt One O'Clock Jump."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:200
+msgid "Jouw eerste seizoen"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:204
+msgid "Hier speel je straks"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:214
+msgid "Voorjaar"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:218
+msgid "Voorjaarsconcert"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:222
+msgid "Het grote concert van Soli, met de harmonie op het podium."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:234
+msgid "Najaar"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:238
+msgid "VG-concert"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:242
+msgid "Meestal staat er in het najaar een VG-concert op het programma."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:254
+msgid "26 december"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:258
+msgid "Kerstconcert"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:262
+msgid "Samen met het opleidingsorkest. Oud en nieuw orkest op één podium."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:274
+msgid "Zomer"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:278
+msgid "Seizoensafsluiting"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:282
+msgid "Traditioneel met concerten bij De Luchte en De Roos en Beek."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:296
+msgid "[citaat van een lid dat van het opleidingsorkest naar de harmonie doorstroomde]"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:298
+msgid "[naam], [instrument], speelt sinds [jaar] in de harmonie"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:311
+msgid "Wat je je afvraagt"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:317
+msgid "Hoe maak ik kennis met de dirigent?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:319
+msgid "Je stuurt Helen een mailtje en spreekt een dinsdagavond af. Dan speel je een repetitie mee en maak je kennis met dirigent Vincent van den Bijlaard. [hoe het kennismakingsgesprek of de speelproef verloopt invullen]"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:325
+msgid "Tot 22.00 uur op een schoolavond, kan dat?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:327
+msgid "De repetitie is elke dinsdag van 19.30 tot 22.00 uur in het Soli Muziekcentrum. Huiswerk plan je dus voor het avondeten. Toetsweek of examens? [afspraak bij toetsweken en examens invullen]"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:333
+msgid "Ik heb mijn B-diploma nog niet. Kan ik toch komen?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:335
+msgid "Het niveau is HaFaBra B of gelijkwaardig. Twijfel je of je zover bent? Mail Helen, dan kijken we samen naar het goede moment."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:341
+msgid "Moet ik dan stoppen met het opleidingsorkest?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:343
+msgid "Nee hoor. Veel muzikanten spelen na hun overstap nog een tijdje mee in het opleidingsorkest om nieuwe leden op weg te helpen."
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:357
+msgid "Voor ouders"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:365
+msgid "dinsdag 19.30-22.00 uur"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:371
+msgid "Waar"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:372
+msgid "Soli Muziekcentrum"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:385
+msgid "Vaste concerten"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:386
+msgid "voorjaar, najaar, 26 december en de seizoensafsluiting"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:392
+msgid "Vragen"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:408
+msgid "Klaar voor stap 3?"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:412
+msgid "Kom een dinsdagavond meespelen"
+msgstr ""
+
+#: content/variants/harmonie-doorstromers.php:416
+msgid "Stuur Helen een mail met je naam, instrument en diploma. Zij spreekt een avond met je af. We zoeken vooral trombone, hoorn en trompet, maar elk instrument is welkom."
+msgstr ""
+
+#: functions.php:276
+msgid "Outline"
+msgstr ""
+
+#: functions.php:296
+msgid "Gold CTA"
+msgstr ""
+
+#: functions.php:311
+msgid "Soli card"
+msgstr ""
+
+#: functions.php:342
+msgid "Soli panel"
+msgstr ""
+
+#: functions.php:370
+#: build/blocks/post-search/index.js:1
+msgid "Placeholder"
+msgstr ""
+
+#: functions.php:392
+msgid "Kinderkaart"
+msgstr ""
+
+#: functions.php:421
+msgid "Soli citaat"
+msgstr ""
+
+#: functions.php:436
+msgid "Soli"
+msgstr ""
+
+#: functions.php:437
+msgid "Patterns for the Soli website."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: includes/class-attachment-info.php:56
+#, php-format
+msgid "%d pagina"
+msgid_plural "%d pagina's"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: month and year.
+#: includes/class-attachment-info.php:69
+#, php-format
+msgid "bijgewerkt %s"
+msgstr ""
+
+#: includes/class-attachment-info.php:145
+msgid "Afbeelding"
+msgstr ""
+
+#: includes/class-attachment-info.php:146
+msgid "Audio"
+msgstr ""
+
+#: includes/class-attachment-info.php:147
+msgid "Video"
+msgstr ""
+
+#: includes/class-attachment-info.php:148
+msgid "Rekenblad"
+msgstr ""
+
+#: includes/class-attachment-info.php:149
+msgid "Presentatie"
+msgstr ""
+
+#: includes/class-attachment-info.php:150
+msgid "Archief"
+msgstr ""
+
+#: includes/class-attachment-info.php:152
+msgid "Document"
+msgstr ""
+
+#: includes/class-dino-image.php:29
+msgid "Dwarsfluit"
+msgstr ""
+
+#: includes/class-dino-image.php:29
+msgid "Dino met dwarsfluit"
+msgstr ""
+
+#: includes/class-dino-image.php:30
+msgid "Klarinet"
+msgstr ""
+
+#: includes/class-dino-image.php:30
+msgid "Dino met klarinet"
+msgstr ""
+
+#: includes/class-dino-image.php:31
+#: includes/class-dino-image.php:32
+msgid "Saxofoon"
+msgstr ""
+
+#: includes/class-dino-image.php:31
+#: includes/class-dino-image.php:32
+msgid "Dino met saxofoon"
+msgstr ""
+
+#: includes/class-dino-image.php:33
+msgid "Trompet"
+msgstr ""
+
+#: includes/class-dino-image.php:33
+msgid "Dino met trompet"
+msgstr ""
+
+#: includes/class-dino-image.php:34
+msgid "Trombone"
+msgstr ""
+
+#: includes/class-dino-image.php:34
+msgid "Dino met trombone"
+msgstr ""
+
+#: includes/class-dino-image.php:35
+msgid "Euphonium"
+msgstr ""
+
+#: includes/class-dino-image.php:35
+msgid "Dino met euphonium"
+msgstr ""
+
+#: includes/class-dino-image.php:36
+msgid "Slagwerk"
+msgstr ""
+
+#: includes/class-dino-image.php:36
+msgid "Dino met trom"
+msgstr ""
+
+#: includes/class-dino-image.php:37
+msgid "Twirlen"
+msgstr ""
+
+#: includes/class-dino-image.php:37
+msgid "Dino met twirlstok"
+msgstr ""
+
+#. translators: %s: instrument name.
+#: includes/class-dino-image.php:72
+#, php-format
+msgid "Filmpje over de %s (YouTube, opent in een nieuw tabblad)"
+msgstr ""
+
+#: includes/class-setup-screen.php:50
+#: includes/class-setup-screen.php:51
+#: includes/class-setup-screen.php:92
+msgid "Soli setup"
+msgstr ""
+
+#: includes/class-setup-screen.php:65
+msgid "Je hebt geen rechten om deze pagina te openen."
+msgstr ""
+
+#. translators: 1: number of pages present, 2: total pages in the manifest.
+#: includes/class-setup-screen.php:98
+#, php-format
+msgid "%1$d van de %2$d pagina's uit het thema bestaat al."
+msgstr ""
+
+#: includes/class-setup-screen.php:110
+msgid "Paginastructuur"
+msgstr ""
+
+#: includes/class-setup-screen.php:112
+msgid "Maakt alle pagina's aan met de juiste hiërarchie, paginasjablonen en startinhoud uit de thema-patronen, en zet de voorpagina en berichtenpagina goed. Bestaande pagina's worden overgeslagen. Herhaald uitvoeren is veilig en overschrijft niets."
+msgstr ""
+
+#: includes/class-setup-screen.php:117
+msgid "Paginastructuur aanmaken"
+msgstr ""
+
+#: includes/class-setup-screen.php:122
+msgid "Pagina's terugzetten naar het thema"
+msgstr ""
+
+#: includes/class-setup-screen.php:124
+msgid "Alle pagina's en berichten uit het thema komen overeen met de themaversie."
+msgstr ""
+
+#: includes/class-setup-screen.php:127
+msgid "Deze pagina's en berichten wijken af van de versie in het thema, bijvoorbeeld omdat iemand ze in de editor heeft aangepast of omdat het thema nieuwere inhoud heeft."
+msgstr ""
+
+#: includes/class-setup-screen.php:131
+msgid "Let op:"
+msgstr ""
+
+#: includes/class-setup-screen.php:132
+msgid "de aangevinkte items krijgen de inhoud, titel, bovenliggende pagina en het sjabloon uit het thema. Wijzigingen die in de editor zijn gemaakt verdwijnen van de site. De huidige versie blijft als revisie bewaard, zodat je die in de editor kunt terugzetten. Adres, kinderpagina's en menulinks blijven gewoon werken."
+msgstr ""
+
+#: includes/class-setup-screen.php:139
+msgid "Te vervangen items"
+msgstr ""
+
+#: includes/class-setup-screen.php:147
+msgid "bekijken"
+msgstr ""
+
+#: includes/class-setup-screen.php:154
+msgid "Ik begrijp dat de aangevinkte items worden overschreven."
+msgstr ""
+
+#: includes/class-setup-screen.php:157
+msgid "Aangevinkte items vervangen"
+msgstr ""
+
+#: includes/class-setup-screen.php:163
+msgid "Hoofdmenu"
+msgstr ""
+
+#: includes/class-setup-screen.php:165
+msgid "Zet het hoofdmenu van soli.nl neer, met megapanelen onder \"Orkesten en groepen\" en \"Vereniging\", en laat de header dat menu gebruiken. Draai eerst Paginastructuur: het menu linkt naar die pagina's. Overschrijft een eerder geïnstalleerd hoofdmenu (de vorige versie blijft als revisie bewaard) en vervangt de navigatie in een aangepaste header. Vereist de plugin wp-soli-menu-blocks-plugin."
+msgstr ""
+
+#: includes/class-setup-screen.php:170
+msgid "Hoofdmenu installeren"
+msgstr ""
+
+#: includes/class-setup-screen.php:175
+msgid "Demo-inhoud"
+msgstr ""
+
+#: includes/class-setup-screen.php:177
+msgid "Alleen voor ontwikkel- en testomgevingen: zet demofoto's op de groepspagina's en voegt de nieuwsberichten uit de mockup toe. Verwijdert ook het standaard \"Hallo wereld!\"-bericht van WordPress. Gebruik dit niet op de productiesite."
+msgstr ""
+
+#: includes/class-setup-screen.php:182
+msgid "Demo-inhoud toevoegen"
+msgstr ""
+
+#: includes/class-setup-screen.php:202
+msgid "Niets vervangen: vink eerst aan dat je begrijpt dat de items worden overschreven."
+msgstr ""
+
+#: includes/class-setup-screen.php:216
+msgid "Niets vervangen: er was geen afwijkend item aangevinkt."
+msgstr ""
+
+#. translators: %s: comma-separated list of replaced items.
+#: includes/class-setup-screen.php:249
+#, php-format
+msgid "Vervangen door de themaversie: %s"
+msgstr ""
+
+#. translators: 1: number created, 2: number skipped.
+#: includes/class-setup-screen.php:259
+#, php-format
+msgid "Klaar: %1$d aangemaakt, %2$d overgeslagen (bestond al)."
+msgstr ""
+
+#: patterns/cta-booking.php:3
+msgctxt "Pattern title"
+msgid "Steun Soli / boeken"
+msgstr ""
+
+#: patterns/cta-booking.php:30
+msgid "Steun Soli →"
+msgstr ""
+
+#: patterns/cta-booking.php:34
+msgid "Boek Soli voor uw feest"
+msgstr ""
+
+#: patterns/cta-booking.php:44
+msgid "Jonge muzikanten van Soli tijdens een repetitie"
+msgstr ""
+
+#: patterns/group-detail-aside.php:3
+msgctxt "Pattern title"
+msgid "Groepsdetail zijbalk"
+msgstr ""
+
+#: patterns/group-detail-aside.php:6
+msgctxt "Pattern description"
+msgid "“Praktisch” en “Boeken & contact” kaarten voor een groepspagina."
+msgstr ""
+
+#: patterns/group-detail-aside.php:54
+msgid "Deze groep is te boeken voor elke muzikale gelegenheid."
+msgstr ""
+
+#: patterns/group-detail-aside.php:67
 msgid "Boek deze groep →"
 msgstr ""
 
-#: patterns/group-section.php
+#: patterns/group-section.php:3
 msgctxt "Pattern title"
 msgid "Groepensectie met kaarten"
 msgstr ""
 
-#: patterns/group-section.php
+#: patterns/group-section.php:6
 msgctxt "Pattern description"
 msgid "Sectiekop met een raster van groepskaarten. Dupliceer een kaart en kies de (kind-)pagina van de groep."
 msgstr ""
 
-#: patterns/group-section.php:17
-msgid "Eindorkesten"
-msgstr ""
-
-#: patterns/hero-concert.php
+#: patterns/hero-concert.php:3
 msgctxt "Pattern title"
 msgid "Hero met concertaankondiging"
 msgstr ""
 
-#: patterns/hero-concert.php:22
-msgid "Volgende concert"
+#: patterns/hero-concert.php:27
+msgid "Muziekvereniging Soli, sinds 1909"
 msgstr ""
 
-#: patterns/hero-concert.php:36
-msgid "Kaarten & agenda →"
-msgstr ""
-
-#: patterns/hero-concert.php:40
+#: patterns/hero-concert.php:45
 msgid "Word lid van Soli"
 msgstr ""
 
-#: patterns/hero-concert.php:52
-msgid "Concertprogramma"
-msgstr ""
-
-#: patterns/hero-concert.php:67
-msgid "Dag"
-msgstr ""
-
-#: patterns/hero-concert.php:74
-msgid "Aanvang"
-msgstr ""
-
-#: patterns/hero-concert.php:81
-msgid "Locatie"
-msgstr ""
-
-#: patterns/hero-concert.php:88
-msgid "Dirigent"
-msgstr ""
-
-#: patterns/hero-concert.php:96
-#: patterns/home-agenda-teaser.php:38
-msgid "Volledige agenda →"
-msgstr ""
-
-#: patterns/hidden-404.php
+#: patterns/hidden-404.php:3
 msgctxt "Pattern title"
 msgid "404"
 msgstr ""
@@ -207,12 +2893,13 @@ msgstr ""
 msgid "Naar de homepage"
 msgstr ""
 
-#: patterns/hidden-footer.php
+#: patterns/hidden-footer.php:3
 msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
 #: patterns/hidden-footer.php:20
+#: patterns/hidden-header.php:20
 msgid "Soli logo"
 msgstr ""
 
@@ -236,11 +2923,6 @@ msgstr ""
 msgid "Lid worden"
 msgstr ""
 
-#: patterns/hidden-footer.php:53
-#: patterns/page-vereniging.php:47
-msgid "Muziekcentrum"
-msgstr ""
-
 #: patterns/hidden-footer.php:54
 msgid "Eregalerij"
 msgstr ""
@@ -254,13 +2936,7 @@ msgid "Orkesten en groepen"
 msgstr ""
 
 #: patterns/hidden-footer.php:69
-#: patterns/home-welcome.php:46
 msgid "Muzieklessen"
-msgstr ""
-
-#: patterns/hidden-footer.php:70
-#: patterns/home-agenda-teaser.php:26
-msgid "Agenda"
 msgstr ""
 
 #: patterns/hidden-footer.php:71
@@ -268,6 +2944,7 @@ msgid "Nieuws"
 msgstr ""
 
 #: patterns/hidden-footer.php:80
+#: patterns/hidden-topbar.php:18
 msgid "Contact"
 msgstr ""
 
@@ -280,32 +2957,32 @@ msgid "Driehuis"
 msgstr ""
 
 #: patterns/hidden-footer.php:88
-msgid "Opleidingen:"
+msgid "Secretariaat:"
 msgstr ""
 
 #: patterns/hidden-footer.php:108
-msgid "© Muziekvereniging Soli — Alle rechten voorbehouden."
+msgid "© Muziekvereniging Soli. Alle rechten voorbehouden."
 msgstr ""
 
 #: patterns/hidden-footer.php:112
 msgid "Privacy"
 msgstr ""
 
-#: patterns/hidden-footer.php:112
-msgid "In veilige handen"
-msgstr ""
-
-#: patterns/hidden-header.php
+#: patterns/hidden-header.php:3
 msgctxt "Pattern title"
 msgid "Header"
 msgstr ""
 
-#: patterns/hidden-header.php:36
-#: patterns/home-welcome.php:18
+#: patterns/hidden-header.php:42
+msgctxt "nav"
 msgid "Word lid"
 msgstr ""
 
-#: patterns/hidden-no-results.php
+#: patterns/hidden-header.php:49
+msgid "Word lid"
+msgstr ""
+
+#: patterns/hidden-no-results.php:3
 msgctxt "Pattern title"
 msgid "No results"
 msgstr ""
@@ -314,187 +2991,429 @@ msgstr ""
 msgid "Er zijn geen berichten gevonden."
 msgstr ""
 
-#: patterns/home-agenda-teaser.php
+#: patterns/hidden-topbar.php:3
 msgctxt "Pattern title"
-msgid "Agenda-teaser (placeholder)"
+msgid "Topbalk"
 msgstr ""
 
-#: patterns/home-agenda-teaser.php
+#: patterns/hidden-topbar.php:15
+msgid "Mijn Soli"
+msgstr ""
+
+#: patterns/home-agenda-teaser.php:3
+msgctxt "Pattern title"
+msgid "Agenda-teaser"
+msgstr ""
+
+#: patterns/home-agenda-teaser.php:6
 msgctxt "Pattern description"
-msgid "“Binnenkort in de agenda” met voorbeeldrijen; wordt later vervangen door soli/event-view-list."
+msgid "“Binnenkort in de agenda” met de eerstvolgende activiteiten uit wp-soli-event-plugin."
 msgstr ""
 
-#: patterns/home-agenda-teaser.php:72
-#: patterns/page-agenda.php:131
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-list (wp-soli-event-plugin)."
+#: patterns/home-agenda-teaser.php:32
+msgid "Volledige agenda →"
 msgstr ""
 
-#: patterns/home-groups-slider.php
+#: patterns/home-groups-slider.php:3
 msgctxt "Pattern title"
 msgid "Orkesten en groepen slider"
 msgstr ""
 
-#: patterns/home-groups-slider.php:19
-msgid "Een vereniging voor iedereen"
-msgstr ""
-
-#: patterns/home-groups-slider.php:33
+#: patterns/home-groups-slider.php:31
 msgid "Alle orkesten en groepen →"
 msgstr ""
 
-#: patterns/home-news.php
+#: patterns/home-news.php:3
 msgctxt "Pattern title"
 msgid "Laatste nieuws"
 msgstr ""
 
-#: patterns/home-news.php:19
-msgid "Laatste nieuws"
-msgstr ""
-
-#: patterns/home-news.php:31
+#: patterns/home-news.php:27
 msgid "Meer nieuws →"
 msgstr ""
 
-#: patterns/home-welcome.php
+#: patterns/home-welcome.php:3
 msgctxt "Pattern title"
 msgid "Welkom en muzieklessen"
 msgstr ""
 
 #: patterns/home-welcome.php:32
-msgid "Meld je aan →"
-msgstr ""
-
-#: patterns/home-welcome.php:36
 msgid "Over de vereniging"
 msgstr ""
 
-#: patterns/home-welcome.php:69
+#: patterns/home-welcome.php:63
 msgid "Alle lessen en groepen →"
 msgstr ""
 
-#: patterns/page-agenda.php
+#: patterns/news-card.php:3
 msgctxt "Pattern title"
-msgid "Agendapagina (placeholder)"
+msgid "Nieuwskaart (loop)"
 msgstr ""
 
-#: patterns/page-agenda.php
+#: patterns/news-card.php:7
 msgctxt "Pattern description"
-msgid "Startinhoud voor de agendapagina: maandkalender- en lijstweergave als voorbeeld; wordt vervangen door wp-soli-event-plugin. Gebruik het paginacanvas-sjabloon."
+msgid "De Soli-nieuwskaart (uitgelichte afbeelding, datum, titel, samenvatting) voor gebruik binnen een berichtenlijst: grid, masonry of kolom."
 msgstr ""
 
-#: patterns/page-agenda.php:42
-msgid "Concerten en repetities"
+#: patterns/news-card.php:17
+msgid "Lees meer →"
 msgstr ""
 
-#: patterns/page-agenda.php:93
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-calendar (wp-soli-event-plugin)."
-msgstr ""
-
-#: patterns/page-group.php
+#: patterns/page-group.php:3
 msgctxt "Pattern title"
 msgid "Groepspagina inhoud"
 msgstr ""
 
-#: patterns/page-group.php
+#: patterns/page-group.php:8
 msgctxt "Pattern description"
 msgid "Startinhoud voor een orkest- of groepspagina (gebruik het Groepspagina-sjabloon): tekst met zijbalk."
-msgstr ""
-
-#: patterns/page-group.php:33
-msgid "Meespelen?"
 msgstr ""
 
 #: patterns/page-group.php:37
 msgid "Er is nog plek voor nieuwe muzikanten. Kom gerust eens langs bij een repetitie."
 msgstr ""
 
-#: patterns/page-home.php
+#: patterns/post-about-cta.php:3
 msgctxt "Pattern title"
-msgid "Homepagina"
+msgid "Over Soli: afbeelding met tekst en cta"
 msgstr ""
 
-#: patterns/page-home.php
+#: patterns/post-about-cta.php:6
 msgctxt "Pattern description"
-msgid "Volledige homepagina: hero, welkom, agenda-teaser, groepenslider, nieuws en steun-Soli."
+msgid "Afbeelding naast een korte uitleg over Soli met links en een oproep om lid te worden, voor onderaan een aankondiging."
 msgstr ""
 
-#: patterns/page-mijn-pagina.php
+#: patterns/post-about-cta.php:15
+msgid "Jonge muzikanten proberen een trompet uit"
+msgstr ""
+
+#: patterns/post-about-cta.php:19
+msgid "Waarom Soli?"
+msgstr ""
+
+#: patterns/post-about-cta.php:23
+msgid "Bij Soli leer je al vanaf jonge leeftijd een instrument bespelen en speel je al snel samen in een van onze orkesten. Ook volwassenen kunnen (weer) beginnen. De lessen worden in huis gegeven door gediplomeerde docenten, en een instrument krijg je van de vereniging in bruikleen."
+msgstr ""
+
+#: patterns/post-about-cta.php:29
+msgid "Alles over lid worden →"
+msgstr ""
+
+#: patterns/post-content-announcement.php:3
 msgctxt "Pattern title"
-msgid "Mijn Soli (placeholder)"
+msgid "Berichtinhoud: Aankondiging"
 msgstr ""
 
-#: patterns/page-mijn-pagina.php
+#: patterns/post-content-announcement.php:8
 msgctxt "Pattern description"
-msgid "Startinhoud voor de ledenpagina in mockup-stijl; mededelingen en persoonlijke agenda worden later door Soli-plugins gevuld. Gebruik het paginacanvas-sjabloon."
+msgid "Startinhoud voor een aankondiging (gebruik het Aankondiging-sjabloon): uitgelichte afbeelding, praktische informatie, programma in twee kolommen en een \"Waarom Soli\"-blok."
 msgstr ""
 
-#: patterns/page-mijn-pagina.php:38
-msgid "Website"
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:38
-msgid "Mijn agenda"
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:42
-msgid "Uitloggen"
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:60
-msgid "Welkom terug!"
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:90
-msgid "Mededelingen"
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:116
-msgid "Voorbeeldweergave — “Mijn mededelingen” wordt geleverd door een Soli-plugin."
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:158
-msgid "Voorbeeldweergave — wordt vervangen door soli/event-view-list, gefilterd op jouw orkesten (wp-soli-event-plugin)."
-msgstr ""
-
-#: patterns/page-mijn-pagina.php:188
-msgid "Voorbeeldweergave — “Mijn orkesten” volgt uit je lidmaatschap."
-msgstr ""
-
-#: patterns/page-orkesten.php
+#: patterns/post-content-photo-report.php:3
 msgctxt "Pattern title"
-msgid "Orkesten en groepen overzicht"
+msgid "Berichtinhoud: Fotoverslag"
 msgstr ""
 
-#: patterns/page-orkesten.php
+#: patterns/post-content-photo-report.php:8
 msgctxt "Pattern description"
-msgid "Overzichtspagina met hero en secties (Orkesten, Ensembles, Opleidingsgroepen) vol groepskaarten. Gebruik het paginacanvas-sjabloon."
+msgid "Startinhoud voor een fotoverslag (gebruik het Fotoverslag-sjabloon): uitgelichte afbeelding, inleidende tekst, setlist, fotocarrousel (soli/image-carousel) en een link naar de orkestpagina."
 msgstr ""
 
-#: patterns/page-orkesten.php:21
-msgid "Onze muziek"
+#: patterns/post-content-photo-report.php:19
+msgid "Als muzikant kom je nog eens ergens. Vertel hier kort waar en wanneer het optreden plaatsvond, en wie erbij waren."
 msgstr ""
 
-#: patterns/page-vereniging.php
+#: patterns/post-content-photo-report.php:23
+msgid "Beschrijf hier de sfeer van het optreden en wat het publiek ervan vond: een mooie muzikale omlijsting van de gelegenheid."
+msgstr ""
+
+#: patterns/post-event-ticket.php:3
 msgctxt "Pattern title"
-msgid "Verenigingspagina"
+msgid "Praktische informatie (datum, tijd, locatie)"
 msgstr ""
 
-#: patterns/page-vereniging.php
+#: patterns/post-event-ticket.php:6
 msgctxt "Pattern description"
-msgid "Startinhoud voor de verenigingspagina: intro, waarom lid worden en linkraster naar onderliggende pagina's. Gebruik het paginacanvas-sjabloon."
+msgid "Ticketachtige strook met datum, tijd en locatie, bedoeld als eerste blok van een aankondiging (overlapt de koptekst)."
 msgstr ""
 
-#: patterns/page-vereniging.php:43
-msgid "Waarom lid worden →"
+#: patterns/post-event-ticket.php:17
+msgid "Datum"
 msgstr ""
 
-#: patterns/page-vereniging.php:57
-msgid "Groepsfoto van Muziekvereniging Soli voor de muziektent"
+#: patterns/post-event-ticket.php:21
+msgid "Zondag 14 september"
 msgstr ""
 
-#: patterns/social-row.php
+#: patterns/post-event-ticket.php:29
+msgid "Tijd"
+msgstr ""
+
+#: patterns/post-event-ticket.php:33
+msgid "11:00-14:00 uur"
+msgstr ""
+
+#: patterns/post-event-ticket.php:45
+msgid "Kerkpad 83, Driehuis"
+msgstr ""
+
+#: patterns/post-event-ticket.php:49
+msgid "naast de zuidkant van station Driehuis"
+msgstr ""
+
+#: patterns/post-orchestra-link.php:3
 msgctxt "Pattern title"
-msgid "Social media rij (placeholder)"
+msgid "Doorverwijzing naar orkestpagina"
+msgstr ""
+
+#: patterns/post-orchestra-link.php:6
+msgctxt "Pattern description"
+msgid "Kaart onderaan een nieuwsbericht die doorverwijst naar de bijbehorende orkest- of groepspagina."
+msgstr ""
+
+#: patterns/post-orchestra-link.php:13
+msgid "Meer over dit orkest"
+msgstr ""
+
+#: patterns/post-orchestra-link.php:13
+msgid "Oud Goud, het seniorenorkest van Soli"
+msgstr ""
+
+#: patterns/post-orchestra-link.php:13
+msgid "Naar de orkestpagina →"
+msgstr ""
+
+#: patterns/post-photo-gallery.php:3
+msgctxt "Pattern title"
+msgid "Fotogalerij (nieuwsbericht)"
+msgstr ""
+
+#: patterns/post-photo-gallery.php:6
+msgctxt "Pattern description"
+msgid "Foto-essay raster voor een fotoverslag: twee brede en twee smalle foto's."
+msgstr ""
+
+#: patterns/post-photo-gallery.php:15
+msgid "Oud Goud speelt tijdens het optreden"
+msgstr ""
+
+#: patterns/post-photo-gallery.php:19
+msgid "Het orkest tijdens het optreden"
+msgstr ""
+
+#: patterns/post-photo-gallery.php:23
+msgid "Publiek tijdens het optreden"
+msgstr ""
+
+#: patterns/post-photo-gallery.php:27
+msgid "Groepsfoto na afloop"
+msgstr ""
+
+#: patterns/post-program-columns.php:3
+msgctxt "Pattern title"
+msgid "Programma in twee kolommen"
+msgstr ""
+
+#: patterns/post-program-columns.php:6
+msgctxt "Pattern description"
+msgid "Twee naast elkaar geplaatste programmakaarten met tijdstippen, voor een aankondiging met meerdere onderdelen."
+msgstr ""
+
+#: patterns/post-program-columns.php:19
+msgid "Bij Soli"
+msgstr ""
+
+#: patterns/post-program-columns.php:25
+msgid "11:00-14:00"
+msgstr ""
+
+#: patterns/post-program-columns.php:25
+msgid "Probeer zelf blaas- en slaginstrumenten uit, met hulp van Soli-leden"
+msgstr ""
+
+#: patterns/post-program-columns.php:29
+msgid "doorlopend"
+msgstr ""
+
+#: patterns/post-program-columns.php:29
+msgid "Twirl-demonstraties van het TwirlTeam"
+msgstr ""
+
+#: patterns/post-program-columns.php:33
+msgid "voor kinderen"
+msgstr ""
+
+#: patterns/post-program-columns.php:33
+msgid "Speurtocht door het Muziekcentrum"
+msgstr ""
+
+#: patterns/post-program-columns.php:39
+msgid "Kun je niet op de aangekondigde datum? Het TwirlTeam geeft ook open lessen. Vraag ernaar bij de stand."
+msgstr ""
+
+#: patterns/post-program-columns.php:51
+msgid "Bij Dansstudio Jolein"
+msgstr ""
+
+#: patterns/post-program-columns.php:57
+msgid "11:00"
+msgstr ""
+
+#: patterns/post-program-columns.php:57
+msgid "Inloop"
+msgstr ""
+
+#: patterns/post-program-columns.php:61
+msgid "11:15"
+msgstr ""
+
+#: patterns/post-program-columns.php:61
+msgid "Ouder- en kinddans (2-3 jaar)"
+msgstr ""
+
+#: patterns/post-program-columns.php:65
+msgid "11:45"
+msgstr ""
+
+#: patterns/post-program-columns.php:65
+msgid "Dansworkshop (4-6 jaar)"
+msgstr ""
+
+#: patterns/post-program-columns.php:69
+msgid "12:00"
+msgstr ""
+
+#: patterns/post-program-columns.php:73
+msgid "12:30"
+msgstr ""
+
+#: patterns/post-program-columns.php:73
+msgid "Streetdance (6-8 jaar)"
+msgstr ""
+
+#: patterns/post-program-columns.php:77
+msgid "13:00"
+msgstr ""
+
+#: patterns/post-program-columns.php:77
+msgid "Streetdance (8+)"
+msgstr ""
+
+#: patterns/post-program-columns.php:81
+msgid "13:20"
+msgstr ""
+
+#: patterns/post-setlist.php:3
+msgctxt "Pattern title"
+msgid "Op de lessenaar (setlist)"
+msgstr ""
+
+#: patterns/post-setlist.php:6
+msgctxt "Pattern description"
+msgid "Kleine notitie met de stukken die tijdens een optreden gespeeld zijn, voor een nieuwsbericht."
+msgstr ""
+
+#: patterns/post-setlist.php:15
+msgid "Op de lessenaar"
+msgstr ""
+
+#: patterns/post-setlist.php:19
+msgid "Fanfare · Louis Armstrong · Olé Guapa"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+msgid "Vervangen"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+#: build/blocks/post-search/index.js:1
+msgid "Teksten"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+#: build/blocks/flyer-callout/index.js:1
+msgid "Titel"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+msgid "Leeg laten voor de titel uit de mediabibliotheek."
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+#: build/blocks/concert-details/index.js:1
+#: build/blocks/flyer-callout/index.js:1
+#: build/blocks/post-search/index.js:1
+msgid "Label"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+msgid "Leeg laten voor het bestandstype, zoals Document of Afbeelding."
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+#: build/blocks/email-cta/index.js:1
+#: build/blocks/post-search/index.js:1
+msgid "Knoptekst"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+msgid "Bijlage"
+msgstr ""
+
+#: build/blocks/attachment/index.js:1
+msgid "Kies of upload een bestand: pdf, afbeelding, audio, video of kantoorbestand."
+msgstr ""
+
+#: build/blocks/concert-details/index.js:1
+msgid "Waarde"
+msgstr ""
+
+#: build/blocks/concert-details/index.js:1
+msgid "Rij verwijderen"
+msgstr ""
+
+#: build/blocks/concert-details/index.js:1
+msgid "Rij toevoegen"
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Dialoog"
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Titel van de dialoog"
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Bericht"
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Platte tekst. Regeleinden blijven behouden."
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Voorbeeld tonen"
+msgstr ""
+
+#: build/blocks/email-cta/index.js:1
+msgid "Voorbeeld e-mail"
+msgstr ""
+
+#: build/blocks/flyer-callout/index.js:1
+msgid "Link"
+msgstr ""
+
+#: build/blocks/flyer-callout/index.js:1
+msgid "URL"
+msgstr ""
+
+#: build/blocks/flyer-callout/index.js:1
+msgid "In nieuw tabblad openen"
+msgstr ""
+
+#: build/blocks/flyer-callout/index.js:1
+msgid "Oproep"
 msgstr ""
 
 #: build/blocks/group-card/index.js:1
@@ -514,7 +3433,7 @@ msgid "Repetitiemoment"
 msgstr ""
 
 #: build/blocks/group-card/index.js:1
-msgid "Bijvoorbeeld: “ma · 20:00 – 22:00”."
+msgid "Bijvoorbeeld: “ma · 20:00-22:00”."
 msgstr ""
 
 #: build/blocks/group-card/index.js:1
@@ -539,6 +3458,285 @@ msgstr ""
 
 #: build/blocks/group-slider/index.js:1
 msgid "Interval (seconden)"
+msgstr ""
+
+#: build/blocks/masonry/index.js:1
+msgid "Masonry"
+msgstr ""
+
+#: build/blocks/masonry/index.js:1
+msgid "Kolommen (desktop)"
+msgstr ""
+
+#: build/blocks/masonry/index.js:1
+msgid "Kolommen (tablet)"
+msgstr ""
+
+#: build/blocks/masonry/index.js:1
+msgid "Kolommen (mobiel)"
+msgstr ""
+
+#: build/blocks/masonry/index.js:1
+msgid "Tussenruimte (px)"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Zichtbaarheid"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Toon de inhoud aan"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Ingelogde leden"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Bezoekers die niet zijn ingelogd"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Gebruik {login_url} als linkadres om naar de inlogpagina te verwijzen; na het inloggen komt de bezoeker terug op deze pagina."
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Bezoekers die niet zijn ingelogd krijgen deze inhoud niet te zien, ook niet in de broncode."
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Alleen zichtbaar voor bezoekers die niet zijn ingelogd"
+msgstr ""
+
+#: build/blocks/members-only/index.js:1
+msgid "Alleen zichtbaar voor ingelogde leden"
+msgstr ""
+
+#: build/blocks/post-nav/index.js:1
+msgid "Labels"
+msgstr ""
+
+#: build/blocks/post-nav/index.js:1
+msgid "Vorige (ouder)"
+msgstr ""
+
+#: build/blocks/post-nav/index.js:1
+msgid "Volgende (nieuwer)"
+msgstr ""
+
+#: build/blocks/post-nav/index.js:1
+msgid "Titel van het oudere bericht"
+msgstr ""
+
+#: build/blocks/post-nav/index.js:1
+msgid "Titel van het nieuwere bericht"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Alle (elke Query Loop op deze pagina)"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Zoekinstellingen"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Filtert berichttype"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Beperkt het zoeken tot Query Loops met dit berichttype. Kies \"Alle\" als er maar één Query Loop op de pagina staat."
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "URL-parameter"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Naam van de zoekparameter in de URL. Wijk hier alleen van af bij meerdere zoekvelden op één pagina (registreer de naam dan via het filter soli_post_search_params)."
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Label tonen"
+msgstr ""
+
+#: build/blocks/post-search/index.js:1
+msgid "Wis-link tonen bij actieve zoekopdracht"
+msgstr ""
+
+#: build/blocks/program-list/index.js:1
+msgid "Titel, componist"
+msgstr ""
+
+#: build/blocks/program-list/index.js:1
+msgid "Verwijderen"
+msgstr ""
+
+#: build/blocks/program-list/index.js:1
+msgid "Werk toevoegen"
+msgstr ""
+
+#: build/blocks/randomly-show/index.js:1
+msgid "Kans"
+msgstr ""
+
+#: build/blocks/randomly-show/index.js:1
+msgid "Toon bij 1 op de …"
+msgstr ""
+
+#. translators: %d: N in "1 in N posts".
+#: build/blocks/randomly-show/index.js:2
+#, js-format
+msgid "Op de site verschijnt de inhoud bij gemiddeld 1 op de %d berichten, steeds bij dezelfde berichten. In de editor is hij altijd zichtbaar."
+msgstr ""
+
+#: build/formats/file-chip.js:1
+msgid "Bestand als chip"
+msgstr ""
+
+#: build/formats/file-chip.js:1
+msgid "Bestandschip verwijderen"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block title"
+msgid "Bijlage"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block description"
+msgid "Een bestand uit de mediabibliotheek als kaart met type, grootte en een downloadknop. Werkt voor pdf, afbeeldingen, audio, video en kantoorbestanden."
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "pdf"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "bestand"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "download"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "document"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "bijlage"
+msgstr ""
+
+#: build/blocks/attachment/block.json
+msgctxt "block keyword"
+msgid "file"
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+msgctxt "block title"
+msgid "Concertgegevens"
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+msgctxt "block description"
+msgid "Overzichtstabel met concertgegevens: rijen met een label (Datum, Locatie, Programma …) en een waarde."
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+msgctxt "block keyword"
+msgid "concert"
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+msgctxt "block keyword"
+msgid "gegevens"
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+msgctxt "block keyword"
+msgid "tabel"
+msgstr ""
+
+#: build/blocks/concert-details/block.json
+#: build/blocks/program-list/block.json
+msgctxt "block keyword"
+msgid "programma"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block title"
+msgid "E-mail-oproep"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block description"
+msgid "Knop die een voorbeeld-e-mail in een dialoog toont, met acties om te kopiëren of in het mailprogramma te openen."
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "e-mail"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "mailto"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "oproep"
+msgstr ""
+
+#: build/blocks/email-cta/block.json
+msgctxt "block keyword"
+msgid "cta"
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block title"
+msgid "Flyer-blok"
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block description"
+msgid "Opvallend linkblok met een aankondiging (bijv. een flyer): bovenlabel, titel en oproep."
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block keyword"
+msgid "flyer"
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block keyword"
+msgid "callout"
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block keyword"
+msgid "link"
+msgstr ""
+
+#: build/blocks/flyer-callout/block.json
+msgctxt "block keyword"
+msgid "aankondiging"
 msgstr ""
 
 #: build/blocks/group-card/block.json
@@ -589,6 +3787,188 @@ msgstr ""
 #: build/blocks/group-slider/block.json
 msgctxt "block keyword"
 msgid "orkesten"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block title"
+msgid "Masonry-raster"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block description"
+msgid "Rangschikt de onderliggende blokken (bijv. een Query Loop) in een responsive masonry-raster, gevuld per kortste kolom."
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block keyword"
+msgid "masonry"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block keyword"
+msgid "raster"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block keyword"
+msgid "kolommen"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+msgctxt "block keyword"
+msgid "layout"
+msgstr ""
+
+#: build/blocks/masonry/block.json
+#: build/blocks/post-search/block.json
+#: build/blocks/randomly-show/block.json
+msgctxt "block keyword"
+msgid "query"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block title"
+msgid "Alleen voor leden"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block description"
+msgid "Toont de onderliggende blokken alleen aan ingelogde leden, of juist alleen aan bezoekers die niet zijn ingelogd. Verborgen inhoud komt niet in de HTML. In de bezoekersstand wordt {login_url} vervangen door de inloglink."
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block keyword"
+msgid "leden"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block keyword"
+msgid "ingelogd"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block keyword"
+msgid "login"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block keyword"
+msgid "verbergen"
+msgstr ""
+
+#: build/blocks/members-only/block.json
+msgctxt "block keyword"
+msgid "members"
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block title"
+msgid "Berichtnavigatie"
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block description"
+msgid "Navigatiekaarten naar het vorige (oudere) en volgende (nieuwere) bericht, met titel en datum."
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block keyword"
+msgid "navigatie"
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block keyword"
+msgid "vorige"
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block keyword"
+msgid "volgende"
+msgstr ""
+
+#: build/blocks/post-nav/block.json
+msgctxt "block keyword"
+msgid "bericht"
+msgstr ""
+
+#: build/blocks/post-search/block.json
+msgctxt "block title"
+msgid "Zoekveld (Query Loop)"
+msgstr ""
+
+#: build/blocks/post-search/block.json
+msgctxt "block description"
+msgid "Zoekveld dat een Query Loop op dezelfde pagina filtert. Het zoekwoord komt in de URL, zodat het resultaat deelbaar is en zonder JavaScript werkt."
+msgstr ""
+
+#: build/blocks/post-search/block.json
+msgctxt "block keyword"
+msgid "zoeken"
+msgstr ""
+
+#: build/blocks/post-search/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr ""
+
+#: build/blocks/post-search/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr ""
+
+#: build/blocks/program-list/block.json
+msgctxt "block title"
+msgid "Programmalijst"
+msgstr ""
+
+#: build/blocks/program-list/block.json
+msgctxt "block description"
+msgid "Lijst met werken op het programma, weergegeven als raster met bolletjes."
+msgstr ""
+
+#: build/blocks/program-list/block.json
+msgctxt "block keyword"
+msgid "werken"
+msgstr ""
+
+#: build/blocks/program-list/block.json
+msgctxt "block keyword"
+msgid "lijst"
+msgstr ""
+
+#: build/blocks/program-list/block.json
+msgctxt "block keyword"
+msgid "repertoire"
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block title"
+msgid "Willekeurig tonen"
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block description"
+msgid "Toont de onderliggende blokken bij gemiddeld 1 op de N berichten, vast per bericht. Bedoeld voor een Query Loop, bijvoorbeeld om niet elk bericht een uitgelichte afbeelding te geven."
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block keyword"
+msgid "willekeurig"
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block keyword"
+msgid "random"
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block keyword"
+msgid "kans"
+msgstr ""
+
+#: build/blocks/randomly-show/block.json
+msgctxt "block keyword"
+msgid "afbeelding"
 msgstr ""
 
 #: theme.json
@@ -749,4 +4129,24 @@ msgstr ""
 #: theme.json
 msgctxt "Custom template name"
 msgid "Paginacanvas (zonder titel)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Fotoverslag"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Aankondiging"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Bericht met maroon kop"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Bericht als brief"
 msgstr ""

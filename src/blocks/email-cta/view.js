@@ -1,5 +1,5 @@
 /**
- * soli/email-cta — Interactivity API store.
+ * soli/email-cta: Interactivity API store.
  *
  * Opens/closes the native <dialog> as a modal and copies the plain-text
  * e-mail to the clipboard. The mailto: action is a real link handled by the
