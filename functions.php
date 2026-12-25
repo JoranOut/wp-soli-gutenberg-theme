@@ -24,10 +24,12 @@ require_once get_template_directory() . '/includes/class-main-menu.php';
 require_once get_template_directory() . '/includes/class-setup-screen.php';
 require_once get_template_directory() . '/includes/class-attachment-info.php';
 require_once get_template_directory() . '/includes/class-members-only.php';
+require_once get_template_directory() . '/includes/class-repeated-excerpt.php';
 
 \Soli\GutenbergTheme\Setup_Screen::register();
 \Soli\GutenbergTheme\Attachment_Info::register();
 \Soli\GutenbergTheme\Members_Only::register();
+\Soli\GutenbergTheme\Repeated_Excerpt::register();
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	require_once get_template_directory() . '/includes/class-cli.php';
