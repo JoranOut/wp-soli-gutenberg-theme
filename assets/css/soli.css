@@ -1408,10 +1408,6 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--maroon);
 }
 
-.soli-post-pill .wp-block-post-date::before {
-	content: "· ";
-}
-
 .soli-post-title--poster {
 	max-width: 16ch;
 	margin-inline: auto;
@@ -2415,15 +2411,36 @@ main:has(.wp-block-soli-image-carousel) :is(.soli-post-mat, .soli-post-band__ima
 .wp-block-post-featured-image.soli-post-poster-image {
 	position: relative;
 	box-sizing: border-box;
+	--soli-poster-pad: 6px;
+	width: fit-content;
+	padding: var(--soli-poster-pad);
 	margin-block-start: -4.5rem;
 }
 
+/* Taller than the mat's 640px: an A4 poster may run past one screen, never
+   past 1100px or 1.25 screens. */
 .wp-block-post-featured-image.soli-post-poster-image img {
-	max-height: none;
+	max-height: min(1100px, 125vh);
+	/* The card corner (10px 10px 3px 10px) minus the padding, so both curves share a centre. */
+	--soli-poster-inner: max(0px, calc(10px - var(--soli-poster-pad)));
+	border-radius: var(--soli-poster-inner) var(--soli-poster-inner) 0 var(--soli-poster-inner);
 }
 
 main:has(.soli-post-poster-image img):not(:has(.wp-block-soli-image-carousel)) .soli-post-content--announcement > .soli-ticket-strip:first-child {
 	margin-block-start: var(--wp--preset--spacing--50);
+}
+
+/* The text below a poster is as wide as the poster: the grid column takes the
+   image's width, and the content (width 0, min-width 100%) adds none of its own. */
+.wp-block-group:has(> .soli-post-poster-image img):not(:has(.wp-block-soli-image-carousel)) {
+	display: grid;
+	grid-template-columns: auto;
+	justify-content: center;
+}
+
+.wp-block-group:has(> .soli-post-poster-image img):not(:has(.wp-block-soli-image-carousel)) > .soli-post-content--announcement {
+	width: 0;
+	min-width: 100%;
 }
 
 /* Maroon band: centred head on the maroon gradient, featured image in a white
