@@ -1408,10 +1408,6 @@ a.soli-more-button:hover::after {
 	color: var(--wp--preset--color--maroon);
 }
 
-.soli-post-pill .wp-block-post-date::before {
-	content: "· ";
-}
-
 .soli-post-title--poster {
 	max-width: 16ch;
 	margin-inline: auto;
