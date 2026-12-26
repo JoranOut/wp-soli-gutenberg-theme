@@ -367,9 +367,12 @@ test.describe( 'Soli setup screen', () => {
 		await visit( admin );
 		await page.getByRole( 'button', { name: 'Taken aanmaken' } ).click();
 
-		await expect( page.locator( '.notice-warning' ) ).toContainText(
-			'activeer eerst de plugin wp-soli-taken-plugin'
-		);
+		// Filtered: the floor leg also shows the core update nag as a warning.
+		await expect(
+			page.locator( '.notice-warning', {
+				hasText: 'Geen taken aangemaakt',
+			} )
+		).toContainText( 'activeer eerst de plugin wp-soli-taken-plugin' );
 	} );
 
 	test( 'creates no FAQs without the FAQ plugin', async ( {
@@ -381,9 +384,11 @@ test.describe( 'Soli setup screen', () => {
 			.getByRole( 'button', { name: 'Veelgestelde vragen aanmaken' } )
 			.click();
 
-		await expect( page.locator( '.notice-warning' ) ).toContainText(
-			'activeer eerst de plugin wp-soli-faq-plugin'
-		);
+		await expect(
+			page.locator( '.notice-warning', {
+				hasText: 'Geen veelgestelde vragen aangemaakt',
+			} )
+		).toContainText( 'activeer eerst de plugin wp-soli-faq-plugin' );
 	} );
 
 	test( 'rejects a submission without a valid nonce', async ( {
