@@ -45,8 +45,8 @@ test.describe( 'Soli setup screen', () => {
 	test( 'reports the seeded site as complete', async ( { admin, page } ) => {
 		await visit( admin );
 
-		// 34 manifest pages + 17 groups + home.
-		await expect( page.getByText( '52 van de 52' ) ).toBeVisible();
+		// 35 manifest pages + 17 groups + home.
+		await expect( page.getByText( '53 van de 53' ) ).toBeVisible();
 
 		// Pages init-pages just created must compare equal to their files,
 		// or every site would list its whole structure as changed.
@@ -357,6 +357,20 @@ test.describe( 'Soli setup screen', () => {
 				data: { content: original },
 			} );
 		}
+	} );
+
+	test( 'creates no FAQs without the FAQ plugin', async ( {
+		admin,
+		page,
+	} ) => {
+		await visit( admin );
+		await page
+			.getByRole( 'button', { name: 'Veelgestelde vragen aanmaken' } )
+			.click();
+
+		await expect( page.locator( '.notice-warning' ) ).toContainText(
+			'activeer eerst de plugin wp-soli-faq-plugin'
+		);
 	} );
 
 	test( 'rejects a submission without a valid nonce', async ( {

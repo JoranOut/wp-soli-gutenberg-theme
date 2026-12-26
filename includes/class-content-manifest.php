@@ -133,6 +133,13 @@ final class Content_Manifest {
 				'file'     => 'page-steun',
 			),
 			array(
+				'slug'     => 'veelgestelde-vragen',
+				'title'    => 'Veelgestelde vragen',
+				'parent'   => '',
+				'template' => 'page-canvas',
+				'file'     => 'page-veelgestelde-vragen',
+			),
+			array(
 				'slug'     => 'word-lid',
 				'title'    => 'Word lid',
 				'parent'   => '',

@@ -30,6 +30,7 @@ final class CLI {
 		\WP_CLI::add_command( 'soli init-pages', array( self::class, 'init_pages' ) );
 		\WP_CLI::add_command( 'soli seed-demo', array( self::class, 'seed_demo' ) );
 		\WP_CLI::add_command( 'soli init-menu', array( self::class, 'init_menu' ) );
+		\WP_CLI::add_command( 'soli init-faqs', array( self::class, 'init_faqs' ) );
 	}
 
 	/**
@@ -130,6 +131,23 @@ final class CLI {
 			\WP_CLI::error( 'Hoofdmenu niet geïnstalleerd.' );
 		}
 		self::report( $report, 'Hoofdmenu' );
+	}
+
+	/**
+	 * Create and publish the veelgestelde vragen and their topics. Needs wp-soli-faq-plugin.
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp soli init-faqs
+	 *
+	 * @return void
+	 */
+	public static function init_faqs(): void {
+		$report = Faq_Installer::install();
+		foreach ( $report['warnings'] as $warning ) {
+			\WP_CLI::warning( $warning );
+		}
+		self::report( $report, 'Veelgestelde vragen' );
 	}
 
 	/**

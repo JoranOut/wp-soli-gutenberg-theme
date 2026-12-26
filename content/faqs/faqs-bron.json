@@ -1,0 +1,2712 @@
+{
+	"topics": [
+		{
+			"slug": "lid-worden",
+			"name": "Lid worden",
+			"description": "Kennismaken, meespelen en aanmelden."
+		},
+		{
+			"slug": "kinderen-en-jeugd",
+			"name": "Kinderen en jeugd",
+			"description": "Van Muziek op Schoot tot Young Soli."
+		},
+		{
+			"slug": "volwassenen",
+			"name": "Volwassenen en herintreders",
+			"description": "Beginnen, of weer beginnen, als volwassene."
+		},
+		{
+			"slug": "muziekles-en-opleiding",
+			"name": "Muziekles en opleiding",
+			"description": "Lessen, theorie, examens en doorstromen."
+		},
+		{
+			"slug": "orkesten-en-groepen",
+			"name": "Orkesten en groepen",
+			"description": "Welke groepen er zijn en wanneer ze repeteren."
+		},
+		{
+			"slug": "instrumenten-en-uniformen",
+			"name": "Instrumenten en uniformen",
+			"description": "Bruikleen, schade, onderhoud en kleding."
+		},
+		{
+			"slug": "contributie-en-kosten",
+			"name": "Contributie en kosten",
+			"description": "Wat lid zijn en les nemen kost."
+		},
+		{
+			"slug": "lidmaatschap",
+			"name": "Lidmaatschap en opzeggen",
+			"description": "Rechten, plichten, wijzigingen en stoppen."
+		},
+		{
+			"slug": "meedoen",
+			"name": "Vrijwilligers en meedoen",
+			"description": "Acties, commissies en zelf iets organiseren."
+		},
+		{
+			"slug": "bestuur-en-alv",
+			"name": "Bestuur en ALV",
+			"description": "Hoe Soli bestuurd wordt en hoe je meebeslist."
+		},
+		{
+			"slug": "beleid-en-toekomst",
+			"name": "Beleid en toekomst",
+			"description": "Het vijfjarenplan: missie, visie, strategie en acties."
+		},
+		{
+			"slug": "muziekcentrum",
+			"name": "Muziekcentrum",
+			"description": "Ons eigen gebouw aan het Kerkpad."
+		},
+		{
+			"slug": "optredens-en-boekingen",
+			"name": "Optredens en boekingen",
+			"description": "Concerten bezoeken en Soli inhuren."
+		},
+		{
+			"slug": "steunen",
+			"name": "Steunen en sponsoren",
+			"description": "Vrienden van Soli, giften en sponsoring."
+		},
+		{
+			"slug": "veiligheid-en-privacy",
+			"name": "Veiligheid en privacy",
+			"description": "In veilige handen, foto’s en persoonsgegevens."
+		},
+		{
+			"slug": "communicatie",
+			"name": "Communicatie en nieuws",
+			"description": "Website, sociale media en op de hoogte blijven."
+		}
+	],
+	"faqs": [
+		{
+			"slug": "hoe-word-ik-lid-van-soli",
+			"q": "Hoe word ik lid van Soli?",
+			"topics": [
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Lid worden gaat in drie stappen:",
+				{
+					"list": [
+						"Je mailt ons wie je bent en wat je speelt of wilt leren.",
+						"We spreken een avond af. Je speelt mee of kijkt rond, en er wacht iemand op je.",
+						"Bevalt het? Dan vul je het aanmeldformulier in en krijg je, als je dat nodig hebt, een instrument in bruikleen."
+					]
+				},
+				"Op <a href=\"/word-lid/\">de pagina Word lid</a> zie je per leeftijd en niveau waar je kunt beginnen."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Mail ons dat je wilt kennismaken →",
+					"subject": "Ik wil kennismaken met Soli",
+					"body": "Beste Soli,\n\nIk heb op jullie website gelezen hoe je lid wordt van Soli. Ik zou graag eerst kennismaken en een avond komen kijken of meespelen. Kunnen we daarvoor iets afspreken?\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/word-lid/",
+					"label": "Bekijk waar je kunt beginnen"
+				}
+			]
+		},
+		{
+			"slug": "mag-ik-eerst-een-keer-komen-kijken-of-meespelen",
+			"q": "Mag ik eerst een keer komen kijken of meespelen?",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen"
+			],
+			"public": true,
+			"a": [
+				"Ja. Je kunt een repetitie bijwonen, een avond meespelen of naar een concert komen. Laat ons van tevoren weten wanneer je komt, dan zorgen we voor een stoel, bladmuziek en iemand die je wegwijs maakt.",
+				"Alle repetities staan in <a href=\"/agenda/\">de agenda</a>. Zet daar <em>Alleen concerten</em> uit en kies je orkest. Wil je twirlen? De eerste vier lessen bij het TwirlTeam zijn gratis."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Plan een avond meespelen →",
+					"subject": "Ik wil een avond meespelen",
+					"body": "Beste Soli,\n\nIk las dat ik eerst een keer mag komen kijken of meespelen voordat ik lid word. Daar wil ik graag gebruik van maken. Wanneer zou dat uitkomen?\n\nOrkest of groep:\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/agenda/",
+					"label": "Bekijk de agenda"
+				}
+			]
+		},
+		{
+			"slug": "moet-ik-al-een-instrument-kunnen-spelen",
+			"q": "Moet ik al een instrument kunnen spelen?",
+			"topics": [
+				"lid-worden",
+				"volwassenen",
+				"muziekles-en-opleiding"
+			],
+			"public": true,
+			"a": [
+				"Nee. Je krijgt les van een docent en speelt na een paar maanden mee in een opstapklas, met andere beginners. Kinderen kunnen vanaf 9 jaar een blaas- of slaginstrument leren; voor volwassenen is er de volwassenen opstapklas.",
+				"Speel je al? Dan zoeken we samen een orkest dat bij je niveau past."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Ik wil een instrument leren →",
+					"subject": "Ik wil een instrument leren",
+					"body": "Beste Soli,\n\nIk las dat je bij Soli ook zonder ervaring kunt beginnen. Ik zou graag een instrument leren spelen en hoor graag hoe ik kan starten.\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "ik-speel-al-een-instrument-bij-welk-orkest-pas-ik",
+			"q": "Ik speel al een instrument. Bij welk orkest pas ik?",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen",
+				"volwassenen"
+			],
+			"public": true,
+			"a": [
+				"Dat hangt af van je niveau en van wat je leuk vindt. Het Harmonieorkest speelt een breed repertoire en gaat op concours. Het Klein Orkest richt zich op lichte en populaire muziek, de Bigband op swing. Daarnaast zijn er de Funband, het Marsorkest, de Pietenband en de kerstensembles.",
+				"Heb je geen HaFaBra-diploma maar wel ervaring? Speel dan een avond mee; daarna bekijkt de dirigent samen met jou waar je het best past."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag welk orkest bij je past →",
+					"subject": "Welk orkest past bij mij?",
+					"body": "Beste Soli,\n\nIk speel al een instrument en zoek een orkest dat bij me past. Zouden jullie me willen helpen kiezen? Ik kom ook graag een keer meespelen.\n\nInstrument:\nHoe lang ik speel / diploma:\nWelke muziek ik graag speel:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/orkesten/",
+					"label": "Bekijk de orkesten"
+				}
+			]
+		},
+		{
+			"slug": "voor-welke-instrumenten-zoeken-jullie-nu-spelers",
+			"q": "Voor welke instrumenten zoeken jullie nu spelers?",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen"
+			],
+			"public": true,
+			"a": [
+				"Kies het orkest dat jij leuk vindt. Wil je weten welke orkesten om jouw instrument verlegen zitten? Kijk op <a href=\"/orkesten-en-groepen/vacatures/\">de pagina Gezocht</a>.",
+				"Ken je iemand die zo’n instrument in de kast heeft liggen? Stuur deze vraag dan door."
+			],
+			"cta": [
+				{
+					"href": "/orkesten-en-groepen/vacatures/",
+					"label": "Bekijk wie we zoeken →"
+				},
+				{
+					"mail": "opleidingen",
+					"label": "Ik speel een van deze instrumenten",
+					"subject": "Ik speel een instrument dat jullie zoeken",
+					"body": "Beste Soli,\n\nIk zag op jullie website dat jullie spelers zoeken voor mijn instrument. Ik zou graag eens komen meespelen om te kijken of het klikt.\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "ik-ben-net-verhuisd-naar-de-regio-kan-ik-meteen-instromen",
+			"q": "Ik ben net verhuisd naar de regio. Kan ik meteen instromen?",
+			"topics": [
+				"lid-worden",
+				"volwassenen"
+			],
+			"public": true,
+			"a": [
+				"Welkom in de buurt. In een orkest leer je snel mensen kennen: je zit elke week naast dezelfde mensen en na het concert drink je samen wat.",
+				"Neem je eigen instrument mee als je dat hebt. Heb je er geen, dan lenen we je er een zolang er een op voorraad is."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Plan je eerste repetitie →",
+					"subject": "Nieuw in de regio, ik wil meespelen",
+					"body": "Beste Soli,\n\nIk ben net in de regio komen wonen en zoek een orkest. Ik las dat ik bij Soli kan instromen en zou graag een keer komen meespelen.\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "welke-instrumenten-kan-ik-bij-soli-spelen",
+			"q": "Welke instrumenten kan ik bij Soli spelen?",
+			"topics": [
+				"lid-worden",
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Soli is van oorsprong een harmonie. De meeste leden spelen:",
+				{
+					"list": [
+						"Houtblazers: dwarsfluit, piccolo, hobo, fagot, klarinet (ook alt- en basklarinet) en saxofoon.",
+						"Kopers: trompet, cornet, hoorn, trombone, bariton, euphonium en tuba.",
+						"Slagwerk: van snaredrum en drumstel tot marimba, vibrafoon en pauken."
+					]
+				},
+				"Bij het TwirlTeam dans je met de baton. Speel jij iets anders? Mail ons, dan kijken we samen waar je past."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag waar jouw instrument past →",
+					"subject": "Past mijn instrument bij Soli?",
+					"body": "Beste Soli,\n\nIk speel een instrument en vroeg me af of daar bij Soli plek voor is. Ik hoor het graag, en ik kom ook graag een keer meespelen.\n\nMijn instrument:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "kan-ik-bij-soli-een-instrument-lenen",
+			"q": "Kan ik bij Soli een instrument lenen?",
+			"topics": [
+				"lid-worden",
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Ja. Ieder spelend lid kan een instrument van de vereniging lenen, zonder extra kosten. Zo hoef je niet eerst honderden euro’s uit te geven om te ontdekken of de klarinet of trompet bij je past.",
+				"<strong>Ben je al lid</strong> en heb je een (ander) instrument nodig, omdat je overstapt of je oude instrument versleten is? Vraag het aan bij de instrumentencommissie. Bij ontvangst teken je een bruikleenformulier.",
+				"<strong>Nog geen lid?</strong> Dan regelen we het instrument als je je aanmeldt. Is jouw instrument niet op voorraad, dan kies je een ander instrument of laat je je op de wachtlijst zetten.",
+				"Onderhoudsmiddelen zoals rieten, tappenvet en ventielolie betaal je zelf. Bij je eerste instrument krijg je een startsetje mee."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Vraag een instrument aan →",
+					"subject": "Aanvraag instrument in bruikleen",
+					"body": "Beste instrumentencommissie,\n\nIk las over de mogelijkheid om een instrument van de vereniging in bruikleen te krijgen. Daar zou ik graag gebruik van maken.\n\nNaam:\nOrkest of groep:\nGewenst instrument:\nReden (nieuw lid, overstap, vervanging):\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "opleidingen",
+					"label": "Nog geen lid? Meld je aan",
+					"subject": "Ik wil lid worden en een instrument lenen",
+					"body": "Beste Soli,\n\nIk zou graag lid worden van Soli. Ik las dat de vereniging instrumenten in bruikleen geeft, en daar zou ik graag gebruik van maken.\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1"
+		},
+		{
+			"slug": "hoeveel-tijd-kost-lid-zijn",
+			"q": "Hoeveel tijd kost lid zijn?",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"In een gewone week heb je één repetitie van één tot tweeënhalf uur en, als je les volgt, een les van meestal 30 minuten. Daarnaast oefen je thuis. Per jaar komen daar een paar concerten en optredens bij, en een paar verenigingsacties zoals de hyacintenactie en een klusdag.",
+				"Kun je een keer niet? Meld je dan af bij je contactpersoon."
+			],
+			"cta": [
+				{
+					"href": "/agenda/",
+					"label": "Bekijk wat er dit jaar gepland staat →"
+				}
+			]
+		},
+		{
+			"slug": "wat-verwacht-soli-van-leden",
+			"q": "Wat verwacht Soli van leden?",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Als lid spreek je af dat je:",
+				{
+					"list": [
+						"meespeelt in een samenspelgroep of orkest zodra je niveau dat toelaat, en de repetities en lessen bezoekt;",
+						"je inzet voor activiteiten met een verplichtend karakter: optredens, marsoptredens, de hyacintenactie, sop- en klusdagen en de Anjercollecte;",
+						"zorgvuldig omgaat met je instrument, uniform en bladmuziek;",
+						"je afmeldt bij je contactpersoon als je niet kunt;",
+						"de omgangsregels van In veilige handen onderschrijft."
+					]
+				},
+				"Daar staat les via een netwerk van docenten tegenover, plus een instrument, een orkest en een club mensen om bij te horen. In bijzondere gevallen kan het bestuur ontheffing geven. Denk je dat dat voor jou geldt, vraag het dan aan het bestuur."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/lidmaatschap/",
+					"label": "Lees meer over het lidmaatschap →"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2"
+		},
+		{
+			"slug": "wie-mag-lid-worden-van-soli",
+			"q": "Wie mag lid worden van Soli?",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"Iedereen die zich verbindt aan de repetities en uitvoeringen, of zich op een andere manier voor Soli inzet. Soli kent drie soorten leden:",
+				{
+					"list": [
+						"<strong>Spelende leden</strong> spelen in ten minste één orkest of groep.",
+						"<strong>Niet-spelende leden</strong> zetten zich op een andere manier in, bijvoorbeeld in een commissie of achter de bar.",
+						"<strong>Overige leden</strong> vallen in geen van beide groepen en horen er toch bij."
+					]
+				},
+				"Het bestuur beslist over toelating. Een afwijzing kun je voorleggen aan de Algemene Ledenvergadering."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Meld je aan →",
+					"subject": "Ik wil lid worden",
+					"body": "Beste Soli,\n\nIk las op jullie website wie er lid kan worden van Soli. Ik zou graag lid worden en hoor graag hoe ik kan beginnen.\n\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Ik wil helpen zonder te spelen",
+					"subject": "Ik wil Soli helpen als niet-spelend lid",
+					"body": "Beste Soli,\n\nIk speel zelf geen instrument, maar ik zou de vereniging graag helpen. Ik las dat dat kan als niet-spelend lid en hoor graag wat ik kan doen.\n\nNaam:\nWaar ik goed in ben of wat ik leuk vind:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 5 en 6; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.1"
+		},
+		{
+			"slug": "moet-ik-in-velsen-wonen-om-lid-te-worden",
+			"q": "Moet ik in Velsen wonen om lid te worden?",
+			"topics": [
+				"lid-worden",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Nee. Soli wil een vereniging zijn voor heel Kennemerland, en er spelen ook leden van buiten Velsen mee.",
+				"De lesgeldsubsidie van maximaal € 150 geldt alleen voor leden die in Velsen wonen. De gemeente Velsen subsidieert Soli zelf op voorwaarde dat minstens de helft van de leden in Velsen woont. Woon je in Velsen en twijfel je nog? Met jouw lidmaatschap help je de vereniging ook die subsidie te houden."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Meld je aan →",
+					"subject": "Ik wil lid worden",
+					"body": "Beste Soli,\n\nIk woon niet in Velsen, maar las dat ik toch lid kan worden van Soli. Daar maak ik graag gebruik van. Hoe kan ik beginnen?\n\nWoonplaats:\nNaam:\nLeeftijd:\nInstrument (of wat ik wil leren):\nIk speel al sinds / ik ben beginner:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Kritieke issues"
+		},
+		{
+			"slug": "kan-ik-lid-worden-zonder-te-spelen",
+			"q": "Kan ik lid worden zonder te spelen?",
+			"topics": [
+				"lid-worden",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Ja. Soli zoekt mensen voor de beheercommissie van het muziekcentrum, de feestcommissie, de PR, de ledenadministratie, de bar en de uniformen. Ben je ouder van een jeugdlid, dan ben je ook welkom.",
+				"Liever geen lidmaatschap? Dan kun je Vriend van Soli worden of af en toe als vrijwilliger bijspringen."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vertel waar je wilt helpen →",
+					"subject": "Ik wil helpen bij Soli",
+					"body": "Beste Soli,\n\nIk las dat je bij Soli ook zonder te spelen kunt meedoen. Ik zou graag helpen en hoor graag waar jullie iemand kunnen gebruiken.\n\nNaam:\nWat ik leuk vind of goed kan:\nHoeveel tijd ik heb:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/vacatures/",
+					"label": "Bekijk de vacatures"
+				}
+			]
+		},
+		{
+			"slug": "krijg-ik-hulp-als-ik-nieuw-ben",
+			"q": "Krijg ik hulp als ik nieuw ben?",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"Ja. Elke groep heeft een contactpersoon: die regelt je instrument, uniform en bladmuziek en is je eerste aanspreekpunt. Daarnaast krijg je een buddy uit je eigen groep. Je buddy vertelt je bij wie je moet zijn voor afmelden, bladmuziek of een adreswijziging, en komt in de pauze naast je zitten.",
+				"Het bestuur heeft de buddy in het vijfjarenplan topprioriteit gegeven, zodat je je snel thuis voelt. Heb je na een paar weken nog geen buddy? Laat het ons weten, dan regelen we het."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Ik heb nog geen buddy →",
+					"subject": "Buddy gezocht",
+					"body": "Beste Soli,\n\nIk ben nieuw bij Soli en las dat nieuwe leden een buddy krijgen. Ik heb er nog geen en zou het fijn vinden als iemand me op weg helpt.\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Ik wil buddy worden",
+					"subject": "Ik wil buddy worden voor een nieuw lid",
+					"body": "Beste Soli,\n\nIk las dat nieuwe leden een buddy krijgen. Ik zou graag een nieuw lid op weg helpen en meld me daarvoor aan.\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, actie Cohesie"
+		},
+		{
+			"slug": "hoe-meld-ik-me-aan",
+			"q": "Hoe meld ik me aan?",
+			"topics": [
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Het aanmeldformulier vind je op <a href=\"/word-lid/#aanmelden\">de pagina Word lid</a>. Stuur het ingevuld naar <a href=\"mailto:opleidingen@soli.nl\">opleidingen@soli.nl</a>. Met je aanmelding ga je akkoord met de statuten, het huishoudelijk reglement, de omgangsregels en de publicatie van foto’s die we bij verenigingsactiviteiten maken.",
+				"Leerlingen schrijven zich in voor een heel schooljaar. Weet je nog niet welk instrument of welke groep je kiest? Mail dan eerst, dan denken we mee."
+			],
+			"cta": [
+				{
+					"href": "/word-lid/#aanmelden",
+					"label": "Naar het aanmeldformulier →"
+				},
+				{
+					"mail": "opleidingen",
+					"label": "Eerst een vraag stellen",
+					"subject": "Vraag over aanmelden",
+					"body": "Beste Soli,\n\nIk wil me graag aanmelden bij Soli, maar ik loop tegen een vraag aan. Zouden jullie me daarbij willen helpen? Mijn vraag:\n\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hoe-groot-is-soli",
+			"q": "Hoe groot is Soli?",
+			"topics": [
+				"lid-worden",
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Soli is in 1909 opgericht in Driehuis en is een van de grootste muziekverenigingen in de regio. We hebben zo’n 200 leden, van peuters bij Muziek op Schoot tot zeventigers bij Oud Goud, verdeeld over orkesten, ensembles, opleidingsgroepen, slagwerk en dans.",
+				"Daardoor is er voor bijna elk niveau en elke smaak een groep. In een grote vereniging weten leden alleen niet altijd wat er bij een andere groep speelt. Het bestuur investeert daarom in verenigingsbrede activiteiten en betere communicatie."
+			],
+			"cta": [
+				{
+					"href": "/orkesten-en-groepen/",
+					"label": "Bekijk alle groepen →"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Onze kracht en Kritieke issues"
+		},
+		{
+			"slug": "vanaf-welke-leeftijd-kan-mijn-kind-meedoen",
+			"q": "Vanaf welke leeftijd kan mijn kind meedoen?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Dit kan je kind per leeftijd doen:",
+				{
+					"list": [
+						"<a href=\"/vereniging/muziek-op-schoot/\">Muziek op Schoot</a>: 1 tot 4 jaar, samen met een (groot)ouder.",
+						"<a href=\"/orkesten-en-groepen/blokfluitklas/\">Blokfluitklas</a>: een eerste kennismaking met noten lezen en samenspelen.",
+						"<a href=\"/orkesten-en-groepen/twirlteam/\">TwirlTeam</a>: dans met de baton, vanaf 7 jaar. De eerste vier lessen zijn gratis.",
+						"Een blaas- of slaginstrument: vanaf 9 jaar, met les en meteen samenspelen in de opstapklas of slagwerkklas.",
+						"<a href=\"/orkesten-en-groepen/overig/young-soli/\">Young Soli</a>: jammen en optreden voor 12 tot 19 jaar."
+					]
+				}
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag wat bij je kind past →",
+					"subject": "Wat past bij mijn kind?",
+					"body": "Beste Soli,\n\nMijn kind wil graag muziek maken. Ik las dat kinderen al jong bij Soli kunnen beginnen en hoor graag wat het beste bij mijn kind past.\n\nNaam kind:\nLeeftijd:\nInteresse (instrument, slagwerk, dans):\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/word-lid/#kinderen",
+					"label": "Bekijk de route voor kinderen"
+				}
+			]
+		},
+		{
+			"slug": "hoe-ziet-de-opleiding-van-mijn-kind-eruit",
+			"q": "Hoe ziet de opleiding van mijn kind eruit?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"muziekles-en-opleiding"
+			],
+			"public": true,
+			"a": [
+				"Je kind krijgt les op het instrument bij een docent en speelt zo snel mogelijk samen in een groep van het eigen niveau. Die groepen volgen elkaar op:",
+				{
+					"list": [
+						"<strong>Opstapklas</strong> (eerste jaar): vanaf de herfstvakantie, na een paar maanden les.",
+						"<strong>Samenspelklas</strong>: tot het A-diploma, meestal één tot twee jaar.",
+						"<strong>Opleidingsorkest</strong>: tot het B-diploma, meestal twee tot drie jaar. Jongeren vanaf 12 spelen hier naast 50-plussers die later zijn begonnen.",
+						"<strong>Eindorkest</strong>: Harmonieorkest, Klein Orkest of Slagwerkgroep. In het voorjaar loopt je kind eerst snuffelstages."
+					]
+				},
+				"Slagwerkers volgen een eigen route via de slagwerkklas naar de Slagwerkgroep. Alle opleidingsgroepen treden een of twee keer per jaar op voor ouders en belangstellenden."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Meld je kind aan →",
+					"subject": "Aanmelding muziekles",
+					"body": "Beste Soli,\n\nIk las over de muzieklessen bij Soli. Ik zou (of mijn kind zou) daar graag gebruik van maken en hoor graag hoe we kunnen beginnen.\n\nNaam:\nLeeftijd:\nGewenst instrument:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/opleidingsgroepen-2/",
+					"label": "Bekijk de opleidingsgroepen"
+				}
+			]
+		},
+		{
+			"slug": "moet-mijn-kind-eerst-blokfluit-spelen",
+			"q": "Moet mijn kind eerst blokfluit spelen?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"muziekles-en-opleiding"
+			],
+			"public": true,
+			"a": [
+				"Een vooropleiding is niet nodig. In de blokfluitklas leert je kind noten lezen en samen musiceren, en maakt het kennis met de instrumenten van Soli. Daarna kiest je kind een blaas- of slaginstrument.",
+				"De blokfluitklas repeteert op donderdag van 18.00 tot 18.30 uur in het muziekcentrum en start bij het begin van het schooljaar."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Meld je kind aan voor de blokfluitklas →",
+					"subject": "Aanmelding blokfluitklas",
+					"body": "Beste Soli,\n\nIk las over de blokfluitklas en zou mijn kind daar graag voor aanmelden. Ik hoor graag wanneer en waar de lessen zijn.\n\nNaam kind:\nLeeftijd:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/blokfluitklas/",
+					"label": "Over de blokfluitklas"
+				}
+			]
+		},
+		{
+			"slug": "wat-is-muziek-op-schoot",
+			"q": "Wat is Muziek op Schoot?",
+			"topics": [
+				"kinderen-en-jeugd"
+			],
+			"public": true,
+			"a": [
+				"Bij Muziek op Schoot zing en dans je samen met je (klein)kind onder leiding van een gediplomeerde docente. Er zijn liedjes met ballen, doeken en lintjes, liedjes om te kruipen en te fietsen, en aan het eind van elke les speelt je kind op een instrumentje. Zo werkt je kind spelend aan taal, gehoor en motoriek, en leer jij andere (groot)ouders kennen."
+			],
+			"cta": [
+				{
+					"mail": "muziekopschoot",
+					"label": "Meld je aan voor Muziek op Schoot →",
+					"subject": "Aanmelding Muziek op Schoot",
+					"body": "Beste Soli,\n\nIk las over Muziek op Schoot en zou daar graag samen met mijn (klein)kind aan meedoen. Ik meld ons hierbij aan.\n\nNaam:\nNaam en leeftijd kind:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/muziek-op-schoot/",
+					"label": "Meer over Muziek op Schoot"
+				}
+			]
+		},
+		{
+			"slug": "wat-is-het-jat",
+			"q": "Wat is het JAT?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Het JAT is de jeugdcommissie van Soli. Het organiseert spelletjesmiddagen, cluedoavonden, disco, zwemuitjes, speurtochten en eens in de twee jaar het jeugdweekend. De opbrengst van de loterij bij het voorjaarsconcert gaat volledig naar het JAT.",
+				"Het bestuur wil het JAT nieuw leven inblazen en zoekt jonge leden tot 23 jaar die de activiteiten zelf willen organiseren. Heb je ideeën of wil je meedraaien, mail dan het secretariaat. Wat het JAT gaat doen, bepalen jullie zelf."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/jat/",
+					"label": "Meer over het JAT →"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Ik wil meedraaien in het JAT",
+					"subject": "Ik wil meedoen in het JAT",
+					"body": "Beste Soli,\n\nIk las over het JAT en zou graag meehelpen. Ik hoor graag hoe ik kan aansluiten.\n\nNaam:\nLeeftijd:\nOrkest of groep:\nMijn idee:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, actie Cohesie"
+		},
+		{
+			"slug": "wat-is-young-soli",
+			"q": "Wat is Young Soli?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"orkesten-en-groepen"
+			],
+			"public": true,
+			"a": [
+				"Een jeugdlid heeft Young Soli begin 2026 opgezet, en zulke initiatieven van jeugdleden wil het bestuur aanmoedigen. De muzikanten spelen samen nummers, maken arrangementen en werken toe naar optredens.",
+				"Ben je tussen de 12 en 19 jaar en speel je een instrument? Meld je aan bij de band."
+			],
+			"cta": [
+				{
+					"mail": "young",
+					"label": "Join the band →",
+					"subject": "Ik wil meedoen met Young Soli",
+					"body": "Hoi,\n\nIk las over Young Soli en wil graag meedoen. Hoe kan ik aansluiten?\n\nNaam:\nLeeftijd:\nInstrument:\n\nGroetjes,"
+				},
+				{
+					"href": "/orkesten-en-groepen/overig/young-soli/",
+					"label": "Meer over Young Soli"
+				}
+			]
+		},
+		{
+			"slug": "kan-soli-bij-ons-op-school-komen",
+			"q": "Kan Soli bij ons op school komen?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Met Meer Muziek in de Klas komen we elk jaar op basisscholen. Onze muzikanten nemen hun instrumenten mee naar school, een klas leert samen blokfluit spelen, of de kinderen geven met Soli een uitvoering. Wil een school meer dan een losse les, dan stellen we samen een jaarprogramma op.",
+				"Ben je leerkracht, of ouder op een school die nog niet meedoet? Mail ons de naam van de school en een contactpersoon."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag naar de mogelijkheden →",
+					"subject": "Meer Muziek in de Klas op onze school",
+					"body": "Beste Soli,\n\nWij lazen over Meer Muziek in de Klas en willen graag meer weten over de mogelijkheden voor onze school. Kunnen we daarover in gesprek?\n\nSchool:\nContactpersoon:\nGroep(en):\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/overig/project-meer-muziek-in-de-klas/",
+					"label": "Meer over het project"
+				}
+			]
+		},
+		{
+			"slug": "hoe-kan-ik-als-ouder-betrokken-zijn",
+			"q": "Hoe kan ik als ouder betrokken zijn?",
+			"topics": [
+				"kinderen-en-jeugd",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"De contactpersoon van de groep is je eerste aanspreekpunt voor repetities, optredens en de voortgang van je kind. Ouders van jeugdleden hebben ook toegang tot de Algemene Ledenvergadering en brengen daar de stem van hun kind uit.",
+				"In het vijfjarenplan noemt het bestuur de betrokkenheid van ouders een van de uitdagingen. Je kunt helpen zonder zelf te spelen: rij mee naar een optreden, sta een uur achter de bar bij een concert of denk mee in een commissie."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Bied je hulp aan →",
+					"subject": "Ik wil als ouder helpen",
+					"body": "Beste Soli,\n\nMijn kind speelt bij Soli en ik zou graag helpen. Ik hoor graag waar jullie een ouder goed kunnen gebruiken.\n\nNaam:\nNaam kind en groep:\nWaarmee ik kan helpen:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Uitdagingen; Statuten, artikel 15"
+		},
+		{
+			"slug": "ben-ik-niet-te-oud-om-een-instrument-te-leren",
+			"q": "Ben ik niet te oud om een instrument te leren?",
+			"topics": [
+				"volwassenen",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Je neemt les bij een docent en speelt vanaf het begin één uur per week mee in de volwassenen opstapklas (donderdag 19.45 tot 20.45 uur), met andere volwassen beginners. Met je A-diploma op zak schuif je door naar het opleidingsorkest, waar je naast jongeren vanaf 12 speelt.",
+				"Ben je al wat ouder en wil je samen muziek maken, kijk dan bij Oud Goud. Die groep speelt op woensdagochtend in de oneven weken en luncht halverwege samen."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Begin met een instrument →",
+					"subject": "Ik wil als volwassene een instrument leren",
+					"body": "Beste Soli,\n\nIk las dat je bij Soli op elke leeftijd een instrument kunt leren. Ik zou dat als volwassene graag doen en hoor graag hoe ik kan beginnen.\n\nNaam:\nGewenst instrument:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/volwassenen-opstapklas/",
+					"label": "Over de volwassenen opstapklas"
+				}
+			]
+		},
+		{
+			"slug": "ik-speelde-vroeger-kan-ik-weer-beginnen",
+			"q": "Ik speelde vroeger. Kan ik weer beginnen?",
+			"topics": [
+				"volwassenen",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Herintreders zijn welkom. Je spieren en je embouchure zijn misschien uit vorm, notenlezen verleer je niet. Vaak kun je meteen instromen in het opleidingsorkest, het Klein Orkest of het Harmonieorkest; de dirigent kijkt met jou waar je het best begint. Met een paar lessen bij een docent ben je sneller weer op niveau.",
+				"Staat je oude instrument niet meer op zolder? Dan leen je er een van Soli."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Plan een avond meespelen →",
+					"subject": "Herintreder: ik wil weer gaan spelen",
+					"body": "Beste Soli,\n\nIk speelde vroeger een instrument en zou graag weer beginnen. Ik las dat dat bij Soli kan en hoor graag hoe ik kan instromen.\n\nNaam:\nInstrument:\nHoe lang ik speelde en wanneer ik stopte:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "geeft-soli-zelf-muziekles",
+			"q": "Geeft Soli zelf muziekles?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Je krijgt les van een gediplomeerde muziekdocent. Soli verbindt je met een docent die bij je instrument past, en de lessen zijn in het Soli Muziekcentrum. Je schrijft je in bij de docent en betaalt de lessen rechtstreeks aan hem of haar.",
+				"Soli regelt en betaalt de samenspelgroepen, je instrument in bruikleen, de theorielessen en de examens."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Meld je aan voor muziekles →",
+					"subject": "Aanmelding muziekles",
+					"body": "Beste Soli,\n\nIk las over de muzieklessen bij Soli. Ik zou (of mijn kind zou) daar graag gebruik van maken en hoor graag hoe we kunnen beginnen.\n\nNaam:\nLeeftijd:\nGewenst instrument:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/muzieklessen/",
+					"label": "Meer over muzieklessen"
+				}
+			]
+		},
+		{
+			"slug": "wat-kost-muziekles",
+			"q": "Wat kost muziekles?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"De docent bepaalt de prijs. Samen spreek je af hoeveel lessen je neemt en hoe lang ze duren, meestal een half uur per week voor zo’n € 50 per uur. Vraag het tarief vooraf. Ben je 21 jaar of ouder, dan komt er btw bij.",
+				"Soli vraagt elk jaar subsidie aan bij de gemeente Velsen. Woon je in Velsen, bewaar dan je betaalbewijzen: na toekenning krijg je daarmee tot € 150 lesgeld terug.",
+				"Voor muziekles via Soli moet je lid zijn."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag een docent voor je instrument →",
+					"subject": "Docent gezocht voor mijn instrument",
+					"body": "Beste Soli,\n\nIk zou (of mijn kind zou) graag muziekles volgen en zoek een docent voor het instrument hieronder. Zouden jullie me op weg willen helpen?\n\nNaam:\nLeeftijd:\nGewenst instrument:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/lidmaatschap/",
+					"label": "Bekijk de contributie"
+				}
+			]
+		},
+		{
+			"slug": "hoe-vraag-ik-de-lesgeldsubsidie-aan",
+			"q": "Hoe vraag ik de lesgeldsubsidie aan?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": false,
+			"a": [
+				"Soli vraagt de subsidie elk jaar zelf aan bij de gemeente Velsen. Kent de gemeente die toe, dan krijg je op vertoon van je betaalbewijs van de muzieklessen maximaal € 150 terug. De penningmeester laat weten wanneer en hoe je je betaalbewijzen inlevert.",
+				"Twijfel je of je in aanmerking komt, of ben je je bewijzen kwijt? Vraag het de penningmeester."
+			],
+			"cta": [
+				{
+					"mail": "penningmeester",
+					"label": "Vraag naar de lesgeldsubsidie →",
+					"subject": "Vraag over de lesgeldsubsidie",
+					"body": "Beste penningmeester,\n\nIk las over de lesgeldsubsidie en zou daar graag gebruik van maken. Ik heb er nog een vraag over.\n\nNaam:\nOrkest of groep:\nVraag:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "wat-zijn-hafabra-diploma-s",
+			"q": "Wat zijn HaFaBra-diploma’s?",
+			"topics": [
+				"muziekles-en-opleiding"
+			],
+			"public": true,
+			"a": [
+				"HaFaBra staat voor Harmonie, Fanfare en Brassband. De diploma’s A, B, C en D lopen op in moeilijkheid en bestaan elk uit een praktijkexamen en een theorie-examen, volgens het landelijke raamleerplan. Je docent leidt je ervoor op.",
+				"Bij Soli neem je les tot minimaal het B-diploma, het instapniveau voor de eindorkesten. Over het A-diploma doe je meestal twee tot drie jaar, en van A naar B nog eens twee tot drie jaar. We moedigen iedereen aan om na B door te gaan."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag naar je volgende diploma →",
+					"subject": "Vraag over HaFaBra-examen",
+					"body": "Beste Soli,\n\nIk las over de HaFaBra-examens en zou graag examen doen. Ik hoor graag hoe ik me aanmeld en wanneer het volgende examen is.\n\nNaam:\nInstrument:\nDiploma:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hoe-werken-de-theorielessen-en-examens",
+			"q": "Hoe werken de theorielessen en examens?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Soli organiseert eens per jaar theorielessen voor het A- en het B-diploma, samen met Cultuurhuis Heemskerk. Voor leden zijn ze gratis, inclusief het oefenprogramma EARZ en het examen. Alleen het lesboek koop je zelf. Is er plek, dan mogen ook niet-leden meedoen.",
+				"Het praktijkexamen doe je bij Cultuurhuis Heemskerk, zonder extra kosten. Je meldt je via Soli aan, in overleg met je docent."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Schrijf je in voor theorieles →",
+					"subject": "Inschrijving theorieles",
+					"body": "Beste Soli,\n\nIk las over de theorielessen bij Soli en zou me daar graag voor inschrijven.\n\nNaam:\nInstrument:\nA- of B-diploma:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hoe-stroom-ik-door-naar-een-volgend-orkest",
+			"q": "Hoe stroom ik door naar een volgend orkest?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"orkesten-en-groepen"
+			],
+			"public": true,
+			"a": [
+				"Je stroomt door aan het begin van een nieuw seizoen. Speel je bijna twee jaar in het opleidingsorkest, of heb je bijna je B-diploma, dan nodigt het hoofd opleidingen je in het voorjaar uit voor snuffelstages bij het Harmonieorkest, het Klein Orkest of de Slagwerkgroep. Daarna kies je zelf waar je je thuis voelt.",
+				"Heeft het orkest van je voorkeur op dat moment geen plek voor je instrument, dan zoeken we samen naar een andere mogelijkheid. Wil je om een goede reden langer in het opleidingsorkest blijven, bespreek dat dan met de dirigent en het hoofd opleidingen."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Vraag naar een snuffelstage →",
+					"subject": "Snuffelstage aanvragen",
+					"body": "Beste Soli,\n\nIk las dat ik een snuffelstage kan lopen bij een volgend orkest. Daar zou ik graag gebruik van maken.\n\nNaam:\nInstrument:\nHuidige groep en diploma:\nVoorkeur orkest:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "organiseert-soli-workshops-of-masterclasses",
+			"q": "Organiseert Soli workshops of masterclasses?",
+			"topics": [
+				"muziekles-en-opleiding",
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Het vijfjarenplan noemt workshops waarvoor Soli een beroepsmuzikant uitnodigt: improviseren, dirigeren en partituur lezen, houding, andere instrumenten, muziektheorie of muziekgeschiedenis. Zo investeren we in leden buiten hun orkest om, en maken mensen van buiten kennis met Soli.",
+				"Welk onderwerp wil jij? Ken je een muzikant die zo’n workshop wil geven? Mail je idee, dan komt het hoger op de lijst."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Stel een workshop voor →",
+					"subject": "Idee voor een workshop",
+					"body": "Beste Soli,\n\nIk las dat Soli workshops en masterclasses organiseert. Ik zou graag een workshop volgen over:\n\nIk ken iemand die dit kan geven: ja / nee\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, actie Cohesie"
+		},
+		{
+			"slug": "welke-orkesten-en-groepen-heeft-soli",
+			"q": "Welke orkesten en groepen heeft Soli?",
+			"topics": [
+				"orkesten-en-groepen"
+			],
+			"public": true,
+			"a": [
+				"Soli bestaat uit blazers, slagwerk en dans, verdeeld over:",
+				{
+					"list": [
+						"<strong>Eindorkesten:</strong> <a href=\"/orkesten-en-groepen/harmonie-orkest/\">Harmonieorkest</a>, <a href=\"/orkesten-en-groepen/klein-orkest/\">Klein Orkest</a>, <a href=\"/orkesten-en-groepen/slagwerkgroep/\">Slagwerkgroep</a>, <a href=\"/orkesten-en-groepen/twirlteam/\">TwirlTeam</a> en <a href=\"/orkesten-en-groepen/oud-goud/\">Oud Goud</a>.",
+						"<strong>Ensembles:</strong> <a href=\"/orkesten-en-groepen/bigband/\">Bigband</a>, <a href=\"/orkesten-en-groepen/funband/\">Funband</a>, <a href=\"/orkesten-en-groepen/marsorkest/\">Marsorkest</a>, <a href=\"/orkesten-en-groepen/pietenband/\">Pietenband</a>, <a href=\"/orkesten-en-groepen/kerstensembles/\">kerstensembles</a> en het <a href=\"/orkesten-en-groepen/stil-orkest/\">Stil Orkest</a>.",
+						"<strong>Opleiding:</strong> blokfluitklas, opstapklas, volwassenen opstapklas, samenspelklas, slagwerkklas en opleidingsorkest."
+					]
+				}
+			],
+			"cta": [
+				{
+					"href": "/orkesten-en-groepen/",
+					"label": "Bekijk alle groepen →"
+				}
+			]
+		},
+		{
+			"slug": "wanneer-repeteren-de-orkesten",
+			"q": "Wanneer repeteren de orkesten?",
+			"topics": [
+				"orkesten-en-groepen",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"De vaste repetitietijden:",
+				{
+					"list": [
+						"Slagwerkgroep en slagwerkklas: maandagavond.",
+						"Harmonieorkest: dinsdag 19.30 tot 22.00 uur.",
+						"TwirlTeam: woensdag vanaf 18.30 uur, per team.",
+						"Marsorkest: woensdag vanaf 20.00 uur.",
+						"Bigband: woensdag in de even weken, 20.00 tot 22.30 uur.",
+						"Oud Goud: woensdag in de oneven weken, 11.00 tot 14.00 uur.",
+						"Opleidingsgroepen: donderdag tussen 18.00 en 20.45 uur.",
+						"Klein Orkest: donderdag 19.45 tot 22.00 uur.",
+						"Funband: op vrijdag- of zaterdagavond."
+					]
+				},
+				"Rond concerten en vakanties wijken de tijden soms af. Kijk daarom in <a href=\"/agenda/\">de agenda</a>; die is leidend."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Kom een repetitie bijwonen →",
+					"subject": "Ik wil een repetitie bijwonen",
+					"body": "Beste Soli,\n\nIk zou graag een keer een repetitie bijwonen om te zien hoe het er bij Soli aan toegaat. Wanneer zou dat uitkomen?\n\nOrkest of groep:\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/agenda/",
+					"label": "Bekijk de agenda"
+				}
+			]
+		},
+		{
+			"slug": "wat-is-het-marsorkest",
+			"q": "Wat is het Marsorkest?",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Het Marsorkest bestaat uit leden van het opleidingsorkest, het Klein Orkest, het Harmonieorkest, de Slagwerkgroep en het TwirlTeam. Iedere groep oefent de marsen op de eigen repetitieavond, en daarnaast zijn er loop- en speelrepetities. Je krijgt een uniform, een marsboekje en een harpje.",
+				"Bij marsoptredens rekent Soli op de inzet van iedereen. Op straat zien mensen Soli, en zo vinden we nieuwe leden."
+			],
+			"cta": [
+				{
+					"mail": "marsorkest",
+					"label": "Vraag de marsdata op →",
+					"subject": "Vraag over het Marsorkest",
+					"body": "Beste marsorkestcommissie,\n\nIk las over het Marsorkest en heb daar nog een vraag over. Zouden jullie me willen helpen? Mijn vraag:\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/marsorkest/",
+					"label": "Over het Marsorkest"
+				}
+			]
+		},
+		{
+			"slug": "gaat-soli-op-concours",
+			"q": "Gaat Soli op concours?",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Het Harmonieorkest wil op een gezellige manier een zo hoog mogelijk niveau halen, en een concours om de vijf jaar hoort daarbij. Speel je solo op een concours, dan geeft je dirigent dat door aan het bestuur, zodat we er aandacht aan kunnen besteden.",
+				"Heb je je B-diploma en wil je meedoen, dan ben je welkom voor een proefrepetitie."
+			],
+			"cta": [
+				{
+					"mail": "harmonie",
+					"label": "Speel een avond mee bij de Harmonie →",
+					"subject": "Proefrepetitie Harmonieorkest",
+					"body": "Beste Soli,\n\nIk las over het Harmonieorkest en zou graag een keer meespelen tijdens een repetitie.\n\nNaam:\nInstrument:\nNiveau of diploma:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "wat-is-het-stil-orkest",
+			"q": "Wat is het Stil Orkest?",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"“Soli, De Oude Glorie” is op 26 mei 2015 opgericht, precies 1275 maanden na Soli zelf. SOLI staat hier voor Stil Orkest, Ludiek en Innovatief: vijf tot zeven spelers in een compleet marsuniform, die met theater aandacht trekken op straat, bij evenementen en op feesten.",
+				"Spelen leden van het Stil Orkest, de Funband of Oud Goud alleen in die groep, dan betalen ze een lagere contributie."
+			],
+			"cta": [
+				{
+					"mail": "stilorkest",
+					"label": "Boek het Stil Orkest →",
+					"subject": "Aanvraag Stil Orkest",
+					"body": "Beste Stil Orkest,\n\nIk las over het Stil Orkest en zou jullie graag boeken. Hieronder staan de gegevens van de gelegenheid.\n\nGelegenheid:\nDatum:\nLocatie:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/stil-orkest/",
+					"label": "Over het Stil Orkest"
+				}
+			]
+		},
+		{
+			"slug": "kan-ik-in-meerdere-groepen-spelen",
+			"q": "Kan ik in meerdere groepen spelen?",
+			"topics": [
+				"orkesten-en-groepen",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Ja. Het Marsorkest, de Pietenband, de Funband en de kerstensembles bestaan grotendeels uit leden van andere orkesten. Je lidmaatschap geldt voor de hele vereniging: je betaalt één keer contributie, hoeveel groepen je ook combineert.",
+				"Overleg met de contactpersonen van beide groepen, in elk geval als er concerten op dezelfde dag vallen."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag of je kunt aansluiten →",
+					"subject": "Ik wil ook in een andere groep spelen",
+					"body": "Beste Soli,\n\nIk speel al bij Soli en zou graag ook in een andere groep meespelen, namelijk:\n\nNaam:\nHuidige groep:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hebben-leden-inspraak-bij-de-keuze-van-een-nieuwe-dirigent",
+			"q": "Hebben leden inspraak bij de keuze van een nieuwe dirigent?",
+			"topics": [
+				"orkesten-en-groepen",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Bij een vacature stelt het bestuurslid dat commissaris van de groep is een functieprofiel op, plaatst advertenties en voert de gesprekken. Kandidaten die interessant blijven, krijgen een proefdirectie bij de groep zelf. Daarna vraagt het bestuur de muzikanten hoe het beviel en, als er meer kandidaten waren, wie hun voorkeur heeft.",
+				"Het bestuur wil de hele procedure binnen twee maanden na de advertentie afronden. Ken je een goede dirigent of instructeur? Tip het bestuur."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Tip een dirigent of instructeur →",
+					"subject": "Tip voor een dirigent of instructeur",
+					"body": "Beste bestuur,\n\nIk las dat leden kandidaten mogen aandragen voor een dirigent of instructeur. Ik ken iemand die volgens mij goed bij Soli zou passen.\n\nNaam kandidaat:\nVoor welke groep:\nWaarom:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "mijn-instrument-is-kapot-wat-nu",
+			"q": "Mijn instrument is kapot. Wat nu?",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Meld het zo snel mogelijk bij <a href=\"mailto:instrumenten@soli.nl\">instrumenten@soli.nl</a>: wat er kapot is en, als je dat weet, hoe het gebeurd is. De commissie beoordeelt of Soli de reparatie betaalt. Na akkoord neem je zelf contact op met de reparateur die de commissie je noemt.",
+				"Laat je iets repareren zonder overleg, dan kan Soli de kosten niet vergoeden. Wacht ook niet te lang met melden, want een kleine reparatie nu voorkomt een grote later."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Meld een schade →",
+					"subject": "Schademelding instrument",
+					"body": "Beste instrumentencommissie,\n\nEr is helaas iets mis met het instrument dat ik van de vereniging in bruikleen heb. Ik meld de schade hierbij, zodat het gerepareerd kan worden.\n\nNaam:\nInstrument (en nummer, als je dat weet):\nWat is er aan de hand:\nHoe is het gebeurd:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/instrumenten/",
+					"label": "Meer over instrumenten"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1"
+		},
+		{
+			"slug": "wie-betaalt-de-reparatie-van-mijn-instrument",
+			"q": "Wie betaalt de reparatie van mijn instrument?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Soli betaalt de reparatie als:",
+				{
+					"list": [
+						"de schade niet door jou is veroorzaakt (slijtage, ouderdom);",
+						"het een instrument van Soli is;",
+						"het een reparatie is en geen verbetering of upgrade."
+					]
+				},
+				"Heb je het instrument laten vallen of onzorgvuldig gebruikt, dan ben je zelf aansprakelijk. Kijk dan of je aansprakelijkheidsverzekering (WA) een opzichtclausule heeft: die dekt soms schade aan spullen die je in bruikleen hebt. Let op: sommige verzekeraars sluiten instrumenten van een vereniging uit."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Leg je situatie voor →",
+					"subject": "Vraag over reparatiekosten",
+					"body": "Beste instrumentencommissie,\n\nEr is helaas iets mis met het instrument dat ik van de vereniging in bruikleen heb. Ik meld de schade hierbij en hoor graag hoe het zit met de kosten van de reparatie.\n\nNaam:\nInstrument (en nummer, als je dat weet):\nWat is er aan de hand:\nHoe is het gebeurd:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1"
+		},
+		{
+			"slug": "moet-ik-mijn-instrument-van-soli-verzekeren",
+			"q": "Moet ik mijn instrument van Soli verzekeren?",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Bij ontvangst van je instrument teken je een bruikleenformulier. Daarmee ben je verantwoordelijk voor het in goede staat houden van het instrument, en kan Soli je aansprakelijk stellen voor schade of vermissing. Soms verhaalt Soli een eigen risico op je.",
+				"Veel aansprakelijkheidsverzekeringen dekken dit via de opzichtclausule. Vraag het na bij je verzekeraar voordat er iets gebeurt. Speel je een eigen instrument met een flinke waarde, overweeg dan een aparte instrumentverzekering, bijvoorbeeld via een muziekbond."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Stel je vraag over verzekeren →",
+					"subject": "Vraag over verzekeren van mijn instrument",
+					"body": "Beste instrumentencommissie,\n\nIk heb een instrument van de vereniging in bruikleen en vraag me af hoe het zit met de verzekering. Mijn vraag:\n\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1"
+		},
+		{
+			"slug": "mag-ik-mijn-soli-instrument-ook-buiten-soli-gebruiken",
+			"q": "Mag ik mijn Soli-instrument ook buiten Soli gebruiken?",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Ja. Je mag je instrument ook gebruiken voor les, op school of in een ander orkest, zolang Soli daar geen schade van ondervindt. Je blijft verantwoordelijk voor het instrument.",
+				"Het bestuur kan een instrument bij zwaarwegende redenen direct terugvragen, bijvoorbeeld bij een grote contributieachterstand of onzorgvuldig gebruik."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Overleg met de instrumentencommissie →",
+					"subject": "Vraag over gebruik van mijn instrument",
+					"body": "Beste instrumentencommissie,\n\nIk zou het instrument dat ik van de vereniging in bruikleen heb graag ook buiten Soli gebruiken. Mag dat? Ik wil het gebruiken voor:\n\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1"
+		},
+		{
+			"slug": "wat-betaal-ik-zelf-aan-mijn-instrument",
+			"q": "Wat betaal ik zelf aan mijn instrument?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Voor eigen rekening zijn rieten, tappenvet, ventielolie, poetsdoeken en instrumentstandaards. Bij je eerste instrument krijg je een startsetje mee. Adviseert je docent een ander mondstuk, overleg dan met de instrumentencommissie.",
+				"Soli betaalt het instrument zelf, gewone reparaties en slijtage. Een koffer die niet meer te repareren is, vervangt Soli door een eenvoudige harde koffer."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Vraag het de instrumentencommissie →",
+					"subject": "Vraag over kosten instrument",
+					"body": "Beste instrumentencommissie,\n\nIk heb een instrument van de vereniging in bruikleen en heb een vraag over de kosten:\n\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "kan-ik-mijn-instrument-van-soli-overnemen-of-een-eigen-instrument-kopen",
+			"q": "Kan ik mijn instrument van Soli overnemen of een eigen instrument kopen?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Soli leent al meer dan honderd jaar instrumenten uit en blijft dat doen. Het beschikbaar stellen en onderhouden van instrumenten kost ongeveer evenveel als de contributie. Daarom moedigt de vereniging sinds 2005 leden die al langer spelen aan om een eigen instrument te nemen.",
+				"Speel je al jaren op hetzelfde Soli-instrument en wil je het overnemen? Of zoek je advies bij de aankoop van een eigen instrument? De instrumentencommissie denkt met je mee. Jouw geleende instrument gaat dan naar een beginner."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Vraag naar overnemen of kopen →",
+					"subject": "Instrument overnemen of kopen",
+					"body": "Beste instrumentencommissie,\n\nIk zou graag mijn instrument van de vereniging overnemen, of advies krijgen bij het kopen van een eigen instrument.\n\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "investeert-soli-in-betere-instrumenten",
+			"q": "Investeert Soli in betere instrumenten?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Ja. Je neemt ook geen rijles in een oud barrel, en op een goed instrument leer je makkelijker spelen. Het vijfjarenplan legt vast dat Soli meer investeert in instrumenten, zodat alles compleet is en er geen versleten onderdelen in zitten. Het bestuur informeert de dirigenten over deze mogelijkheid.",
+				"De opbrengst van de hyacintenactie gaat onder meer naar instrumenten. Speelt jouw instrument niet meer goed mee? Meld het, dan komt het op de lijst."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Meld een instrument dat aan vervanging toe is →",
+					"subject": "Instrument aan vervanging toe",
+					"body": "Beste instrumentencommissie,\n\nHet instrument dat ik van de vereniging in bruikleen heb, is volgens mij aan vervanging toe. Zouden jullie ernaar willen kijken?\n\nNaam:\nInstrument:\nWat er mis mee is:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, overige acties"
+		},
+		{
+			"slug": "lenen-jullie-instrumenten-uit-aan-niet-leden",
+			"q": "Lenen jullie instrumenten uit aan niet-leden?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"In beginsel lenen we instrumenten alleen uit als een lid van Soli het bespeelt of er verantwoordelijk voor is, het optreden niet commercieel is en het om een incidentele lening gaat. Soms vragen we een vergoeding voor risico en slijtage, en je vult een bruikleenformulier in.",
+				"Verhuren doen we niet. Als vereniging rekenen we geen btw, en we willen muziekwinkels geen oneerlijke concurrentie aandoen. Wil je een instrument blijven bespelen? Word dan lid."
+			],
+			"cta": [
+				{
+					"mail": "instrumenten",
+					"label": "Vraag een lening aan →",
+					"subject": "Aanvraag lenen instrument",
+					"body": "Beste instrumentencommissie,\n\nIk las dat Soli soms instrumenten uitleent aan niet-leden. Ik zou daar graag gebruik van maken voor een optreden.\n\nNaam:\nInstrument:\nVoor welk optreden en wanneer:\nVia welk lid:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "opleidingen",
+					"label": "Liever lid worden",
+					"subject": "Ik wil lid worden",
+					"body": "Beste Soli,\n\nIk zou graag lid worden van Soli en hoor graag hoe ik kan beginnen.\n\nNaam:\nInstrument:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "krijg-ik-een-uniform",
+			"q": "Krijg ik een uniform?",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true,
+			"a": [
+				"Speel je in een groep die in uniform optreedt, zoals het Harmonieorkest, het Klein Orkest, de Slagwerkgroep of het Marsorkest, dan krijg je een uniform in bruikleen. Onder uniform valt alle kleding die je van Soli krijgt.",
+				"Je houdt het uniform in goede staat en laat het reinigen voordat je het inlevert. Past het niet meer of is er iets kapot? Meld het bij de contactpersoon van je groep, die regelt het met de uniformcommissie."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag een (ander) uniform aan →",
+					"subject": "Aanvraag uniform",
+					"body": "Beste Soli,\n\nIk heb een (ander) uniform nodig en hoor graag hoe ik daaraan kom.\n\nNaam:\nOrkest of groep:\nMaat of probleem:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.2"
+		},
+		{
+			"slug": "wat-vinden-we-van-de-uniformen",
+			"q": "Wat vinden we van de uniformen?",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": false,
+			"a": [
+				"Smaak en praktische eisen veranderen. Daarom staat in het vijfjarenplan dat de orkesten de uniforme kleding evalueren, als onderdeel van een periodieke evaluatie door de orkesten.",
+				"Vind je het uniform te warm of te oud, of vind je het prima? Geef het door aan de contactpersoon van je groep of mail het secretariaat. Schrijf erbij wat je zou veranderen, waarom, en welk alternatief je ziet."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Geef je mening over het uniform →",
+					"subject": "Mening over de uniformen",
+					"body": "Beste bestuur,\n\nIk las dat jullie graag horen wat leden van de uniformen vinden. Mijn mening:\n\nWat ik zou veranderen:\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, actie Zelfredzaamheid"
+		},
+		{
+			"slug": "hoeveel-contributie-betaal-ik",
+			"q": "Hoeveel contributie betaal ik?",
+			"topics": [
+				"contributie-en-kosten",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Soli kent verschillende tarieven, allemaal per maand. Wat je betaalt, hangt af van je leeftijd, de groep waarin je speelt en hoeveel leden uit je gezin bij Soli zitten. De actuele bedragen staan op <a href=\"/vereniging/lidmaatschap/\">de pagina Lidmaatschap</a>.",
+				"Voor je contributie krijg je een instrument in bruikleen, samenspel onder een professionele dirigent, theorielessen en examens. De Algemene Ledenvergadering stelt de bedragen elk jaar vast op voorstel van het bestuur."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/lidmaatschap/",
+					"label": "Bekijk de tarieven →"
+				},
+				{
+					"mail": "contributie",
+					"label": "Vraag over je contributie",
+					"subject": "Vraag over mijn contributie",
+					"body": "Beste Soli,\n\nIk heb een vraag over mijn contributie en hoop dat jullie me kunnen helpen. Mijn vraag:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.2"
+		},
+		{
+			"slug": "wanneer-geldt-de-gezinscontributie",
+			"q": "Wanneer geldt de gezinscontributie?",
+			"topics": [
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Spelen er drie of meer leden uit één gezin bij Soli? Dan betalen jullie samen de gezinscontributie in plaats van ieder apart. Op <a href=\"/vereniging/lidmaatschap/\">de pagina Lidmaatschap</a> lees je wie er meetelt en wat het tarief is.",
+				"Is er bij jullie net een derde gezinslid lid geworden? Geef het door, dan passen we het aan."
+			],
+			"cta": [
+				{
+					"mail": "contributie",
+					"label": "Vraag de gezinscontributie aan →",
+					"subject": "Aanvraag gezinscontributie",
+					"body": "Beste Soli,\n\nIk las over de gezinscontributie. Volgens mij komen wij daarvoor in aanmerking, en daar maken we graag gebruik van.\n\nNamen van de gezinsleden:\nAdres:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/lidmaatschap/",
+					"label": "Bekijk de tarieven"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.2"
+		},
+		{
+			"slug": "hoe-betaal-ik-de-contributie",
+			"q": "Hoe betaal ik de contributie?",
+			"topics": [
+				"contributie-en-kosten",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"Het makkelijkst is een automatische incasso. Soli schrijft de contributie per drie maanden af en je krijgt twee weken vooraf een aankondiging per e-mail. Verandert de contributie, dan hoef je niets aan te passen. Je kunt een afschrijving binnen acht weken terug laten boeken en de machtiging altijd intrekken.",
+				"Betaal je nu nog met een maandelijkse overboeking? Stap je over, dan scheelt dat de penningmeester (een vrijwilliger) veel werk. Zet daarna je eigen overboeking stop."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/lidmaatschap/automatische-incasso/",
+					"label": "Regel je automatische incasso →"
+				}
+			]
+		},
+		{
+			"slug": "ik-kan-de-contributie-even-niet-betalen-wat-nu",
+			"q": "Ik kan de contributie even niet betalen. Wat nu?",
+			"topics": [
+				"contributie-en-kosten",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"We willen niet dat je om geld stopt met muziek. Het bestuur kan in bijzondere gevallen gehele of gedeeltelijke ontheffing van de contributie geven. Neem vertrouwelijk contact op met de penningmeester, dan zoeken we samen een oplossing."
+			],
+			"cta": [
+				{
+					"mail": "penningmeester",
+					"label": "Neem vertrouwelijk contact op →",
+					"subject": "Vertrouwelijk: betaling contributie",
+					"body": "Beste penningmeester,\n\nIk kan de contributie op dit moment lastig betalen en zou dat graag vertrouwelijk met je bespreken. Zou je contact met me willen opnemen?\n\nNaam:\nTelefoonnummer:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8 lid 2"
+		},
+		{
+			"slug": "wat-gebeurt-er-met-mijn-contributie",
+			"q": "Wat gebeurt er met mijn contributie?",
+			"topics": [
+				"contributie-en-kosten",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Soli maakt geen winst. Contributie, subsidie, acties, verhuur van het muziekcentrum en giften gaan naar de dirigenten en instructeurs, de instrumenten en hun onderhoud, bladmuziek, uniformen en het gebouw. Bestuursleden krijgen geen beloning, alleen een vergoeding van gemaakte kosten.",
+				"Elk jaar legt het bestuur op de Algemene Ledenvergadering de balans en de staat van baten en lasten voor, en een kascommissie van leden controleert de boeken. Wil je meekijken? Kom naar de ALV of meld je aan voor de kascommissie."
+			],
+			"cta": [
+				{
+					"mail": "penningmeester",
+					"label": "Stel een vraag aan de penningmeester →",
+					"subject": "Vraag over de financiën",
+					"body": "Beste penningmeester,\n\nIk ben benieuwd hoe Soli de contributie besteedt en heb een vraag over de financiën:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 4, 12 en 13"
+		},
+		{
+			"slug": "hoe-staat-soli-er-financieel-voor",
+			"q": "Hoe staat Soli er financieel voor?",
+			"topics": [
+				"contributie-en-kosten",
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Soli is een financieel stabiele vereniging met een eigen muziekcentrum, dat we zelf beheren. De grond onder het gebouw is sinds 2015 eigendom van Soli.",
+				"Het bestuur noemt ook de risico’s. Het overheidsbeleid wordt nadeliger, met lagere subsidies en hogere kosten. De gemeentelijke subsidie hangt af van voorwaarden, zoals dat minstens de helft van de leden in Velsen woont. En het instrumentarium veroudert. Elke nieuwe leerling, Vriend van Soli of sponsor helpt de vereniging om die risico’s op te vangen."
+			],
+			"cta": [
+				{
+					"href": "/steun/",
+					"label": "Bekijk hoe je Soli kunt steunen →"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Onze kracht en Kritieke issues"
+		},
+		{
+			"slug": "hoe-zeg-ik-mijn-lidmaatschap-op",
+			"q": "Hoe zeg ik mijn lidmaatschap op?",
+			"topics": [
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"Jammer dat je gaat. Opzeggen gaat in twee stappen:",
+				{
+					"list": [
+						"Zeg schriftelijk op bij de ledenadministratie, per mail naar <a href=\"mailto:ledenadministratie@soli.nl\">ledenadministratie@soli.nl</a> of per brief.",
+						"Lever alles van Soli in bij je contactpersoon: instrument, uniform en bladmuziek. Jullie tekenen allebei dat alles compleet is."
+					]
+				},
+				"Je lidmaatschap eindigt pas als je beide stappen hebt gezet; tot die tijd loopt de contributie door. Er geldt een opzegtermijn van vier weken, en leerlingen schrijven zich in voor een heel schooljaar.",
+				"Wil je ons vertellen waarom je stopt? Daar leren we van. Misschien is er ook een oplossing, zoals een andere groep, een pauze of een lagere contributie."
+			],
+			"cta": [
+				{
+					"mail": "ledenadministratie",
+					"label": "Zeg je lidmaatschap op →",
+					"subject": "Opzegging lidmaatschap",
+					"body": "Beste ledenadministratie,\n\nHierbij zeg ik mijn lidmaatschap van Soli op. Ik hoor graag wat ik nog moet regelen, bijvoorbeeld voor het inleveren van spullen van de vereniging.\n\nNaam:\nOrkest of groep:\nIn mijn bezit (instrument, uniform, bladmuziek):\nReden (mag, hoeft niet):\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Eerst praten over een oplossing",
+					"subject": "Ik overweeg te stoppen",
+					"body": "Beste Soli,\n\nIk twijfel of ik bij Soli wil blijven en zou daar graag eerst over praten voordat ik een besluit neem.\n\nNaam:\nOrkest of groep:\nWaarom ik twijfel:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 7; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.3"
+		},
+		{
+			"slug": "kan-ik-mijn-lidmaatschap-tijdelijk-stopzetten",
+			"q": "Kan ik mijn lidmaatschap tijdelijk stopzetten?",
+			"topics": [
+				"lidmaatschap",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"Het reglement kent geen vaste pauzeregeling, maar het bestuur kan in bijzondere gevallen ontheffing geven van verplichtingen en van de contributie. Ga je een tijd naar het buitenland, word je ziek of heb je tijdelijk geen tijd, laat het dan weten voordat je opzegt.",
+				"Houd je je instrument in die periode, dan blijf je er verantwoordelijk voor. Soms is het handiger het tijdelijk in te leveren, zodat een leerling erop kan spelen."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Bespreek een pauze →",
+					"subject": "Verzoek tijdelijke pauze lidmaatschap",
+					"body": "Beste bestuur,\n\nIk zou mijn lidmaatschap graag tijdelijk stopzetten. Ik las dat dat in overleg kan en hoor graag wat daarvoor nodig is.\n\nNaam:\nOrkest of groep:\nReden en periode:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8 lid 2; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2"
+		},
+		{
+			"slug": "hoe-geef-ik-een-nieuw-adres-e-mailadres-of-iban-door",
+			"q": "Hoe geef ik een nieuw adres, e-mailadres of IBAN door?",
+			"topics": [
+				"lidmaatschap"
+			],
+			"public": false,
+			"a": [
+				"Adres, telefoon of e-mail veranderd? Mail het naar <a href=\"mailto:ledenadministratie@soli.nl\">ledenadministratie@soli.nl</a>. Betaal je met automatische incasso en verandert je rekeningnummer, mail dan <a href=\"mailto:contributie@soli.nl\">contributie@soli.nl</a>.",
+				"Houd je e-mailadres actueel: de uitnodiging voor de Algemene Ledenvergadering, de aankondiging van de incasso en nieuws van je groep komen per mail."
+			],
+			"cta": [
+				{
+					"mail": "ledenadministratie",
+					"label": "Geef je wijziging door →",
+					"subject": "Wijziging gegevens",
+					"body": "Beste ledenadministratie,\n\nEr is iets veranderd in mijn gegevens. Zouden jullie dat willen aanpassen in de ledenadministratie?\n\nNaam:\nNieuw adres / telefoon / e-mail:\nIngangsdatum:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hoe-meld-ik-me-af-voor-een-repetitie-of-optreden",
+			"q": "Hoe meld ik me af voor een repetitie of optreden?",
+			"topics": [
+				"lidmaatschap",
+				"orkesten-en-groepen"
+			],
+			"public": false,
+			"a": [
+				"Kun je niet, meld je dan zo vroeg mogelijk af bij de contactpersoon van je groep, of bij de organisator van de activiteit. Voor de Harmonie is dat de harmoniecommissaris, voor marsoptredens de marsorkestcommissie. Dan kan de dirigent er rekening mee houden.",
+				"Mis je vaker zonder af te melden, dan volgt eerst een vriendelijk gesprek met je contactpersoon. Daarin kun je uitleggen wat er speelt."
+			],
+			"cta": [
+				{
+					"href": "/contact/",
+					"label": "Zoek de contactpersoon van je groep →"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2"
+		},
+		{
+			"slug": "wat-gebeurt-er-als-ik-vaak-afwezig-ben",
+			"q": "Wat gebeurt er als ik vaak afwezig ben?",
+			"topics": [
+				"lidmaatschap",
+				"bestuur-en-alv"
+			],
+			"public": false,
+			"a": [
+				"Voor leden die zonder afmelding of zonder goede reden wegblijven bij repetities, optredens of acties, hanteren bestuur, commissarissen en contactpersonen deze richtlijn:",
+				{
+					"list": [
+						"1e keer: een vriendelijk gesprek met je commissaris of contactpersoon, binnen een week.",
+						"2e keer: een kritisch gesprek binnen twee weken, met de aankondiging van een brief als er niets verandert.",
+						"3e keer: een brief van commissaris en voorzitter met een laatste kans. Bij jeugdleden gaat de brief naar de ouders.",
+						"4e keer: een gesprek met voorzitter en commissaris, met het verzoek naar een andere vereniging uit te kijken."
+					]
+				},
+				"Zit je in een lastige periode? Vertel het je contactpersoon voordat het zover komt."
+			],
+			"cta": [
+				{
+					"href": "/contact/",
+					"label": "Neem contact op met je contactpersoon →"
+				}
+			]
+		},
+		{
+			"slug": "wat-is-mijn-soli",
+			"q": "Wat is Mijn Soli?",
+			"topics": [
+				"lidmaatschap",
+				"communicatie"
+			],
+			"public": true,
+			"a": [
+				"Mijn Soli is de ledenpagina van de website. Daar vind je onder meer de mededelingen van het bestuur en informatie die alleen voor leden is, zoals deze veelgestelde vragen voor leden. Je logt in via het Soli-account van admin.soli.nl.",
+				"Lukt inloggen niet, of heb je nog geen account? De ledenadministratie helpt je."
+			],
+			"cta": [
+				{
+					"href": "/mijn-pagina/",
+					"label": "Naar Mijn Soli →"
+				},
+				{
+					"mail": "ledenadministratie",
+					"label": "Hulp bij inloggen",
+					"subject": "Hulp bij inloggen op Mijn Soli",
+					"body": "Beste Soli,\n\nIk probeer in te loggen op Mijn Soli, maar dat lukt niet. Zouden jullie me daarbij willen helpen?\n\nNaam:\nE-mailadres waarmee ik bij Soli bekend ben:\nWat er misgaat:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "wanneer-word-ik-erelid-of-lid-van-verdienste",
+			"q": "Wanneer word ik erelid of lid van verdienste?",
+			"topics": [
+				"lidmaatschap",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Ereleden zijn mensen die buitengewoon veel voor Soli hebben betekend. Het bestuur of minstens tien stemgerechtigde leden kunnen iemand voordragen, en de Algemene Ledenvergadering beslist met twee derde van de stemmen. De ALV kan een erelid ook tot beschermheer of erevoorzitter benoemen. Ereleden krijgen een plek op de eregalerij in het muziekcentrum.",
+				"Ken je iemand die al jaren veel voor Soli doet? Stuur het bestuur een voordracht."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Draag iemand voor →",
+					"subject": "Voordracht erelid",
+					"body": "Beste bestuur,\n\nIk ken iemand die veel voor Soli heeft betekend en zou die persoon graag voordragen als erelid of lid van verdienste.\n\nNaam:\nWaarom:\n\nMijn naam:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/eregalerij/",
+					"label": "Bekijk de eregalerij"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 4"
+		},
+		{
+			"slug": "welke-acties-en-klusdagen-zijn-er",
+			"q": "Welke acties en klusdagen zijn er?",
+			"topics": [
+				"meedoen",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"De Algemene Ledenvergadering heeft drie inspanningsverplichtingen vastgesteld:",
+				{
+					"list": [
+						"<strong>Hyacintenactie</strong>: leden verkopen huis aan huis hyacintenbollen in Velsen. In korte tijd brengt dat veel geld op voor instrumenten, bladmuziek en uniformen.",
+						"<strong>Sop- en klusdagen</strong>: samen houden we ons eigen muziekcentrum schoon en heel.",
+						"<strong>Anjercollecte</strong>: een deel van de opbrengst komt terug naar de culturele verenigingen in Velsen."
+					]
+				},
+				"Je leert er leden van andere groepen kennen. Kun je een keer niet, meld je dan af."
+			],
+			"cta": [
+				{
+					"href": "/agenda/",
+					"label": "Zet de data in je agenda →"
+				}
+			]
+		},
+		{
+			"slug": "ik-wil-vrijwilliger-worden-wat-kan-ik-doen",
+			"q": "Ik wil vrijwilliger worden. Wat kan ik doen?",
+			"topics": [
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Soli draait volledig op vrijwilligers, en die groep vergrijst: de meest actieve vrijwilligers doen dit werk vaak al jaren. We zoeken nieuwe mensen voor bijvoorbeeld:",
+				{
+					"list": [
+						"barbediening bij repetities en concerten;",
+						"onderhoud van het muziekcentrum in de beheercommissie;",
+						"PR: foto’s maken, berichten schrijven, sociale media bijhouden;",
+						"de feestcommissie, het JAT of een concertcommissie;",
+						"ledenadministratie, uniformen, instrumenten of de muziekbibliotheek;",
+						"een bestuursfunctie."
+					]
+				},
+				"Je kunt beginnen met één keer meehelpen bij een concert, zonder vaste taak. Het bestuur brengt vrijwilligers met elkaar in contact, zodat je kunt leren van wie het werk al doet."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Meld je aan als vrijwilliger →",
+					"subject": "Ik wil vrijwilliger worden",
+					"body": "Beste Soli,\n\nIk zou graag vrijwilliger worden bij Soli en hoor graag waar jullie hulp kunnen gebruiken.\n\nNaam:\nWat ik leuk vind of goed kan:\nHoeveel tijd ik heb:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/vacatures/",
+					"label": "Bekijk de vacatures"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Kritieke issues en strategie Zelfredzaamheid"
+		},
+		{
+			"slug": "ik-heb-een-idee-voor-een-activiteit-hoe-pak-ik-dat-aan",
+			"q": "Ik heb een idee voor een activiteit. Hoe pak ik dat aan?",
+			"topics": [
+				"meedoen",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur moedigt nieuwe initiatieven aan, en in het bijzonder ideeën die verschillende groepen samenbrengen of de jeugd bij de ouderen betrekken. Young Soli begon met het idee van één jeugdlid.",
+				"Zo pak je het aan:",
+				{
+					"list": [
+						"Schrijf in een paar alinea’s wat je wilt doen, voor wie, wanneer, wat het kost en wie er meehelpt.",
+						"Stuur het naar het secretariaat.",
+						"Het bestuur bespreekt het in de eerstvolgende vergadering (maandelijks, op de tweede woensdag) en laat je weten of het doorgaat."
+					]
+				},
+				"Gaat het om een optreden of een datum in het muziekcentrum? Dan kijkt het secretariaat ook naar de verenigingsagenda."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Stuur je idee in →",
+					"subject": "Idee voor een activiteit",
+					"body": "Beste bestuur,\n\nIk heb een idee voor een activiteit en zou dat graag met jullie bespreken. Hieronder beschrijf ik het kort.\n\nWat:\nVoor wie:\nWanneer:\nKosten (schatting):\nWie helpt er mee:\n\nMijn naam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie Cohesie en Zelfredzaamheid"
+		},
+		{
+			"slug": "wat-doen-de-commissies-en-mogen-ze-zelf-geld-uitgeven",
+			"q": "Wat doen de commissies, en mogen ze zelf geld uitgeven?",
+			"topics": [
+				"meedoen",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Soli heeft vaste commissies, zoals de beheercommissie, de marsorkestcommissie, de commissies instrumentenbeheer, uniformen, muziekbibliotheek en personeelszaken, de feestcommissie, het JAT en de voorjaarsconcertcommissie. Voor bijzondere gelegenheden komen er tijdelijke commissies bij.",
+				"Een commissie bereidt besluiten voor, neemt initiatieven en voert taken uit. In elke commissie zit een bestuurslid of iemand met een volmacht van het bestuur, behalve in de kascommissie. Elke commissie heeft een mandaat: tot een bepaald bedrag beslist ze zelf, daarboven het bestuur. Voor de meeste commissies ligt die grens op € 500, voor de feestcommissie op € 250.",
+				"Een commissie bestaat bij voorkeur uit drie of meer leden uit verschillende groepen, dus er is bijna altijd plek voor je."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Sluit aan bij een commissie →",
+					"subject": "Ik wil in een commissie",
+					"body": "Beste Soli,\n\nIk zou graag meedoen in een commissie en hoor graag waar plek is.\n\nNaam:\nWelke commissie (of: weet ik nog niet):\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 12 lid 3"
+		},
+		{
+			"slug": "hoe-declareer-ik-kosten-die-ik-voor-soli-maak",
+			"q": "Hoe declareer ik kosten die ik voor Soli maak?",
+			"topics": [
+				"meedoen",
+				"contributie-en-kosten"
+			],
+			"public": false,
+			"a": [
+				"Bestuursleden en commissies mogen kosten declareren bij de penningmeester, voor taken en verantwoordelijkheden waar het bestuur van weet. Stuur de bon of factuur mee. Voor uitgaven boven € 500 vraag je vooraf toestemming aan het bestuur.",
+				"Dirigenten en instructeurs sturen hun factuur naar de penningmeester met een kopie aan de contactpersoon van hun groep. De contactpersoon controleert de factuur, daarna betaalt de penningmeester.",
+				"Twijfel je of je iets kunt declareren? Vraag het vooraf aan de penningmeester."
+			],
+			"cta": [
+				{
+					"mail": "penningmeester",
+					"label": "Stuur je declaratie →",
+					"subject": "Declaratie",
+					"body": "Beste penningmeester,\n\nIk heb kosten gemaakt voor Soli en dien hierbij mijn declaratie in. De bon zit in de bijlage.\n\nNaam:\nCommissie of taak:\nBedrag:\nIBAN:\nWaarvoor:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "ik-ben-contactpersoon-wat-wordt-er-van-mij-verwacht",
+			"q": "Ik ben contactpersoon. Wat wordt er van mij verwacht?",
+			"topics": [
+				"meedoen",
+				"orkesten-en-groepen"
+			],
+			"public": false,
+			"a": [
+				"Als contactpersoon houd je je groep draaiende. Je belangrijkste taken:",
+				{
+					"list": [
+						"nieuwe leden welkom heten en een buddy toewijzen;",
+						"zorgen dat leden een instrument, uniform en bladmuziek hebben, en die innemen als iemand stopt;",
+						"communiceren over repetities, optredens en mededelingen;",
+						"de presentielijst bijhouden en in- en uitstroom doorgeven aan de ledenadministratie;",
+						"facturen van dirigent of instructeur controleren;",
+						"informatie over je groep op de website actueel houden en de PR vooraf en achteraf voorzien van nieuws en foto’s;",
+						"minstens jaarlijks de gespeelde stukken doorgeven aan Buma."
+					]
+				},
+				"Je bestuursverantwoordelijke en de andere contactpersonen helpen je. Het bestuur werkt aan standaardformulieren die dit werk lichter maken."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag hulp of stel een vraag →",
+					"subject": "Vraag van een contactpersoon",
+					"body": "Beste bestuur,\n\nAls contactpersoon loop ik tegen een vraag aan waar ik graag jullie hulp bij heb.\n\nGroep:\nMijn vraag:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "waar-komt-de-bladmuziek-vandaan",
+			"q": "Waar komt de bladmuziek vandaan?",
+			"topics": [
+				"meedoen",
+				"orkesten-en-groepen"
+			],
+			"public": false,
+			"a": [
+				"De muziekbibliotheek in het muziekcentrum is uitgebreid. De commissie muziekbibliotheek bestelt nieuwe muziek, kopieert partijen (alleen voor gebruik binnen de vereniging), verdeelt ze over de groepen en archiveert ze weer. Lever je partijen na een project netjes en compleet in.",
+				"Het bestuur wil de muziekbibliotheek digitaliseren, zodat je je partijen online vindt. Wil je helpen met scannen of ordenen? Meld je bij het secretariaat."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Help mee met de muziekbibliotheek →",
+					"subject": "Ik wil helpen bij de muziekbibliotheek",
+					"body": "Beste Soli,\n\nIk las over de muziekbibliotheek en zou daar graag bij helpen.\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, actie Digitalisering"
+		},
+		{
+			"slug": "wie-zit-er-in-het-bestuur-en-hoe-werkt-het",
+			"q": "Wie zit er in het bestuur en hoe werkt het?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur bestaat uit een voorzitter en minstens vier andere leden; in de praktijk zijn het er zes of meer. De Algemene Ledenvergadering benoemt ze voor drie jaar, waarna ze herkiesbaar zijn. Volgens een rooster van aftreden treden voorzitter, secretaris en penningmeester, samen het dagelijks bestuur, nooit tegelijk af.",
+				"De meeste bestuursleden spelen zelf mee. Maximaal twee bestuurders mogen van buiten de vereniging komen. Elk bestuurslid is commissaris van een of meer groepen en aanspreekpunt voor commissies. Bestuursleden krijgen geen beloning.",
+				"Wie er nu in zit, zie je op <a href=\"/vereniging/bestuur/\">de bestuurspagina</a>."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/bestuur/",
+					"label": "Bekijk het bestuur →"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Stel het bestuur een vraag",
+					"subject": "Vraag aan het bestuur",
+					"body": "Beste bestuur,\n\nIk heb een idee of reactie die ik graag met het bestuur deel:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 9 tot en met 12; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 5"
+		},
+		{
+			"slug": "hoe-neemt-het-bestuur-besluiten",
+			"q": "Hoe neemt het bestuur besluiten?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Het algemeen bestuur vergadert minstens negen keer per jaar, meestal op de tweede woensdag van de maand. Het besluit met gewone meerderheid; staken de stemmen, dan beslist de voorzitter. Van elke vergadering worden notulen gemaakt. Voorzitter en secretaris ondertekenen die na goedkeuring.",
+				"Is er direct actie nodig, dan mag het dagelijks bestuur zelf beslissen. Het informeert de rest van het bestuur dan binnen zeven dagen. In gevallen waarin het reglement niet voorziet, beslist het bestuur.",
+				"Wil je een onderwerp op de bestuursagenda? Mail het secretariaat."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Zet een onderwerp op de agenda →",
+					"subject": "Onderwerp voor de bestuursvergadering",
+					"body": "Beste bestuur,\n\nIk zou graag een onderwerp op de agenda van de bestuursvergadering zetten, namelijk:\n\nToelichting:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikelen 5.2, 5.3 en 10"
+		},
+		{
+			"slug": "wat-is-de-algemene-ledenvergadering-alv",
+			"q": "Wat is de Algemene Ledenvergadering (ALV)?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"De ALV heeft alle bevoegdheden die niet bij het bestuur liggen. Uiterlijk zes maanden na afloop van het boekjaar (het kalenderjaar) houdt Soli de jaarvergadering. Daar komen in ieder geval aan bod:",
+				{
+					"list": [
+						"het jaarverslag van het bestuur en de rekening en verantwoording;",
+						"het verslag van de kascommissie en de benoeming van een nieuwe;",
+						"de contributie voor het volgende jaar;",
+						"vacatures in het bestuur;",
+						"voorstellen van het bestuur en van leden."
+					]
+				},
+				"De uitnodiging met agenda krijg je minstens zeven dagen vooraf per e-mail. Kom stemmen: hoe meer leden er zijn, hoe beter de besluiten de vereniging vertegenwoordigen."
+			],
+			"cta": [
+				{
+					"href": "/agenda/",
+					"label": "Zoek de datum van de volgende ALV →"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Dien een voorstel in",
+					"subject": "Voorstel voor de ALV",
+					"body": "Beste bestuur,\n\nIk zou graag een voorstel indienen voor de Algemene Ledenvergadering. Hieronder licht ik het toe.\n\nVoorstel:\nToelichting:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 13, 14 en 18"
+		},
+		{
+			"slug": "wie-mag-stemmen-op-de-alv",
+			"q": "Wie mag stemmen op de ALV?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Ieder lid dat niet geschorst is, heeft één stem. Voor leden jonger dan 18 brengen de ouders of verzorgers die stem uit. Begunstigers (Vrienden van Soli) en ouders van jeugdleden mogen de vergadering bijwonen.",
+				"Kun je er niet bij zijn? Machtig schriftelijk een ander lid om voor je te stemmen. Als het bestuur dat bij de uitnodiging aangeeft, kun je ook elektronisch stemmen of deelnemen."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag naar elektronisch deelnemen →",
+					"subject": "Vraag over stemmen op de ALV",
+					"body": "Beste secretariaat,\n\nIk heb een vraag over het stemmen op de Algemene Ledenvergadering en hoop dat jullie me kunnen helpen. Mijn vraag:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 15"
+		},
+		{
+			"slug": "kan-ik-me-kandidaat-stellen-voor-het-bestuur",
+			"q": "Kan ik me kandidaat stellen voor het bestuur?",
+			"topics": [
+				"bestuur-en-alv",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Ja. De meeste bestuursleden spelen zelf mee. Een termijn duurt drie jaar.",
+				"Er zijn twee routes. Het bestuur draagt kandidaten voor en vermeldt die bij de uitnodiging voor de ALV. Daarnaast kunnen tien of meer leden samen een kandidaat voordragen, schriftelijk en minstens tien dagen voor de vergadering.",
+				"Wil je weten wat het inhoudt? Loop een bestuursvergadering mee of praat met een bestuurslid. Je zit daarmee nergens aan vast."
+			],
+			"cta": [
+				{
+					"mail": "voorzitter",
+					"label": "Praat met de voorzitter →",
+					"subject": "Interesse in een bestuursfunctie",
+					"body": "Beste voorzitter,\n\nIk ben benieuwd naar een functie in het bestuur en zou daar graag eens over praten.\n\nNaam:\nOrkest of groep:\nWat me aanspreekt:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/vacatures/",
+					"label": "Bekijk de vacatures"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 9"
+		},
+		{
+			"slug": "kunnen-leden-zelf-een-alv-bijeenroepen",
+			"q": "Kunnen leden zelf een ALV bijeenroepen?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Ja. Vraagt een groep leden met samen minstens een tiende van de stemmen schriftelijk om een Algemene Ledenvergadering, dan moet het bestuur die binnen vier weken bijeenroepen. Doet het bestuur binnen veertien dagen niets, dan mogen de leden de vergadering zelf uitschrijven.",
+				"De ALV kan ook besluiten van het bestuur aan haar goedkeuring onderwerpen, en een bestuurder ontslaan of schorsen met twee derde van de stemmen.",
+				"Een gesprek met het bestuur gaat meestal sneller. Zit je ergens mee, mail dan eerst het secretariaat."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Bespreek het eerst met het bestuur →",
+					"subject": "Ik wil iets bespreken met het bestuur",
+					"body": "Beste bestuur,\n\nIk heb een idee of reactie die ik graag met het bestuur deel:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 10, 12 en 14"
+		},
+		{
+			"slug": "wie-controleert-de-financien",
+			"q": "Wie controleert de financiën?",
+			"topics": [
+				"bestuur-en-alv",
+				"contributie-en-kosten"
+			],
+			"public": true,
+			"a": [
+				"De kascommissie controleert voor elke jaarvergadering de boeken, de kas en de rekening en verantwoording van het bestuur, en brengt daarover verslag uit aan de ALV. Het bestuur moet de commissie alle informatie geven waar ze om vraagt.",
+				"Leden van de kascommissie zitten niet in het bestuur en zijn geen familie of huisgenoot van de penningmeester. De ALV benoemt je voor twee jaar, met maximaal drie verlengingen van een jaar. Na vijf jaar volgt een tussenjaar.",
+				"Heb je iets met cijfers? Meld je aan als kascommissielid of reservelid."
+			],
+			"cta": [
+				{
+					"mail": "penningmeester",
+					"label": "Meld je aan voor de kascommissie →",
+					"subject": "Aanmelding kascommissie",
+					"body": "Beste penningmeester,\n\nIk las over de kascommissie en zou daar graag aan meedoen.\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 13; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 6"
+		},
+		{
+			"slug": "hoe-voorkomt-soli-belangenverstrengeling-in-het-bestuur",
+			"q": "Hoe voorkomt Soli belangenverstrengeling in het bestuur?",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Volgens het huishoudelijk reglement mogen familieleden in de eerste en tweede graad, en mensen die samen een huishouden vormen, niet tegelijk in het dagelijks bestuur zitten. Voor de kascommissie geldt hetzelfde ten opzichte van de penningmeester.",
+				"Twee bestuurders vertegenwoordigen de vereniging altijd samen. Voor het kopen of verkopen van bijvoorbeeld het gebouw heeft het bestuur goedkeuring van de ALV nodig. Hangende een schorsing kan het bestuur een bestuurder direct op non-actief stellen."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Stel je vraag aan het bestuur →",
+					"subject": "Vraag over het bestuur",
+					"body": "Beste bestuur,\n\nIk heb een idee of reactie die ik graag met het bestuur deel:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikelen 5.1, 5.4 en 6; Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 12"
+		},
+		{
+			"slug": "waar-vind-ik-de-statuten-en-het-huishoudelijk-reglement",
+			"q": "Waar vind ik de statuten en het huishoudelijk reglement?",
+			"topics": [
+				"bestuur-en-alv",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"In de statuten staan het doel van de vereniging, het lidmaatschap, het bestuur en de ALV. Ze zijn op 23 oktober 2020 voor het laatst bij de notaris gewijzigd. Het huishoudelijk reglement werkt dat uit, bijvoorbeeld voor contributiecategorieën, instrumenten, opzeggen en sociale veiligheid. De ALV stelde versie 1.4 vast op 12 april 2024.",
+				"Alleen de ALV kan het reglement wijzigen, en voor een statutenwijziging is twee derde van de stemmen nodig. Wil je iets veranderen? Dien een voorstel in voor de ALV."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag de documenten op →",
+					"subject": "Graag statuten en huishoudelijk reglement",
+					"body": "Beste secretariaat,\n\nIk zou graag de statuten en het huishoudelijk reglement van Soli ontvangen. Zouden jullie die naar me willen sturen?\n\nNaam:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Stel een wijziging voor",
+					"subject": "Voorstel wijziging huishoudelijk reglement",
+					"body": "Beste bestuur,\n\nIk zou graag een wijziging van het huishoudelijk reglement voorstellen, namelijk:\n\nToelichting:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 19 en 21; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 1"
+		},
+		{
+			"slug": "wat-is-het-vijfjarenplan",
+			"q": "Wat is het vijfjarenplan?",
+			"topics": [
+				"beleid-en-toekomst",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur heeft in september 2024 het vijfjarenplan 2024-2029 vastgesteld. Elk jaar rond de zomer bespreekt het bestuur het plan op een heidag en stelt het bij. Het plan beschrijft:",
+				{
+					"list": [
+						"onze missie, visie en waarden;",
+						"waar Soli sterk in is, en met welke problemen we worstelen;",
+						"een strategie met vijf pijlers: cohesie, opleidingen, zichtbaarheid, zelfredzaamheid en digitalisering;",
+						"concrete acties, elk met een bestuurslid als eigenaar en een prioriteit."
+					]
+				},
+				"In deze veelgestelde vragen lees je per onderwerp wat er in staat. Wil je meedenken over een van de acties? Mail het secretariaat."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Denk mee over het vijfjarenplan →",
+					"subject": "Meedenken over het vijfjarenplan",
+					"body": "Beste bestuur,\n\nIk las over het vijfjarenplan en denk graag mee. Mijn idee of reactie:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029"
+		},
+		{
+			"slug": "wat-is-de-missie-en-visie-van-soli",
+			"q": "Wat is de missie en visie van Soli?",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"<strong>Missie:</strong> Muziekvereniging Soli stelt zich ten doel de muziek te beoefenen en mee te werken aan de cultureel-muzikale vorming van haar leden en aan het cultureel-maatschappelijk leven.",
+				"<strong>Visie:</strong> Soli is een toegankelijke, kwalitatief hoogstaande vereniging die ‘samen goede muziek maken’ faciliteert in de regio Kennemerland. De leden voelen zich thuis bij en verbonden met de vereniging en met elkaar. Ieder draagt naar kunnen een steentje bij.",
+				"Herken je dat, of mis je iets? Laat het het bestuur weten."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Geef je reactie →",
+					"subject": "Reactie op missie en visie",
+					"body": "Beste bestuur,\n\nIk las over de missie en visie van Soli en deel graag mijn reactie:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Missie en Visie"
+		},
+		{
+			"slug": "waar-staat-soli-voor",
+			"q": "Waar staat Soli voor?",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Het vijfjarenplan noemt vier kernwaarden: <strong>samen</strong>, <strong>kwaliteit</strong>, <strong>toegankelijkheid</strong> en <strong>verbondenheid</strong>. We zijn sociaal en bevorderen saamhorigheid. Soli is zichtbaar in de gemeenschap, en de activiteiten en het lidmaatschap zijn laagdrempelig. Binnen de vereniging moedigen we iedereen aan om zichzelf te zijn."
+			],
+			"cta": [
+				{
+					"mail": "opleidingen",
+					"label": "Kom kennismaken →",
+					"subject": "Ik wil kennismaken met Soli",
+					"body": "Beste Soli,\n\nIk las waar Soli voor staat en zou graag kennismaken. Kunnen we iets afspreken?\n\nNaam:\nInstrument (of wat ik wil leren):\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Waarden"
+		},
+		{
+			"slug": "waar-is-soli-sterk-in",
+			"q": "Waar is Soli sterk in?",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Volgens het vijfjarenplan excelleert Soli in samen muziek maken en het faciliteren van opleidingen. Het aanbod loopt van peuters tot senioren en van harmonie tot twirl. Daardoor spreekt Soli veel mensen aan en blijven leden langer. Veel vrijwilligers zetten zich in, we organiseren graag evenementen, we zijn financieel stabiel en we exploiteren ons eigen gebouw."
+			],
+			"cta": [
+				{
+					"href": "/word-lid/",
+					"label": "Ontdek het zelf: word lid →"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Onze kracht"
+		},
+		{
+			"slug": "met-welke-problemen-worstelt-soli",
+			"q": "Met welke problemen worstelt Soli?",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur noemt in het vijfjarenplan deze kritieke issues:",
+				{
+					"list": [
+						"Nieuwe leden aantrekken blijkt moeilijk, en bij jeugdleden het moeilijkst.",
+						"De sfeer is niet altijd zoals we willen; het verenigingsgevoel ontbreekt soms.",
+						"Leden zijn niet altijd op de hoogte van wat er speelt.",
+						"Het overheidsbeleid wordt nadeliger: minder subsidie en hogere kosten. De gemeentelijke subsidie vraagt dat minstens de helft van de leden in Velsen woont.",
+						"Het vrijwilligersbestand vergrijst, het sterkst onder de meest actieve vrijwilligers.",
+						"Door de grootte van de vereniging zijn interne communicatie en zichtbaarheid lastig."
+					]
+				},
+				"Bij elk van deze punten kun je helpen: neem een vriend mee naar een repetitie, help een keer mee of vertel het bestuur wat jij merkt."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vertel wat jij merkt →",
+					"subject": "Mijn ervaring met de kritieke issues",
+					"body": "Beste bestuur,\n\nIk las over de problemen waar Soli mee worstelt en deel graag mijn ervaring:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/orkesten-en-groepen/vacatures/",
+					"label": "Help mee als vrijwilliger"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, Kritieke issues"
+		},
+		{
+			"slug": "wat-gaat-het-bestuur-doen-aan-de-cohesie-in-de-vereniging",
+			"q": "Wat gaat het bestuur doen aan de cohesie in de vereniging?",
+			"topics": [
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur wil het verenigingsgevoel versterken door initiatieven te steunen die verenigingsbreed zijn of verschillende groepen samenbrengen. De acties:",
+				{
+					"list": [
+						"elk nieuw lid krijgt een buddy (hoogste prioriteit);",
+						"het JAT nieuw leven inblazen, met leden tot 23 jaar;",
+						"workshops en bijeenkomsten met beroepsmusici, en af en toe samen naar een concert;",
+						"een slogan voor Soli ontwikkelen."
+					]
+				},
+				"Heb je een idee voor een activiteit met meerdere groepen? Mail het bestuur."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Stel een gezamenlijke activiteit voor →",
+					"subject": "Idee voor een verenigingsbrede activiteit",
+					"body": "Beste bestuur,\n\nIk las dat het bestuur werkt aan de band binnen de vereniging. Ik heb een idee voor een activiteit voor de hele vereniging:\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie en acties Cohesie"
+		},
+		{
+			"slug": "hoe-wil-soli-zichtbaarder-worden",
+			"q": "Hoe wil Soli zichtbaarder worden?",
+			"topics": [
+				"beleid-en-toekomst",
+				"communicatie",
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Zichtbaarheid is een van de vijf pijlers. De acties uit het vijfjarenplan:",
+				{
+					"list": [
+						"vaker delen op Facebook en Instagram, vooraf en achteraf: de eerste repetitie, een concert, een JAT-uitje;",
+						"actiever zijn op plekken waar al publiek is: markten, de feestweek, een open dag, een buitenconcert op 5 mei;",
+						"promotieacties zoals play-ins, projectorkesten en proefperiodes, en bijhouden wat werkt;",
+						"voldoende zichtbare optredens van alle groepen;",
+						"vrijwilligersvacatures plaatsen op Vrijwillig Velsen;",
+						"kijken naar de mogelijkheden van de galerij in station Driehuis, naast ons gebouw."
+					]
+				},
+				"Je kunt helpen door een bericht van Soli te delen of je foto’s van een optreden naar de PR te sturen."
+			],
+			"cta": [
+				{
+					"mail": "pr",
+					"label": "Stuur foto’s of een tip naar de PR →",
+					"subject": "Foto’s of tip voor de PR",
+					"body": "Beste PR,\n\nIk heb foto’s of een tip waarmee Soli zichtbaarder kan worden, en deel die graag met jullie:\n\nNaam:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "pr",
+					"label": "Help mee met PR",
+					"subject": "Ik wil helpen met PR",
+					"body": "Beste PR,\n\nIk las dat Soli zichtbaarder wil worden en zou daar graag bij helpen.\n\nNaam:\nWat ik leuk vind (foto’s, schrijven, sociale media):\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie en acties Zichtbaarheid"
+		},
+		{
+			"slug": "wat-betekent-zelfredzaamheid-in-het-vijfjarenplan",
+			"q": "Wat betekent zelfredzaamheid in het vijfjarenplan?",
+			"topics": [
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur wil dat vrijwilligers zelf knopen kunnen doorhakken. Daarom krijgen commissies en contactpersonen duidelijke mandaten en beleidsstukken, en brengt het bestuur vrijwilligers met elkaar in contact om kennis te delen. Zo wil het bestuur de vereniging efficiënter laten werken en vrijwilligers beter steunen.",
+				"Jeugdleden mogen ook zelf dingen organiseren, en het bestuur wil jong en oud meer samenbrengen. Daarnaast gaan de orkesten periodiek evalueren."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag om een mandaat of maatje →",
+					"subject": "Vraag over mandaat of contact met andere vrijwilligers",
+					"body": "Beste bestuur,\n\nIk las over zelfredzaamheid in het vijfjarenplan en heb een vraag over mandaat of contact met andere vrijwilligers:\n\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie en acties Zelfredzaamheid"
+		},
+		{
+			"slug": "welke-digitale-verbeteringen-komen-er",
+			"q": "Welke digitale verbeteringen komen er?",
+			"topics": [
+				"beleid-en-toekomst",
+				"communicatie"
+			],
+			"public": true,
+			"a": [
+				"Met de juiste digitale hulpmiddelen wil het bestuur het vrijwilligerswerk lichter maken. De acties:",
+				{
+					"list": [
+						"de hele route voor wie lid wil worden op de website, met een duidelijke ‘neem contact met mij op’ (hoogste prioriteit). Deze veelgestelde vragen horen daarbij;",
+						"betere internetinfrastructuur in het muziekcentrum;",
+						"een gedigitaliseerde muziekbibliotheek;",
+						"een planningstool waarmee je zelf snel een ruimte in het muziekcentrum reserveert;",
+						"standaardformulieren voor jaarverslag, ALV, ledenadministratie en instrumentenbeheer."
+					]
+				},
+				"Ben je handig met websites, netwerken of scannen? Je hulp is welkom, ook voor een paar uur."
+			],
+			"cta": [
+				{
+					"mail": "voorzitter",
+					"label": "Help mee met digitalisering →",
+					"subject": "Ik wil helpen met digitalisering",
+					"body": "Beste Soli,\n\nIk las over de digitale verbeteringen die eraan komen en zou daar graag bij helpen.\n\nNaam:\nWaar ik handig in ben:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie en acties Digitalisering"
+		},
+		{
+			"slug": "werkt-soli-samen-met-andere-muziekverenigingen",
+			"q": "Werkt Soli samen met andere muziekverenigingen?",
+			"topics": [
+				"beleid-en-toekomst",
+				"bestuur-en-alv"
+			],
+			"public": true,
+			"a": [
+				"Soli is aangesloten bij de Muziekorganisatie Noord-Holland en Utrecht (MNHU), en bij de culturele stichting De Velser Gemeenschap, die onder meer koffieconcerten en play-ins organiseert. Soli kan niet alles zelf en zoekt daarom ook samenwerking met derde partijen.",
+				"In het vijfjarenplan staan nieuwe stappen: inventariseren welke muziekverenigingen er in Kennemerland zijn, een meet & greet met hun besturen, en contact zoeken met orkesten die stoppen. Speelde je in een orkest dat is opgeheven, dan ben je welkom bij Soli."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Breng ons in contact →",
+					"subject": "Contact met een andere vereniging",
+					"body": "Beste bestuur,\n\nIk las dat Soli samenwerkt met andere muziekverenigingen. Ik zou jullie graag in contact brengen met:\n\nVereniging of orkest:\nContactpersoon:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "opleidingen",
+					"label": "Mijn orkest stopt, kan ik bij Soli?",
+					"subject": "Mijn orkest stopt",
+					"body": "Beste Soli,\n\nMijn orkest stopt helaas en ik zoek een nieuwe plek om te spelen. Ik zou graag een keer bij Soli komen meespelen.\n\nNaam:\nInstrument:\nHuidig orkest:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, overige acties"
+		},
+		{
+			"slug": "waar-repeteert-soli",
+			"q": "Waar repeteert Soli?",
+			"topics": [
+				"muziekcentrum",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Alle repetities, lessen en veel concerten zijn in het Soli Muziekcentrum, Kerkpad 83, 2071 CX Santpoort-Noord. Het ligt pal naast station Driehuis, en je komt er met de trein, de fiets of de auto.",
+				"Naast de concertzaal heeft het gebouw kleinere ruimtes, waaronder de spiegelzaal waar het TwirlTeam traint, en een uitgebreide muziekbibliotheek."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/muziekcentrum/",
+					"label": "Route naar het muziekcentrum →"
+				}
+			]
+		},
+		{
+			"slug": "kan-ik-het-muziekcentrum-huren",
+			"q": "Kan ik het muziekcentrum huren?",
+			"topics": [
+				"muziekcentrum"
+			],
+			"public": true,
+			"a": [
+				"Voor een vergadering, een repetitie of een cursus kun je de grote zaal of de spiegelzaal per dagdeel huren. Vraag de beheercommissie naar de beschikbaarheid en de prijs. De huurinkomsten dragen flink bij aan de begroting van de vereniging.",
+				"Feesten en partijen voor externen staat de gebruiksvergunning niet toe. Soli wil de horeca ook geen concurrentie aandoen."
+			],
+			"cta": [
+				{
+					"mail": "muziekcentrum",
+					"label": "Vraag de beschikbaarheid op →",
+					"subject": "Huur Soli Muziekcentrum",
+					"body": "Beste beheercommissie,\n\nIk las dat het Soli Muziekcentrum te huur is en zou het graag huren.\n\nWaarvoor:\nDatum en tijd:\nAantal personen:\nGewenste ruimte:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 7"
+		},
+		{
+			"slug": "mag-ik-als-lid-een-ruimte-gebruiken-om-te-oefenen-of-te-vergaderen",
+			"q": "Mag ik als lid een ruimte gebruiken om te oefenen of te vergaderen?",
+			"topics": [
+				"muziekcentrum",
+				"beleid-en-toekomst"
+			],
+			"public": false,
+			"a": [
+				"Je mag het muziekcentrum alleen gebruiken als iemand van de beheercommissie akkoord heeft gegeven. Vraag het dus voordat je een ruimte gebruikt voor een sectierepetitie, een vergadering of een les.",
+				"Het vijfjarenplan noemt een planningstool waarmee je straks zelf snel een ruimte reserveert, zodat we het gebouw optimaal gebruiken."
+			],
+			"cta": [
+				{
+					"mail": "muziekcentrum",
+					"label": "Vraag een ruimte aan →",
+					"subject": "Aanvraag ruimte muziekcentrum",
+					"body": "Beste beheercommissie,\n\nIk ben lid van Soli en zou graag een ruimte in het muziekcentrum gebruiken.\n\nWaarvoor:\nDatum en tijd:\nGewenste ruimte:\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 7; Vijfjarenplan 2024-2029, actie Digitalisering"
+		},
+		{
+			"slug": "wie-onderhoudt-het-muziekcentrum",
+			"q": "Wie onderhoudt het muziekcentrum?",
+			"topics": [
+				"muziekcentrum",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"De beheercommissie exploiteert en onderhoudt het gebouw: verhuur, onderhoud, advies over vernieuwing en de bar. Uitgaven boven € 500 keurt het bestuur goed. Vrijwilligers doen het meeste werk, op de sop- en klusdagen samen met alle leden.",
+				"Kun je klussen of schilderen, of weet je veel van installaties? De beheercommissie kan je goed gebruiken."
+			],
+			"cta": [
+				{
+					"mail": "muziekcentrum",
+					"label": "Help de beheercommissie →",
+					"subject": "Ik wil helpen bij het muziekcentrum",
+					"body": "Beste beheercommissie,\n\nIk las wie het muziekcentrum onderhoudt en zou daar graag bij helpen.\n\nNaam:\nWaar ik handig in ben:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "kan-ik-soli-boeken-voor-een-optreden",
+			"q": "Kan ik Soli boeken voor een optreden?",
+			"topics": [
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Particulieren, bedrijven en organisaties kunnen het Harmonieorkest, het Klein Orkest, het opleidingsorkest, de Slagwerkgroep of het TwirlTeam inhuren. Voor speciale gelegenheden zijn er het Marsorkest, de Pietenband, de Funband, het Stil Orkest en de kerstensembles.",
+				"Elke groep heeft vaste richtprijzen, met een lager tarief voor niet-commerciële optredens. Reiskosten komen erbij. Vertel ons de gelegenheid, de datum en de locatie, dan krijg je een voorstel."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag een optreden aan →",
+					"subject": "Aanvraag optreden",
+					"body": "Beste Soli,\n\nIk zou Soli graag boeken voor een optreden en hoor graag wat de mogelijkheden zijn.\n\nGelegenheid:\nDatum:\nLocatie:\nGewenste bezetting (indien bekend):\nCommercieel of niet-commercieel:\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/vereniging/pr-en-boekingen/",
+					"label": "Meer over boekingen"
+				}
+			]
+		},
+		{
+			"slug": "welke-concerten-geeft-soli",
+			"q": "Welke concerten geeft Soli?",
+			"topics": [
+				"optredens-en-boekingen"
+			],
+			"public": true,
+			"a": [
+				"Vaste momenten in het jaar zijn het voorjaarsconcert, waar alle groepen aan bod komen, en het kerstconcert op tweede kerstdag. De opleidingsgroepen presenteren zich aan het eind van het seizoen, en de groepen spelen bij koffieconcerten van De Velser Gemeenschap, festivals, marsen en feesten.",
+				"Vrienden van Soli krijgen korting op het voorjaarsconcert."
+			],
+			"cta": [
+				{
+					"href": "/agenda/",
+					"label": "Bekijk de concertagenda →"
+				},
+				{
+					"href": "/vereniging/vrienden-van-soli/",
+					"label": "Word Vriend van Soli"
+				}
+			]
+		},
+		{
+			"slug": "hoe-word-ik-vriend-van-soli",
+			"q": "Hoe word ik Vriend van Soli?",
+			"topics": [
+				"steunen"
+			],
+			"public": true,
+			"a": [
+				"Vrienden van Soli (in de statuten begunstigers) steunen de vereniging met minimaal € 15 per jaar; meer mag altijd. Je maakt het over op NL45 RABO 0145 8564 96 ten name van Muziekvereniging Soli.",
+				"Je krijgt korting op het voorjaarsconcert, minstens drie keer per jaar informatie over activiteiten waarvoor we je uitnodigen, en speciale acties voor vrienden. Je mag ook de Algemene Ledenvergadering bijwonen.",
+				"Vraag opa, oma of de buren van een jeugdlid of ze al vriend zijn."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/vrienden-van-soli/",
+					"label": "Word Vriend van Soli →"
+				},
+				{
+					"mail": "ledenadministratie",
+					"label": "Meld je aan als vriend",
+					"subject": "Aanmelding Vriend van Soli",
+					"body": "Beste Soli,\n\nIk las over de Vrienden van Soli en word graag Vriend.\n\nNaam:\nAdres:\nE-mail:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 3; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 4"
+		},
+		{
+			"slug": "hoe-kan-ik-soli-verder-steunen",
+			"q": "Hoe kan ik Soli verder steunen?",
+			"topics": [
+				"steunen"
+			],
+			"public": true,
+			"a": [
+				"Je kunt Soli op verschillende manieren steunen:",
+				{
+					"list": [
+						"een eenmalige of periodieke gift;",
+						"sponsoring door je bedrijf, bijvoorbeeld van een concert of nieuwe instrumenten;",
+						"je stem bij acties zoals Rabo ClubSupport;",
+						"hyacintenbollen kopen als een lid aanbelt;",
+						"een kaartje kopen voor een concert, en iemand meenemen."
+					]
+				},
+				"Soli heeft geen ANBI-status. Wil je weten wat dat betekent voor de fiscale aftrek van je gift, vraag het de penningmeester of je belastingadviseur."
+			],
+			"cta": [
+				{
+					"href": "/steun/",
+					"label": "Bekijk hoe je kunt steunen →"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Bespreek sponsoring",
+					"subject": "Sponsoring Soli",
+					"body": "Beste Soli,\n\nIk zou Soli graag steunen en hoor graag wat de mogelijkheden voor sponsoring zijn.\n\nNaam:\nBedrijf:\nTelefoon:\n\nMet vriendelijke groet,"
+				}
+			]
+		},
+		{
+			"slug": "hoe-zorgt-soli-voor-een-veilige-vereniging",
+			"q": "Hoe zorgt Soli voor een veilige vereniging?",
+			"topics": [
+				"veiligheid-en-privacy",
+				"kinderen-en-jeugd"
+			],
+			"public": true,
+			"a": [
+				"Soli werkt met de toolkit In veilige handen van de Vereniging Nederlandse Organisaties Vrijwilligerswerk. Bij Soli houdt dat in:",
+				{
+					"list": [
+						"omgangsregels waar iedereen die Soli bezoekt zich aan houdt;",
+						"een zorgvuldig aannamebeleid voor dirigenten, instructeurs en vrijwilligers;",
+						"iedere dirigent, instructeur en vrijwilliger tekent de gedragscode en vraagt een Verklaring Omtrent Gedrag (VOG) aan;",
+						"ten minste twee vertrouwenspersonen;",
+						"een meldprotocol, en registratie bij de Stichting Tuchtrecht Vrijwilligerswerk."
+					]
+				}
+			],
+			"cta": [
+				{
+					"href": "/vereniging/in-veilige-handen/",
+					"label": "Lees over In veilige handen →"
+				},
+				{
+					"href": "/vereniging/in-veilige-handen/omgangsregels/",
+					"label": "Bekijk de omgangsregels"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8"
+		},
+		{
+			"slug": "bij-wie-kan-ik-terecht-als-ik-me-niet-veilig-of-prettig-voel",
+			"q": "Bij wie kan ik terecht als ik me niet veilig of prettig voel?",
+			"topics": [
+				"veiligheid-en-privacy"
+			],
+			"public": true,
+			"a": [
+				"Pesten, intimidatie, ongewenste aanrakingen en discriminatie horen niet bij Soli. Vraag eerst degene die je hindert ermee te stoppen. Lukt dat niet, of durf je dat niet, vraag dan iemand anders om hulp.",
+				"De vertrouwenspersonen luisteren vertrouwelijk en helpen je bij de volgende stap. Hun contactgegevens staan op <a href=\"/vereniging/in-veilige-handen/\">de pagina In veilige handen</a> (log in om ze te zien). Je kunt ook bij je contactpersoon of een bestuurslid terecht. In het meldprotocol lees je wat er daarna gebeurt."
+			],
+			"cta": [
+				{
+					"href": "/vereniging/in-veilige-handen/",
+					"label": "Naar de vertrouwenspersonen →"
+				},
+				{
+					"href": "/vereniging/in-veilige-handen/meldprotocol/",
+					"label": "Lees het meldprotocol"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8"
+		},
+		{
+			"slug": "moet-ik-een-vog-aanvragen",
+			"q": "Moet ik een VOG aanvragen?",
+			"topics": [
+				"veiligheid-en-privacy",
+				"meedoen"
+			],
+			"public": true,
+			"a": [
+				"Iedere dirigent, instructeur en vrijwilliger tekent de gedragscode van de NOV. Daarmee geef je het bestuur toestemming om bij Justis een Verklaring Omtrent Gedrag (VOG) voor je aan te vragen.",
+				"Ga je als vrijwilliger aan de slag en heb je nog geen VOG-verzoek gekregen? Meld je bij het secretariaat."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Vraag je VOG aan →",
+					"subject": "VOG aanvragen",
+					"body": "Beste secretariaat,\n\nIk ben (nieuwe) vrijwilliger bij Soli en heb nog geen VOG. Zouden jullie me willen helpen die aan te vragen?\n\nNaam:\nTaak of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8"
+		},
+		{
+			"slug": "worden-er-foto-s-van-mij-gepubliceerd",
+			"q": "Worden er foto’s van mij gepubliceerd?",
+			"topics": [
+				"veiligheid-en-privacy",
+				"communicatie"
+			],
+			"public": true,
+			"a": [
+				"Bij evenementen waar Soli een rol speelt, maken we foto’s, en de pers mag dat ook. Met je aanmelding als lid ga je akkoord met publicatie van foto’s die bij verenigingsactiviteiten worden gemaakt. We plaatsen alleen foto’s van optredens, repetities en andere activiteiten, en nooit foto’s die compromitterend kunnen zijn.",
+				"Sta je herkenbaar op een foto en wil je dat niet? Laat het weten. Dan maken we je onherkenbaar of verwijderen we de foto meteen.",
+				"Je mag zelf foto’s maken. Wil je een foto van een ander lid publiceren, vraag die persoon dan eerst om toestemming; dat eist de AVG."
+			],
+			"cta": [
+				{
+					"mail": "pr",
+					"label": "Laat een foto verwijderen →",
+					"subject": "Verzoek foto verwijderen",
+					"body": "Beste PR,\n\nIk zag een foto van mij op een kanaal van Soli. Zouden jullie die willen verwijderen, of mij onherkenbaar willen maken?\n\nWaar staat de foto (link):\nNaam:\n\nMet vriendelijke groet,"
+				},
+				{
+					"mail": "pr",
+					"label": "Deel je foto’s met de PR",
+					"subject": "Foto’s voor de PR",
+					"body": "Beste PR,\n\nIk heb foto’s gemaakt van een optreden of activiteit van Soli en deel die graag met jullie.\n\nWelke activiteit:\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 9"
+		},
+		{
+			"slug": "wat-doet-soli-met-mijn-persoonsgegevens",
+			"q": "Wat doet Soli met mijn persoonsgegevens?",
+			"topics": [
+				"veiligheid-en-privacy",
+				"lidmaatschap"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur houdt een register bij met de namen en adressen van alle leden, zoals de statuten voorschrijven. We gebruiken je gegevens voor de ledenadministratie, de contributie, de uitnodiging voor de ALV en nieuws over je groep. Binnen het bestuur is één persoon aanspreekpunt voor privacy.",
+				"Wil je weten welke gegevens we van je hebben, of iets laten aanpassen? Lees <a href=\"/privacy/\">het privacyreglement</a> of mail de ledenadministratie."
+			],
+			"cta": [
+				{
+					"href": "/privacy/",
+					"label": "Lees het privacyreglement →"
+				},
+				{
+					"mail": "ledenadministratie",
+					"label": "Vraag je gegevens op",
+					"subject": "Inzage persoonsgegevens",
+					"body": "Beste ledenadministratie,\n\nIk zou graag willen weten welke persoonsgegevens Soli van mij bewaart. Zouden jullie me een overzicht willen sturen?\n\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 2"
+		},
+		{
+			"slug": "hoe-blijf-ik-op-de-hoogte-van-wat-er-speelt",
+			"q": "Hoe blijf ik op de hoogte van wat er speelt?",
+			"topics": [
+				"communicatie"
+			],
+			"public": true,
+			"a": [
+				"Het bestuur weet dat leden niet altijd horen wat er speelt, en wil de interne communicatie en transparantie verbeteren. Je vindt het nieuws:",
+				{
+					"list": [
+						"op <a href=\"/nieuws/\">de nieuwspagina</a> en in <a href=\"/agenda/\">de agenda</a>;",
+						"in de mededelingen op <a href=\"/mijn-pagina/\">Mijn Soli</a> (voor leden);",
+						"op de Facebook- en Instagrampagina van Muziekvereniging Soli;",
+						"via de contactpersoon van je groep."
+					]
+				},
+				"Hoorde je iets te laat? Laat het weten, dan zoeken wij uit waar de informatie bleef hangen."
+			],
+			"cta": [
+				{
+					"href": "/nieuws/",
+					"label": "Lees het laatste nieuws →"
+				},
+				{
+					"mail": "secretariaat",
+					"label": "Ik mis informatie",
+					"subject": "Ik mis informatie",
+					"body": "Beste Soli,\n\nIk had graag eerder iets gehoord over het volgende, en ik denk dat anderen dat ook zouden willen:\n\nNaam:\nOrkest of groep:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Vijfjarenplan 2024-2029, strategie Zichtbaarheid"
+		},
+		{
+			"slug": "wie-mag-namens-soli-spreken-op-sociale-media",
+			"q": "Wie mag namens Soli spreken op sociale media?",
+			"topics": [
+				"communicatie"
+			],
+			"public": true,
+			"a": [
+				"Alleen officiële kanalen met de titel “Muziekvereniging Soli” spreken namens de vereniging. Een bestuurslid is verantwoordelijk voor de officiële communicatie en bepaalt wie er berichten mag plaatsen. Als lid mag je zelf over Soli posten en berichten van Soli delen, en daar help je de vereniging mee.",
+				"Wil je dat er iets over jouw groep op de website of sociale media komt? Stuur het naar de PR."
+			],
+			"cta": [
+				{
+					"mail": "pr",
+					"label": "Stuur een bericht naar de PR →",
+					"subject": "Bericht voor website of sociale media",
+					"body": "Beste PR,\n\nIk heb nieuws dat volgens mij goed op de website of sociale media van Soli past, namelijk:\n\nWanneer:\nFoto’s (in de bijlage):\nNaam:\n\nMet vriendelijke groet,"
+				}
+			],
+			"bron": "Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 9"
+		},
+		{
+			"slug": "ik-heb-een-vraag-die-hier-niet-tussen-staat-wie-helpt-me",
+			"q": "Ik heb een vraag die hier niet tussen staat. Wie helpt me?",
+			"topics": [
+				"communicatie",
+				"lid-worden"
+			],
+			"public": true,
+			"a": [
+				"Mail <a href=\"mailto:secretariaat@soli.nl\">secretariaat@soli.nl</a>, dan zorgen wij dat je vraag bij de juiste persoon komt. Met vragen over lessen en lid worden kun je meteen terecht bij <a href=\"mailto:opleidingen@soli.nl\">opleidingen@soli.nl</a>.",
+				"Komt jouw vraag vaker voor? Dan zetten we hem in deze lijst."
+			],
+			"cta": [
+				{
+					"mail": "secretariaat",
+					"label": "Stel je vraag →",
+					"subject": "Vraag aan Soli",
+					"body": "Beste Soli,\n\nIk heb een vraag die ik niet tussen de veelgestelde vragen kon vinden. Zouden jullie me willen helpen? Mijn vraag:\n\n\nMet vriendelijke groet,"
+				},
+				{
+					"href": "/contact/",
+					"label": "Bekijk alle contactgegevens"
+				}
+			]
+		}
+	]
+}

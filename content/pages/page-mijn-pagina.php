@@ -2,7 +2,7 @@
 /**
  * Mijn Soli
  *
- * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, taken uit wp-soli-taken-plugin en de FAQ uit wp-soli-faq-plugin. Gebruik het paginacanvas-sjabloon.
+ * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, taken uit wp-soli-taken-plugin; onderaan een verwijzing naar de pagina Veelgestelde vragen. Gebruik het paginacanvas-sjabloon.
  *
  * @package Soli_Gutenberg_Theme
  */
@@ -190,12 +190,4 @@
 </section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","align":"full","backgroundColor":"sand","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"}}} -->
-<section class="wp-block-group alignfull has-sand-background-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
-	<!-- wp:heading {"level":2,"fontSize":"xx-large"} -->
-	<h2 class="wp-block-heading has-xx-large-font-size"><?php esc_html_e( 'Veelgestelde vragen', 'soli-gutenberg-theme' ); ?></h2>
-	<!-- /wp:heading -->
-
-	<!-- wp:soli-faq/search /-->
-</section>
-<!-- /wp:group -->
+<!-- wp:pattern {"slug":"soli-gutenberg-theme/faq-teaser"} /-->

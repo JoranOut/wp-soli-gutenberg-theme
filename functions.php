@@ -21,6 +21,7 @@ require_once get_template_directory() . '/includes/class-placeholder-image.php';
 require_once get_template_directory() . '/includes/class-dino-image.php';
 require_once get_template_directory() . '/includes/class-site-initializer.php';
 require_once get_template_directory() . '/includes/class-main-menu.php';
+require_once get_template_directory() . '/includes/class-faq-installer.php';
 require_once get_template_directory() . '/includes/class-setup-screen.php';
 require_once get_template_directory() . '/includes/class-attachment-info.php';
 require_once get_template_directory() . '/includes/class-members-only.php';

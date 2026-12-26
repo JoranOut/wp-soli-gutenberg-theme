@@ -18,7 +18,9 @@
     "env:start": "node bin/wp-env-start.js",
     "env:stop": "wp-env stop",
     "env:reset": "wp-env clean all && node bin/wp-env-start.js",
-    "publish": "npm run build && node ./publish.js"
+    "publish": "npm run build && node ./publish.js",
+    "faq:build": "node bin/build-faqs.mjs",
+    "faq:sheet": "node bin/build-faq-sheet.mjs"
   },
   "engines": {
     "node": ">=24"

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle veelgestelde vragen · Soli</title>
+<style>
+	:root {
+		--maroon: #7a1f2b; --maroon-dark: #5a1620; --gold: #c9a24a; --ink: #1a1a2e; --muted: #5a5a5e;
+		--cream: #faf6ee; --paper: #f5efe6; --sand: #e8dcc6; --line: #e6e2da; --ok: #2f6b3a; --changed: #fff4cc;
+	}
+	* { box-sizing: border-box; }
+	body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--cream); }
+	header { position: sticky; top: 0; z-index: 5; background: var(--maroon); color: #fff; padding: .75rem 1.25rem; box-shadow: 0 2px 8px rgb(0 0 0 / .15); }
+	header h1 { margin: 0 0 .5rem; font-size: 1.15rem; font-weight: 650; }
+	.bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+	.bar input[type=search], .bar select { font: inherit; font-size: .9rem; padding: .35rem .6rem; border: 0; border-radius: 6px; min-width: 12rem; }
+	.progress { margin-left: auto; font-size: .9rem; white-space: nowrap; }
+	.progress meter { width: 8rem; vertical-align: middle; }
+	button, .button { font: inherit; font-size: .85rem; cursor: pointer; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 6px; padding: .35rem .7rem; text-decoration: none; }
+	button:hover { border-color: var(--maroon); }
+	header button { border-color: transparent; }
+	header button.primary { background: var(--gold); color: var(--ink); font-weight: 650; }
+	main { max-width: 60rem; margin: 0 auto; padding: 1.25rem; }
+	.intro { background: #fff; border: 1px solid var(--sand); border-radius: 8px; padding: .9rem 1.1rem; margin-bottom: 1.25rem; font-size: .95rem; }
+	.intro ol { margin: .4rem 0 0; padding-left: 1.3rem; }
+	.intro code { background: var(--paper); padding: 0 .3rem; border-radius: 4px; }
+	.faq { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+	.faq.ok { border-color: var(--ok); }
+	.faq.ok .num::before { content: '✓ '; color: var(--ok); font-weight: 700; }
+	.faq.removed { opacity: .55; }
+	.faq.removed .body { display: none; }
+	.head { display: flex; gap: .75rem; align-items: baseline; }
+	.num { color: var(--muted); font-size: .85rem; min-width: 2rem; }
+	.q { flex: 1; font-size: 1.15rem; font-weight: 650; color: var(--maroon-dark); }
+	.meta { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; margin: .5rem 0 .75rem 2.75rem; font-size: .85rem; color: var(--muted); }
+	.meta code { font-size: .8rem; }
+	.body { margin-left: 2.75rem; }
+	.label { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: .8rem 0 .25rem; }
+	[contenteditable] { outline: none; border-radius: 4px; padding: .1rem .3rem; margin: 0 -.3rem; transition: background .15s; }
+	[contenteditable]:hover { background: var(--paper); }
+	[contenteditable]:focus { background: #fff; box-shadow: 0 0 0 2px var(--gold); }
+	.changed { background: var(--changed) !important; }
+	.part { position: relative; margin: .35rem 0; padding-right: 4.5rem; }
+	.part > .tools { position: absolute; top: 0; right: 0; }
+	.part p { margin: 0; }
+	.part ul { margin: 0; padding-left: 1.4rem; }
+	.part li { margin: .15rem 0; }
+	.tools { display: inline-flex; gap: .25rem; margin-left: .3rem; opacity: 0; transition: opacity .15s; }
+	.part:hover > .tools, li:hover > .tools, .cta:hover .tools { opacity: 1; }
+	.tools button, .add { font-size: .75rem; padding: .05rem .45rem; color: var(--muted); }
+	.adds { display: flex; gap: .4rem; margin-top: .4rem; }
+	.cta { display: grid; grid-template-columns: 7rem 1fr; gap: .3rem .6rem; align-items: center; background: var(--paper); border-radius: 8px; padding: .6rem .8rem; margin: .4rem 0; font-size: .9rem; }
+	.cta input, .cta textarea, .bron, textarea.note { font: inherit; font-size: .9rem; width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: .3rem .5rem; background: #fff; }
+	.cta textarea { resize: vertical; }
+	.cta .first { font-weight: 650; }
+	.chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+	.chip { font-size: .8rem; border: 1px solid var(--line); border-radius: 999px; padding: .1rem .55rem; cursor: pointer; user-select: none; background: #fff; }
+	.chip.on { background: var(--maroon); border-color: var(--maroon); color: #fff; }
+	.review { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; align-items: center; border-top: 1px solid var(--line); margin-top: 1rem; padding-top: .75rem; }
+	.review label { display: inline-flex; gap: .35rem; align-items: center; cursor: pointer; font-size: .9rem; }
+	.review .okbox { font-weight: 650; color: var(--ok); }
+	textarea.note { margin-top: .4rem; min-height: 2.6rem; }
+	.warn { color: #9a3412; font-size: .8rem; font-weight: 600; }
+	.empty { text-align: center; color: var(--muted); padding: 3rem 0; }
+	.toast { position: fixed; bottom: 1.25rem; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: .5rem 1rem; border-radius: 8px; font-size: .9rem; opacity: 0; transition: opacity .2s; pointer-events: none; }
+	.toast.show { opacity: 1; }
+	a { color: var(--maroon); }
+	@media print {
+		header, .intro, .tools, .adds, .review button, .cta input[type=text]:not(.first) { display: none !important; }
+		.faq { break-inside: avoid; border: 0; border-bottom: 1px solid #ccc; border-radius: 0; }
+		body { background: #fff; }
+	}
+</style>
+</head>
+<body>
+<header>
+	<h1>Controle veelgestelde vragen</h1>
+	<div class="bar">
+		<input type="search" id="search" placeholder="Zoek in vragen en antwoorden…">
+		<select id="topic"><option value="">Alle onderwerpen</option></select>
+		<select id="status">
+			<option value="">Alle vragen</option>
+			<option value="todo">Nog niet gecontroleerd</option>
+			<option value="ok">Gecontroleerd</option>
+			<option value="changed">Aangepast</option>
+			<option value="note">Met opmerking</option>
+			<option value="removed">Geschrapt</option>
+			<option value="private">Alleen voor leden</option>
+		</select>
+		<button class="primary" id="download" title="Sla het bestand op als content/faqs/faqs-bron.json">Download faqs-bron.json</button>
+		<button id="notes">Kopieer opmerkingen</button>
+		<button id="reset">Alles terugzetten</button>
+		<select id="site" title="Waar opent Bekijk op de site?">
+			<option value="https://soli.nl">soli.nl</option>
+			<option value="https://dev.soli.nl">dev.soli.nl</option>
+			<option value="http://localhost:8902">localhost:8902</option>
+		</select>
+		<span class="progress"><span id="count"></span> <meter id="meter" min="0" max="1" value="0"></meter></span>
+	</div>
+</header>
+<main>
+	<div class="intro">
+		<strong>Zo werkt het.</strong> Klik in een tekst en typ je verbetering. Aangepaste tekst wordt geel. Je werk blijft in deze browser bewaard, ook als je het venster sluit.
+		<ol>
+			<li>Lees een vraag, verbeter wat niet klopt en vink <em>Gecontroleerd</em> aan. Twijfel je? Schrijf het bij <em>Opmerking</em>.</li>
+			<li>Klaar? Klik <strong>Download faqs-bron.json</strong> en zet het bestand in <code>content/faqs/</code> van het thema. Draai daarna <code>npm run faq:build</code>. Of stuur het bestand naar wie de site beheert.</li>
+			<li>Opmerkingen zonder tekstwijziging? <strong>Kopieer opmerkingen</strong> zet ze als lijst op je klembord.</li>
+		</ol>
+		Een link maak je door tekst te selecteren en <code>Ctrl/⌘ + K</code> te drukken. De knoppen onderaan een antwoord openen een mail met het onderwerp en de tekst die je hier ziet.
+	</div>
+	<div id="list"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const SOURCE = /*DATA*/null;
+const VERSION = '/*VERSION*/';
+const KEY = 'soli-faq-controle';
+const SITE_KEY = 'soli-faq-controle-site';
+const site = () => document.getElementById( 'site' ).value;
+
+const clone = ( o ) => JSON.parse( JSON.stringify( o ) );
+const original = new Map( SOURCE.faqs.map( ( f ) => [ f.slug, f ] ) );
+const topicName = new Map( SOURCE.topics.map( ( t ) => [ t.slug, t.name ] ) );
+
+let state = { edits: {}, review: {} };
+try {
+	const saved = JSON.parse( localStorage.getItem( KEY ) );
+	if ( saved?.edits ) state = saved;
+} catch ( e ) {}
+// A rebuilt sheet carries new texts: the notes and deletions sent in are handled, and edits to removed questions or fields go.
+if ( state.version !== VERSION ) {
+	for ( const slug of Object.keys( state.edits ) ) {
+		if ( original.has( slug ) ) delete state.edits[ slug ].kort;
+		else delete state.edits[ slug ];
+	}
+	for ( const [ slug, rv ] of Object.entries( state.review ) ) {
+		if ( original.has( slug ) ) Object.assign( rv, { note: '', removed: false } );
+		else delete state.review[ slug ];
+	}
+	state.version = VERSION;
+	localStorage.setItem( KEY, JSON.stringify( state ) );
+}
+
+const current = ( slug ) => state.edits[ slug ] ?? original.get( slug );
+const review = ( slug ) => ( state.review[ slug ] ??= { ok: false, note: '', removed: false } );
+const isChanged = ( slug ) => !! state.edits[ slug ] && JSON.stringify( state.edits[ slug ] ) !== JSON.stringify( original.get( slug ) );
+
+const save = () => {
+	localStorage.setItem( KEY, JSON.stringify( state ) );
+	updateCount();
+};
+
+const edit = ( slug, mutate ) => {
+	const faq = clone( current( slug ) );
+	mutate( faq );
+	if ( JSON.stringify( faq ) === JSON.stringify( original.get( slug ) ) ) {
+		delete state.edits[ slug ];
+	} else {
+		state.edits[ slug ] = faq;
+	}
+	save();
+	document.querySelector( `[data-slug="${ slug }"] .q` )?.closest( '.faq' ).classList.toggle( 'is-changed', isChanged( slug ) );
+};
+
+// Keeps only text, links, <em> and <strong>; browsers add spans, divs and &nbsp; while editing.
+const clean = ( el ) => {
+	const walk = ( node ) => [ ...node.childNodes ].map( ( n ) => {
+		if ( n.nodeType === 3 ) return n.textContent.replace( /&/g, '&amp;' ).replace( /</g, '&lt;' ).replace( />/g, '&gt;' );
+		if ( n.nodeType !== 1 ) return '';
+		const inner = walk( n );
+		const tag = n.tagName.toLowerCase();
+		if ( tag === 'a' && n.getAttribute( 'href' ) ) return `<a href="${ n.getAttribute( 'href' ).replace( /"/g, '&quot;' ) }">${ inner }</a>`;
+		if ( tag === 'em' || tag === 'i' ) return `<em>${ inner }</em>`;
+		if ( tag === 'strong' || tag === 'b' ) return `<strong>${ inner }</strong>`;
+		if ( tag === 'br' ) return ' ';
+		return inner;
+	} ).join( '' );
+	return walk( el ).replace( /\u00a0/g, ' ' ).replace( /\s+/g, ' ' ).trim();
+};
+
+const h = ( tag, attrs = {}, ...kids ) => {
+	const el = document.createElement( tag );
+	for ( const [ k, v ] of Object.entries( attrs ) ) {
+		if ( k.startsWith( 'on' ) ) el.addEventListener( k.slice( 2 ), v );
+		else if ( k === 'html' ) el.innerHTML = v;
+		else if ( v !== false && v != null ) el.setAttribute( k, v === true ? '' : v );
+	}
+	el.append( ...kids.flat().filter( ( k ) => k != null ) );
+	return el;
+};
+
+const warnings = ( faq ) => {
+	const text = JSON.stringify( faq );
+	const out = [];
+	if ( /[—–]/.test( text ) ) out.push( 'bevat een gedachtestreepje' );
+	if ( ! faq.q.trim().endsWith( '?' ) ) out.push( 'vraag eindigt niet op ?' );
+	if ( ! faq.topics.length ) out.push( 'geen onderwerp' );
+	return out;
+};
+
+// Rich text field; origValue marks it yellow once it differs.
+const rich = ( tag, value, origValue, onSave, attrs = {} ) => {
+	const el = h( tag, { contenteditable: 'true', spellcheck: 'true', html: value, ...attrs } );
+	const mark = () => el.classList.toggle( 'changed', clean( el ) !== ( origValue ?? null ) );
+	mark();
+	el.addEventListener( 'input', () => { onSave( clean( el ) ); mark(); } );
+	el.addEventListener( 'blur', () => { el.innerHTML = clean( el ); } );
+	return el;
+};
+
+const plain = ( value, origValue, onSave, attrs = {} ) => {
+	const el = h( attrs.multiline ? 'textarea' : 'input', { type: 'text', ...attrs, multiline: null } );
+	el.value = value ?? '';
+	if ( attrs.multiline ) el.rows = Math.max( 3, el.value.split( '\n' ).length + 1 );
+	const mark = () => el.classList.toggle( 'changed', el.value !== ( origValue ?? '' ) );
+	mark();
+	el.addEventListener( 'input', () => { onSave( el.value ); mark(); } );
+	return el;
+};
+
+const mailHref = ( c ) => `mailto:${ c.mail }@soli.nl?subject=${ encodeURIComponent( c.subject ) }${ c.body ? `&body=${ encodeURIComponent( c.body ) }` : '' }`;
+
+const render = ( slug, index ) => {
+	const faq = current( slug );
+	const orig = original.get( slug );
+	const rv = review( slug );
+	const card = h( 'article', { class: 'faq', 'data-slug': slug } );
+	const refresh = () => card.replaceWith( render( slug, index ) );
+
+	card.classList.toggle( 'ok', rv.ok );
+	card.classList.toggle( 'removed', rv.removed );
+
+	const warn = warnings( faq );
+	card.append(
+		h( 'div', { class: 'head' },
+			h( 'span', { class: 'num' }, `${ index + 1 }.` ),
+			rich( 'div', faq.q, orig?.q, ( v ) => edit( slug, ( f ) => { f.q = v; } ), { class: 'q' } ),
+		),
+		h( 'div', { class: 'meta' },
+			h( 'span', {}, faq.public ? 'Openbaar' : 'Alleen voor leden' ),
+			h( 'code', {}, slug ),
+			h( 'a', { href: `${ site() }/faq/${ slug }/`, target: '_blank', rel: 'noopener', class: 'site-link' }, 'Bekijk op de site ↗' ),
+			warn.length ? h( 'span', { class: 'warn' }, '⚠ ' + warn.join( ', ' ) ) : null,
+		),
+	);
+
+	const body = h( 'div', { class: 'body' } );
+	body.append(
+		h( 'span', { class: 'label' }, 'Antwoord' ),
+	);
+
+	faq.a.forEach( ( part, i ) => {
+		const origPart = orig?.a?.[ i ];
+		const remove = h( 'button', { title: 'Verwijder', onclick: () => { edit( slug, ( f ) => f.a.splice( i, 1 ) ); refresh(); } }, '×' );
+		const up = i > 0 ? h( 'button', { title: 'Omhoog', onclick: () => { edit( slug, ( f ) => f.a.splice( i - 1, 0, f.a.splice( i, 1 )[ 0 ] ) ); refresh(); } }, '↑' ) : null;
+		if ( typeof part === 'string' ) {
+			body.append( h( 'div', { class: 'part' },
+				rich( 'p', part, typeof origPart === 'string' ? origPart : null, ( v ) => edit( slug, ( f ) => { f.a[ i ] = v; } ) ),
+				h( 'span', { class: 'tools' }, up, remove ),
+			) );
+		} else {
+			const ul = h( 'ul' );
+			part.list.forEach( ( item, j ) => {
+				ul.append( h( 'li', {},
+					rich( 'span', item, origPart?.list?.[ j ], ( v ) => edit( slug, ( f ) => { f.a[ i ].list[ j ] = v; } ) ),
+					h( 'span', { class: 'tools' }, h( 'button', { title: 'Verwijder punt', onclick: () => { edit( slug, ( f ) => { f.a[ i ].list.splice( j, 1 ); if ( ! f.a[ i ].list.length ) f.a.splice( i, 1 ); } ); refresh(); } }, '×' ) ),
+				) );
+			} );
+			body.append( h( 'div', { class: 'part' }, ul,
+				h( 'span', { class: 'tools' }, h( 'button', { onclick: () => { edit( slug, ( f ) => f.a[ i ].list.push( 'Nieuw punt' ) ); refresh(); } }, '+ punt' ), up, remove ),
+			) );
+		}
+	} );
+	body.append( h( 'div', { class: 'adds' },
+		h( 'button', { class: 'add', onclick: () => { edit( slug, ( f ) => f.a.push( 'Nieuwe alinea' ) ); refresh(); } }, '+ alinea' ),
+		h( 'button', { class: 'add', onclick: () => { edit( slug, ( f ) => f.a.push( { list: [ 'Nieuw punt' ] } ) ); refresh(); } }, '+ opsomming' ),
+	) );
+
+	body.append( h( 'span', { class: 'label' }, 'Knoppen (de eerste is de hoofdknop)' ) );
+	( faq.cta ?? [] ).forEach( ( c, i ) => {
+		const o = orig?.cta?.[ i ] ?? {};
+		const set = ( key ) => ( v ) => edit( slug, ( f ) => { f.cta[ i ][ key ] = v; } );
+		const test = h( 'a', { class: 'button', target: '_blank', rel: 'noopener', href: c.mail ? mailHref( c ) : new URL( c.href, 'https://soli.nl' ).href }, c.mail ? 'Probeer mail' : 'Open link' );
+		test.addEventListener( 'mouseenter', () => { const cc = current( slug ).cta[ i ]; test.href = cc.mail ? mailHref( cc ) : new URL( cc.href, 'https://soli.nl' ).href; } );
+		const rows = [
+			h( 'span', {}, 'Knoptekst' ), plain( c.label, o.label, set( 'label' ), { class: i === 0 ? 'first' : null } ),
+		];
+		if ( c.mail ) {
+			rows.push(
+				h( 'span', {}, 'Mail naar' ), h( 'span', {}, plain( c.mail, o.mail, set( 'mail' ), { style: 'width:12rem' } ), ' @soli.nl' ),
+				h( 'span', {}, 'Onderwerp' ), plain( c.subject, o.subject, set( 'subject' ) ),
+				h( 'span', {}, 'Tekst in de mail' ), plain( c.body, o.body, set( 'body' ), { multiline: true } ),
+			);
+		} else {
+			rows.push( h( 'span', {}, 'Link' ), plain( c.href, o.href, set( 'href' ) ) );
+		}
+		rows.push( h( 'span' ), h( 'span', { class: 'tools', style: 'opacity:1' }, test,
+			h( 'button', { onclick: () => { edit( slug, ( f ) => { f.cta.splice( i, 1 ); if ( ! f.cta.length ) delete f.cta; } ); refresh(); } }, 'Knop verwijderen' ) ) );
+		body.append( h( 'div', { class: 'cta' }, rows ) );
+	} );
+
+	body.append(
+		h( 'span', { class: 'label' }, 'Onderwerpen' ),
+		h( 'div', { class: 'chips' }, SOURCE.topics.map( ( t ) => h( 'span', {
+			class: 'chip' + ( faq.topics.includes( t.slug ) ? ' on' : '' ),
+			onclick: () => { edit( slug, ( f ) => { f.topics = f.topics.includes( t.slug ) ? f.topics.filter( ( x ) => x !== t.slug ) : [ ...f.topics, t.slug ]; } ); refresh(); },
+		}, t.name ) ) ),
+		h( 'span', { class: 'label' }, 'Bron (regel onder het antwoord, alleen vijfjarenplan, statuten of huishoudelijk reglement; leeg = geen)' ),
+		plain( faq.bron ?? '', orig?.bron ?? '', ( v ) => edit( slug, ( f ) => { if ( v.trim() ) f.bron = v; else delete f.bron; } ), { class: 'bron' } ),
+	);
+	card.append( body );
+
+	const note = h( 'textarea', { class: 'note', placeholder: 'Opmerking (bijvoorbeeld: klopt dit bedrag nog?)' } );
+	note.value = rv.note;
+	note.addEventListener( 'input', () => { rv.note = note.value; save(); } );
+
+	const check = ( key, text, cls ) => {
+		const box = h( 'input', { type: 'checkbox' } );
+		box.checked = rv[ key ];
+		box.addEventListener( 'change', () => { rv[ key ] = box.checked; save(); refresh(); } );
+		return h( 'label', { class: cls }, box, text );
+	};
+	const pub = h( 'input', { type: 'checkbox' } );
+	pub.checked = faq.public;
+	pub.addEventListener( 'change', () => { edit( slug, ( f ) => { f.public = pub.checked; } ); refresh(); } );
+
+	card.append( h( 'div', { class: 'review' },
+		check( 'ok', 'Gecontroleerd', 'okbox' ),
+		h( 'label', {}, pub, 'Openbaar (ook zichtbaar zonder in te loggen)' ),
+		check( 'removed', 'Schrappen', null ),
+		isChanged( slug ) ? h( 'button', { onclick: () => { if ( confirm( 'De wijzigingen in deze vraag terugzetten?' ) ) { delete state.edits[ slug ]; save(); refresh(); } } }, 'Wijzigingen terugzetten' ) : null,
+		h( 'div', { style: 'flex-basis:100%' }, note ),
+	) );
+	return card;
+};
+
+const order = SOURCE.faqs.map( ( f ) => f.slug );
+const list = document.getElementById( 'list' );
+
+const norm = ( s ) => s.normalize( 'NFD' ).replace( /[\u0300-\u036f]/g, '' ).toLowerCase();
+
+const draw = () => {
+	const q = norm( document.getElementById( 'search' ).value.trim() );
+	const topic = document.getElementById( 'topic' ).value;
+	const status = document.getElementById( 'status' ).value;
+	list.replaceChildren();
+	let shown = 0;
+	order.forEach( ( slug, i ) => {
+		const faq = current( slug );
+		const rv = review( slug );
+		if ( q && ! norm( JSON.stringify( faq ).replace( /<[^>]+>/g, ' ' ) ).includes( q ) ) return;
+		if ( topic && ! faq.topics.includes( topic ) ) return;
+		if ( status === 'todo' && ( rv.ok || rv.removed ) ) return;
+		if ( status === 'ok' && ! rv.ok ) return;
+		if ( status === 'changed' && ! isChanged( slug ) ) return;
+		if ( status === 'note' && ! rv.note.trim() ) return;
+		if ( status === 'removed' && ! rv.removed ) return;
+		if ( status === 'private' && faq.public ) return;
+		list.append( render( slug, i ) );
+		shown++;
+	} );
+	if ( ! shown ) list.append( h( 'p', { class: 'empty' }, 'Geen vragen gevonden.' ) );
+};
+
+const updateCount = () => {
+	const done = order.filter( ( s ) => review( s ).ok || review( s ).removed ).length;
+	const changed = order.filter( isChanged ).length;
+	document.getElementById( 'count' ).textContent = `${ done } van ${ order.length } gecontroleerd · ${ changed } aangepast`;
+	document.getElementById( 'meter' ).value = done / order.length;
+};
+
+const toast = ( text ) => {
+	const t = document.getElementById( 'toast' );
+	t.textContent = text;
+	t.classList.add( 'show' );
+	setTimeout( () => t.classList.remove( 'show' ), 2200 );
+};
+
+for ( const t of SOURCE.topics ) {
+	document.getElementById( 'topic' ).append( h( 'option', { value: t.slug }, t.name ) );
+}
+let searchTimer;
+document.getElementById( 'search' ).addEventListener( 'input', () => { clearTimeout( searchTimer ); searchTimer = setTimeout( draw, 150 ); } );
+document.getElementById( 'topic' ).addEventListener( 'change', draw );
+document.getElementById( 'status' ).addEventListener( 'change', draw );
+
+document.getElementById( 'download' ).addEventListener( 'click', () => {
+	const faqs = order.filter( ( s ) => ! review( s ).removed ).map( current );
+	const blob = new Blob( [ JSON.stringify( { topics: SOURCE.topics, faqs }, null, '\t' ) + '\n' ], { type: 'application/json' } );
+	const a = h( 'a', { href: URL.createObjectURL( blob ), download: 'faqs-bron.json' } );
+	a.click();
+	URL.revokeObjectURL( a.href );
+	toast( `${ faqs.length } vragen opgeslagen in faqs-bron.json` );
+} );
+
+document.getElementById( 'notes' ).addEventListener( 'click', async () => {
+	const lines = order.flatMap( ( s, i ) => {
+		const rv = review( s );
+		const out = [];
+		if ( rv.removed ) out.push( `- ${ i + 1 }. ${ current( s ).q } (${ s }): SCHRAPPEN` );
+		if ( rv.note.trim() ) out.push( `- ${ i + 1 }. ${ current( s ).q } (${ s }): ${ rv.note.trim() }` );
+		return out;
+	} );
+	if ( ! lines.length ) return toast( 'Er zijn nog geen opmerkingen' );
+	await navigator.clipboard.writeText( `Opmerkingen bij de veelgestelde vragen:\n\n${ lines.join( '\n' ) }\n` );
+	toast( `${ lines.length } opmerkingen gekopieerd` );
+} );
+
+document.getElementById( 'reset' ).addEventListener( 'click', () => {
+	if ( ! confirm( 'Alle wijzigingen, vinkjes en opmerkingen wissen?' ) ) return;
+	state = { edits: {}, review: {} };
+	localStorage.removeItem( KEY );
+	draw();
+	updateCount();
+} );
+
+// Ctrl/Cmd+K turns the selection into a link; plain-text paste keeps Word markup out.
+document.addEventListener( 'keydown', ( e ) => {
+	if ( ( e.metaKey || e.ctrlKey ) && e.key === 'k' && document.activeElement?.isContentEditable ) {
+		e.preventDefault();
+		const url = prompt( 'Link (bijvoorbeeld /word-lid/ of https://…)' );
+		if ( url ) {
+			document.execCommand( 'createLink', false, url );
+			document.activeElement.dispatchEvent( new Event( 'input' ) );
+		}
+	}
+} );
+document.addEventListener( 'paste', ( e ) => {
+	if ( ! e.target.closest?.( '[contenteditable]' ) ) return;
+	e.preventDefault();
+	document.execCommand( 'insertText', false, e.clipboardData.getData( 'text/plain' ) );
+} );
+
+const siteSelect = document.getElementById( 'site' );
+siteSelect.value = localStorage.getItem( SITE_KEY ) || siteSelect.value;
+siteSelect.addEventListener( 'change', () => {
+	localStorage.setItem( SITE_KEY, siteSelect.value );
+	document.querySelectorAll( '.faq' ).forEach( ( card ) => {
+		card.querySelector( '.site-link' ).href = `${ site() }/faq/${ card.dataset.slug }/`;
+	} );
+} );
+
+draw();
+updateCount();
+</script>
+</body>
+</html>

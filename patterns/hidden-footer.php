@@ -50,6 +50,7 @@
 			<ul style="font-size:14px" class="wp-block-list">
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/' ) ); ?>"><?php esc_html_e( 'Over Soli', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Lid worden', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/veelgestelde-vragen/' ) ); ?>"><?php esc_html_e( 'Veelgestelde vragen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Muziekcentrum', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/eregalerij/' ) ); ?>"><?php esc_html_e( 'Eregalerij', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 			</ul>
