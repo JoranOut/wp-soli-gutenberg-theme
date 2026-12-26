@@ -236,6 +236,10 @@ msgstr "About Soli"
 msgid "Lid worden"
 msgstr "Become a member"
 
+#: patterns/hidden-footer.php:53 includes/class-setup-screen.php
+msgid "Veelgestelde vragen"
+msgstr "Frequently asked questions"
+
 #: patterns/hidden-footer.php:53
 #: patterns/page-vereniging.php:47
 msgid "Muziekcentrum"

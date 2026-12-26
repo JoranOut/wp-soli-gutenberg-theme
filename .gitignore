@@ -22,3 +22,6 @@ skills-lock.json
 cookies.txt
 *.tgz
 test-uploads/
+
+# Generated FAQ check sheet (npm run faq:sheet).
+/faq-controle.html

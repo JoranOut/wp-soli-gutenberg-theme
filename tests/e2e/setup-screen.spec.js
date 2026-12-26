@@ -45,8 +45,8 @@ test.describe( 'Soli setup screen', () => {
 	test( 'reports the seeded site as complete', async ( { admin, page } ) => {
 		await visit( admin );
 
-		// 34 manifest pages + 17 groups + home.
-		await expect( page.getByText( '52 van de 52' ) ).toBeVisible();
+		// 36 manifest pages + 17 groups + home.
+		await expect( page.getByText( '54 van de 54' ) ).toBeVisible();
 
 		// Pages init-pages just created must compare equal to their files,
 		// or every site would list its whole structure as changed.
@@ -357,6 +357,38 @@ test.describe( 'Soli setup screen', () => {
 				data: { content: original },
 			} );
 		}
+	} );
+
+	test( 'creates no taken without the taken plugin', async ( {
+		admin,
+		page,
+	} ) => {
+		// The tests env has no plugins, so soli_taak is not registered.
+		await visit( admin );
+		await page.getByRole( 'button', { name: 'Taken aanmaken' } ).click();
+
+		// Filtered: the floor leg also shows the core update nag as a warning.
+		await expect(
+			page.locator( '.notice-warning', {
+				hasText: 'Geen taken aangemaakt',
+			} )
+		).toContainText( 'activeer eerst de plugin wp-soli-taken-plugin' );
+	} );
+
+	test( 'creates no FAQs without the FAQ plugin', async ( {
+		admin,
+		page,
+	} ) => {
+		await visit( admin );
+		await page
+			.getByRole( 'button', { name: 'Veelgestelde vragen aanmaken' } )
+			.click();
+
+		await expect(
+			page.locator( '.notice-warning', {
+				hasText: 'Geen veelgestelde vragen aangemaakt',
+			} )
+		).toContainText( 'activeer eerst de plugin wp-soli-faq-plugin' );
 	} );
 
 	test( 'rejects a submission without a valid nonce', async ( {

@@ -104,6 +104,14 @@ final class Content_Manifest {
 				'members_only' => true,
 			),
 			array(
+				'slug'         => 'vrijwilligerstaken',
+				'title'        => 'Vrijwilligerstaken',
+				'parent'       => '',
+				'template'     => 'page-canvas',
+				'file'         => 'page-vrijwilligerstaken',
+				'members_only' => true,
+			),
+			array(
 				'slug'         => 'orkesten-en-groepen',
 				'title'        => 'Orkesten en groepen',
 				'parent'       => '',
@@ -131,6 +139,13 @@ final class Content_Manifest {
 				'parent'   => '',
 				'template' => 'page-canvas',
 				'file'     => 'page-steun',
+			),
+			array(
+				'slug'     => 'veelgestelde-vragen',
+				'title'    => 'Veelgestelde vragen',
+				'parent'   => '',
+				'template' => 'page-canvas',
+				'file'     => 'page-veelgestelde-vragen',
 			),
 			array(
 				'slug'     => 'word-lid',

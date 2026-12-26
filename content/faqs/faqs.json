@@ -1,0 +1,1110 @@
+{
+	"topics": [
+		{
+			"slug": "lid-worden",
+			"name": "Lid worden",
+			"description": "Kennismaken, meespelen en aanmelden."
+		},
+		{
+			"slug": "kinderen-en-jeugd",
+			"name": "Kinderen en jeugd",
+			"description": "Van Muziek op Schoot tot Young Soli."
+		},
+		{
+			"slug": "volwassenen",
+			"name": "Volwassenen en herintreders",
+			"description": "Beginnen, of weer beginnen, als volwassene."
+		},
+		{
+			"slug": "muziekles-en-opleiding",
+			"name": "Muziekles en opleiding",
+			"description": "Lessen, theorie, examens en doorstromen."
+		},
+		{
+			"slug": "orkesten-en-groepen",
+			"name": "Orkesten en groepen",
+			"description": "Welke groepen er zijn en wanneer ze repeteren."
+		},
+		{
+			"slug": "instrumenten-en-uniformen",
+			"name": "Instrumenten en uniformen",
+			"description": "Bruikleen, schade, onderhoud en kleding."
+		},
+		{
+			"slug": "contributie-en-kosten",
+			"name": "Contributie en kosten",
+			"description": "Wat lid zijn en les nemen kost."
+		},
+		{
+			"slug": "lidmaatschap",
+			"name": "Lidmaatschap en opzeggen",
+			"description": "Rechten, plichten, wijzigingen en stoppen."
+		},
+		{
+			"slug": "meedoen",
+			"name": "Vrijwilligers en meedoen",
+			"description": "Acties, commissies en zelf iets organiseren."
+		},
+		{
+			"slug": "bestuur-en-alv",
+			"name": "Bestuur en ALV",
+			"description": "Hoe Soli bestuurd wordt en hoe je meebeslist."
+		},
+		{
+			"slug": "beleid-en-toekomst",
+			"name": "Beleid en toekomst",
+			"description": "Het vijfjarenplan: missie, visie, strategie en acties."
+		},
+		{
+			"slug": "muziekcentrum",
+			"name": "Muziekcentrum",
+			"description": "Ons eigen gebouw aan het Kerkpad."
+		},
+		{
+			"slug": "optredens-en-boekingen",
+			"name": "Optredens en boekingen",
+			"description": "Concerten bezoeken en Soli inhuren."
+		},
+		{
+			"slug": "steunen",
+			"name": "Steunen en sponsoren",
+			"description": "Vrienden van Soli, giften en sponsoring."
+		},
+		{
+			"slug": "veiligheid-en-privacy",
+			"name": "Veiligheid en privacy",
+			"description": "In veilige handen, foto’s en persoonsgegevens."
+		},
+		{
+			"slug": "communicatie",
+			"name": "Communicatie en nieuws",
+			"description": "Website, sociale media en op de hoogte blijven."
+		}
+	],
+	"faqs": [
+		{
+			"slug": "hoe-word-ik-lid-van-soli",
+			"title": "Hoe word ik lid van Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Lid worden gaat in drie stappen:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Je mailt ons wie je bent en wat je speelt of wilt leren.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>We spreken een avond af. Je speelt mee of kijkt rond, en er wacht iemand op je.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Bevalt het? Dan vul je het aanmeldformulier in en krijg je, als je dat nodig hebt, een instrument in bruikleen.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Op <a href=\"/word-lid/\">de pagina Word lid</a> zie je per leeftijd en niveau waar je kunt beginnen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20kennismaken%20met%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20heb%20op%20jullie%20website%20gelezen%20hoe%20je%20lid%20wordt%20van%20Soli.%20Ik%20zou%20graag%20eerst%20kennismaken%20en%20een%20avond%20komen%20kijken%20of%20meespelen.%20Kunnen%20we%20daarvoor%20iets%20afspreken%3F%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Mail ons dat je wilt kennismaken →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/word-lid/\">Bekijk waar je kunt beginnen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "mag-ik-eerst-een-keer-komen-kijken-of-meespelen",
+			"title": "Mag ik eerst een keer komen kijken of meespelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Je kunt een repetitie bijwonen, een avond meespelen of naar een concert komen. Laat ons van tevoren weten wanneer je komt, dan zorgen we voor een stoel, bladmuziek en iemand die je wegwijs maakt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Alle repetities staan in <a href=\"/agenda/\">de agenda</a>. Zet daar <em>Alleen concerten</em> uit en kies je orkest. Wil je twirlen? De eerste vier lessen bij het TwirlTeam zijn gratis.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20een%20avond%20meespelen&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20ik%20eerst%20een%20keer%20mag%20komen%20kijken%20of%20meespelen%20voordat%20ik%20lid%20word.%20Daar%20wil%20ik%20graag%20gebruik%20van%20maken.%20Wanneer%20zou%20dat%20uitkomen%3F%0A%0AOrkest%20of%20groep%3A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Plan een avond meespelen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Bekijk de agenda</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen"
+			],
+			"public": true
+		},
+		{
+			"slug": "moet-ik-al-een-instrument-kunnen-spelen",
+			"title": "Moet ik al een instrument kunnen spelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Nee. Je krijgt les van een docent en speelt na een paar maanden mee in een opstapklas, met andere beginners. Kinderen kunnen vanaf 9 jaar een blaas- of slaginstrument leren; voor volwassenen is er de volwassenen opstapklas.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Speel je al? Dan zoeken we samen een orkest dat bij je niveau past.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20een%20instrument%20leren&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20je%20bij%20Soli%20ook%20zonder%20ervaring%20kunt%20beginnen.%20Ik%20zou%20graag%20een%20instrument%20leren%20spelen%20en%20hoor%20graag%20hoe%20ik%20kan%20starten.%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik wil een instrument leren →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"volwassenen",
+				"muziekles-en-opleiding"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-speel-al-een-instrument-bij-welk-orkest-pas-ik",
+			"title": "Ik speel al een instrument. Bij welk orkest pas ik?",
+			"content": "<!-- wp:paragraph -->\n<p>Dat hangt af van je niveau en van wat je leuk vindt. Het Harmonieorkest speelt een breed repertoire en gaat op concours. Het Klein Orkest richt zich op lichte en populaire muziek, de Bigband op swing. Daarnaast zijn er de Funband, het Marsorkest, de Pietenband en de kerstensembles.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Heb je geen HaFaBra-diploma maar wel ervaring? Speel dan een avond mee; daarna bekijkt de dirigent samen met jou waar je het best past.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Welk%20orkest%20past%20bij%20mij%3F&amp;body=Beste%20Soli%2C%0A%0AIk%20speel%20al%20een%20instrument%20en%20zoek%20een%20orkest%20dat%20bij%20me%20past.%20Zouden%20jullie%20me%20willen%20helpen%20kiezen%3F%20Ik%20kom%20ook%20graag%20een%20keer%20meespelen.%0A%0AInstrument%3A%0AHoe%20lang%20ik%20speel%20%2F%20diploma%3A%0AWelke%20muziek%20ik%20graag%20speel%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag welk orkest bij je past →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/orkesten/\">Bekijk de orkesten</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen",
+				"volwassenen"
+			],
+			"public": true
+		},
+		{
+			"slug": "voor-welke-instrumenten-zoeken-jullie-nu-spelers",
+			"title": "Voor welke instrumenten zoeken jullie nu spelers?",
+			"content": "<!-- wp:paragraph -->\n<p>Kies het orkest dat jij leuk vindt. Wil je weten welke orkesten om jouw instrument verlegen zitten? Kijk op <a href=\"/orkesten-en-groepen/vacatures/\">de pagina Gezocht</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ken je iemand die zo’n instrument in de kast heeft liggen? Stuur deze vraag dan door.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/vacatures/\">Bekijk wie we zoeken →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20speel%20een%20instrument%20dat%20jullie%20zoeken&amp;body=Beste%20Soli%2C%0A%0AIk%20zag%20op%20jullie%20website%20dat%20jullie%20spelers%20zoeken%20voor%20mijn%20instrument.%20Ik%20zou%20graag%20eens%20komen%20meespelen%20om%20te%20kijken%20of%20het%20klikt.%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik speel een van deze instrumenten</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"orkesten-en-groepen"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-ben-net-verhuisd-naar-de-regio-kan-ik-meteen-instromen",
+			"title": "Ik ben net verhuisd naar de regio. Kan ik meteen instromen?",
+			"content": "<!-- wp:paragraph -->\n<p>Welkom in de buurt. In een orkest leer je snel mensen kennen: je zit elke week naast dezelfde mensen en na het concert drink je samen wat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Neem je eigen instrument mee als je dat hebt. Heb je er geen, dan lenen we je er een zolang er een op voorraad is.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Nieuw%20in%20de%20regio%2C%20ik%20wil%20meespelen&amp;body=Beste%20Soli%2C%0A%0AIk%20ben%20net%20in%20de%20regio%20komen%20wonen%20en%20zoek%20een%20orkest.%20Ik%20las%20dat%20ik%20bij%20Soli%20kan%20instromen%20en%20zou%20graag%20een%20keer%20komen%20meespelen.%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Plan je eerste repetitie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"volwassenen"
+			],
+			"public": true
+		},
+		{
+			"slug": "welke-instrumenten-kan-ik-bij-soli-spelen",
+			"title": "Welke instrumenten kan ik bij Soli spelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli is van oorsprong een harmonie. De meeste leden spelen:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Houtblazers: dwarsfluit, piccolo, hobo, fagot, klarinet (ook alt- en basklarinet) en saxofoon.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Kopers: trompet, cornet, hoorn, trombone, bariton, euphonium en tuba.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Slagwerk: van snaredrum en drumstel tot marimba, vibrafoon en pauken.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Bij het TwirlTeam dans je met de baton. Speel jij iets anders? Mail ons, dan kijken we samen waar je past.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Past%20mijn%20instrument%20bij%20Soli%3F&amp;body=Beste%20Soli%2C%0A%0AIk%20speel%20een%20instrument%20en%20vroeg%20me%20af%20of%20daar%20bij%20Soli%20plek%20voor%20is.%20Ik%20hoor%20het%20graag%2C%20en%20ik%20kom%20ook%20graag%20een%20keer%20meespelen.%0A%0AMijn%20instrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag waar jouw instrument past →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-bij-soli-een-instrument-lenen",
+			"title": "Kan ik bij Soli een instrument lenen?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Ieder spelend lid kan een instrument van de vereniging lenen, zonder extra kosten. Zo hoef je niet eerst honderden euro’s uit te geven om te ontdekken of de klarinet of trompet bij je past.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Ben je al lid</strong> en heb je een (ander) instrument nodig, omdat je overstapt of je oude instrument versleten is? Vraag het aan bij de instrumentencommissie. Bij ontvangst teken je een bruikleenformulier.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Nog geen lid?</strong> Dan regelen we het instrument als je je aanmeldt. Is jouw instrument niet op voorraad, dan kies je een ander instrument of laat je je op de wachtlijst zetten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Onderhoudsmiddelen zoals rieten, tappenvet en ventielolie betaal je zelf. Bij je eerste instrument krijg je een startsetje mee.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Aanvraag%20instrument%20in%20bruikleen&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20las%20over%20de%20mogelijkheid%20om%20een%20instrument%20van%20de%20vereniging%20in%20bruikleen%20te%20krijgen.%20Daar%20zou%20ik%20graag%20gebruik%20van%20maken.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AGewenst%20instrument%3A%0AReden%20(nieuw%20lid%2C%20overstap%2C%20vervanging)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een instrument aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20lid%20worden%20en%20een%20instrument%20lenen&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20graag%20lid%20worden%20van%20Soli.%20Ik%20las%20dat%20de%20vereniging%20instrumenten%20in%20bruikleen%20geeft%2C%20en%20daar%20zou%20ik%20graag%20gebruik%20van%20maken.%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Nog geen lid? Meld je aan</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoeveel-tijd-kost-lid-zijn",
+			"title": "Hoeveel tijd kost lid zijn?",
+			"content": "<!-- wp:paragraph -->\n<p>In een gewone week heb je één repetitie van één tot tweeënhalf uur en, als je les volgt, een les van meestal 30 minuten. Daarnaast oefen je thuis. Per jaar komen daar een paar concerten en optredens bij, en een paar verenigingsacties zoals de hyacintenactie en een klusdag.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Kun je een keer niet? Meld je dan af bij je contactpersoon.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Bekijk wat er dit jaar gepland staat →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-verwacht-soli-van-leden",
+			"title": "Wat verwacht Soli van leden?",
+			"content": "<!-- wp:paragraph -->\n<p>Als lid spreek je af dat je:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>meespeelt in een samenspelgroep of orkest zodra je niveau dat toelaat, en de repetities en lessen bezoekt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>je inzet voor activiteiten met een verplichtend karakter: optredens, marsoptredens, de hyacintenactie, sop- en klusdagen en de Anjercollecte;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>zorgvuldig omgaat met je instrument, uniform en bladmuziek;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>je afmeldt bij je contactpersoon als je niet kunt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>de omgangsregels van In veilige handen onderschrijft.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Daar staat les via een netwerk van docenten tegenover, plus een instrument, een orkest en een club mensen om bij te horen. In bijzondere gevallen kan het bestuur ontheffing geven. Denk je dat dat voor jou geldt, vraag het dan aan het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/lidmaatschap/\">Lees meer over het lidmaatschap →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wie-mag-lid-worden-van-soli",
+			"title": "Wie mag lid worden van Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Iedereen die zich verbindt aan de repetities en uitvoeringen, of zich op een andere manier voor Soli inzet. Soli kent drie soorten leden:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Spelende leden</strong> spelen in ten minste één orkest of groep.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Niet-spelende leden</strong> zetten zich op een andere manier in, bijvoorbeeld in een commissie of achter de bar.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Overige leden</strong> vallen in geen van beide groepen en horen er toch bij.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur beslist over toelating. Een afwijzing kun je voorleggen aan de Algemene Ledenvergadering.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20lid%20worden&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20op%20jullie%20website%20wie%20er%20lid%20kan%20worden%20van%20Soli.%20Ik%20zou%20graag%20lid%20worden%20en%20hoor%20graag%20hoe%20ik%20kan%20beginnen.%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20Soli%20helpen%20als%20niet-spelend%20lid&amp;body=Beste%20Soli%2C%0A%0AIk%20speel%20zelf%20geen%20instrument%2C%20maar%20ik%20zou%20de%20vereniging%20graag%20helpen.%20Ik%20las%20dat%20dat%20kan%20als%20niet-spelend%20lid%20en%20hoor%20graag%20wat%20ik%20kan%20doen.%0A%0ANaam%3A%0AWaar%20ik%20goed%20in%20ben%20of%20wat%20ik%20leuk%20vind%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik wil helpen zonder te spelen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 5 en 6; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "moet-ik-in-velsen-wonen-om-lid-te-worden",
+			"title": "Moet ik in Velsen wonen om lid te worden?",
+			"content": "<!-- wp:paragraph -->\n<p>Nee. Soli wil een vereniging zijn voor heel Kennemerland, en er spelen ook leden van buiten Velsen mee.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De lesgeldsubsidie van maximaal € 150 geldt alleen voor leden die in Velsen wonen. De gemeente Velsen subsidieert Soli zelf op voorwaarde dat minstens de helft van de leden in Velsen woont. Woon je in Velsen en twijfel je nog? Met jouw lidmaatschap help je de vereniging ook die subsidie te houden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20lid%20worden&amp;body=Beste%20Soli%2C%0A%0AIk%20woon%20niet%20in%20Velsen%2C%20maar%20las%20dat%20ik%20toch%20lid%20kan%20worden%20van%20Soli.%20Daar%20maak%20ik%20graag%20gebruik%20van.%20Hoe%20kan%20ik%20beginnen%3F%0A%0AWoonplaats%3A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0AIk%20speel%20al%20sinds%20%2F%20ik%20ben%20beginner%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Kritieke issues</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-lid-worden-zonder-te-spelen",
+			"title": "Kan ik lid worden zonder te spelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Soli zoekt mensen voor de beheercommissie van het muziekcentrum, de feestcommissie, de PR, de ledenadministratie, de bar en de uniformen. Ben je ouder van een jeugdlid, dan ben je ook welkom.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Liever geen lidmaatschap? Dan kun je Vriend van Soli worden of af en toe als vrijwilliger bijspringen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20helpen%20bij%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20je%20bij%20Soli%20ook%20zonder%20te%20spelen%20kunt%20meedoen.%20Ik%20zou%20graag%20helpen%20en%20hoor%20graag%20waar%20jullie%20iemand%20kunnen%20gebruiken.%0A%0ANaam%3A%0AWat%20ik%20leuk%20vind%20of%20goed%20kan%3A%0AHoeveel%20tijd%20ik%20heb%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vertel waar je wilt helpen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/vacatures/\">Bekijk de vacatures</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "krijg-ik-hulp-als-ik-nieuw-ben",
+			"title": "Krijg ik hulp als ik nieuw ben?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Elke groep heeft een contactpersoon: die regelt je instrument, uniform en bladmuziek en is je eerste aanspreekpunt. Daarnaast krijg je een buddy uit je eigen groep. Je buddy vertelt je bij wie je moet zijn voor afmelden, bladmuziek of een adreswijziging, en komt in de pauze naast je zitten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur heeft de buddy in het vijfjarenplan topprioriteit gegeven, zodat je je snel thuis voelt. Heb je na een paar weken nog geen buddy? Laat het ons weten, dan regelen we het.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Buddy%20gezocht&amp;body=Beste%20Soli%2C%0A%0AIk%20ben%20nieuw%20bij%20Soli%20en%20las%20dat%20nieuwe%20leden%20een%20buddy%20krijgen.%20Ik%20heb%20er%20nog%20geen%20en%20zou%20het%20fijn%20vinden%20als%20iemand%20me%20op%20weg%20helpt.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik heb nog geen buddy →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20buddy%20worden%20voor%20een%20nieuw%20lid&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20nieuwe%20leden%20een%20buddy%20krijgen.%20Ik%20zou%20graag%20een%20nieuw%20lid%20op%20weg%20helpen%20en%20meld%20me%20daarvoor%20aan.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik wil buddy worden</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, actie Cohesie</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-meld-ik-me-aan",
+			"title": "Hoe meld ik me aan?",
+			"content": "<!-- wp:paragraph -->\n<p>Het aanmeldformulier vind je op <a href=\"/word-lid/#aanmelden\">de pagina Word lid</a>. Stuur het ingevuld naar <a href=\"mailto:opleidingen@soli.nl\">opleidingen@soli.nl</a>. Met je aanmelding ga je akkoord met de statuten, het huishoudelijk reglement, de omgangsregels en de publicatie van foto’s die we bij verenigingsactiviteiten maken.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Leerlingen schrijven zich in voor een heel schooljaar. Weet je nog niet welk instrument of welke groep je kiest? Mail dan eerst, dan denken we mee.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/word-lid/#aanmelden\">Naar het aanmeldformulier →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Vraag%20over%20aanmelden&amp;body=Beste%20Soli%2C%0A%0AIk%20wil%20me%20graag%20aanmelden%20bij%20Soli%2C%20maar%20ik%20loop%20tegen%20een%20vraag%20aan.%20Zouden%20jullie%20me%20daarbij%20willen%20helpen%3F%20Mijn%20vraag%3A%0A%0A%0AMet%20vriendelijke%20groet%2C\">Eerst een vraag stellen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-groot-is-soli",
+			"title": "Hoe groot is Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli is in 1909 opgericht in Driehuis en is een van de grootste muziekverenigingen in de regio. We hebben zo’n 200 leden, van peuters bij Muziek op Schoot tot zeventigers bij Oud Goud, verdeeld over orkesten, ensembles, opleidingsgroepen, slagwerk en dans.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Daardoor is er voor bijna elk niveau en elke smaak een groep. In een grote vereniging weten leden alleen niet altijd wat er bij een andere groep speelt. Het bestuur investeert daarom in verenigingsbrede activiteiten en betere communicatie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/\">Bekijk alle groepen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Onze kracht en Kritieke issues</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lid-worden",
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "vanaf-welke-leeftijd-kan-mijn-kind-meedoen",
+			"title": "Vanaf welke leeftijd kan mijn kind meedoen?",
+			"content": "<!-- wp:paragraph -->\n<p>Dit kan je kind per leeftijd doen:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"/vereniging/muziek-op-schoot/\">Muziek op Schoot</a>: 1 tot 4 jaar, samen met een (groot)ouder.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/orkesten-en-groepen/blokfluitklas/\">Blokfluitklas</a>: een eerste kennismaking met noten lezen en samenspelen.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/orkesten-en-groepen/twirlteam/\">TwirlTeam</a>: dans met de baton, vanaf 7 jaar. De eerste vier lessen zijn gratis.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Een blaas- of slaginstrument: vanaf 9 jaar, met les en meteen samenspelen in de opstapklas of slagwerkklas.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/orkesten-en-groepen/overig/young-soli/\">Young Soli</a>: jammen en optreden voor 12 tot 19 jaar.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Wat%20past%20bij%20mijn%20kind%3F&amp;body=Beste%20Soli%2C%0A%0AMijn%20kind%20wil%20graag%20muziek%20maken.%20Ik%20las%20dat%20kinderen%20al%20jong%20bij%20Soli%20kunnen%20beginnen%20en%20hoor%20graag%20wat%20het%20beste%20bij%20mijn%20kind%20past.%0A%0ANaam%20kind%3A%0ALeeftijd%3A%0AInteresse%20(instrument%2C%20slagwerk%2C%20dans)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag wat bij je kind past →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/word-lid/#kinderen\">Bekijk de route voor kinderen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-ziet-de-opleiding-van-mijn-kind-eruit",
+			"title": "Hoe ziet de opleiding van mijn kind eruit?",
+			"content": "<!-- wp:paragraph -->\n<p>Je kind krijgt les op het instrument bij een docent en speelt zo snel mogelijk samen in een groep van het eigen niveau. Die groepen volgen elkaar op:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Opstapklas</strong> (eerste jaar): vanaf de herfstvakantie, na een paar maanden les.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Samenspelklas</strong>: tot het A-diploma, meestal één tot twee jaar.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Opleidingsorkest</strong>: tot het B-diploma, meestal twee tot drie jaar. Jongeren vanaf 12 spelen hier naast 50-plussers die later zijn begonnen.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Eindorkest</strong>: Harmonieorkest, Klein Orkest of Slagwerkgroep. In het voorjaar loopt je kind eerst snuffelstages.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Slagwerkers volgen een eigen route via de slagwerkklas naar de Slagwerkgroep. Alle opleidingsgroepen treden een of twee keer per jaar op voor ouders en belangstellenden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Aanmelding%20muziekles&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20muzieklessen%20bij%20Soli.%20Ik%20zou%20(of%20mijn%20kind%20zou)%20daar%20graag%20gebruik%20van%20maken%20en%20hoor%20graag%20hoe%20we%20kunnen%20beginnen.%0A%0ANaam%3A%0ALeeftijd%3A%0AGewenst%20instrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je kind aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/opleidingsgroepen-2/\">Bekijk de opleidingsgroepen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"muziekles-en-opleiding"
+			],
+			"public": true
+		},
+		{
+			"slug": "moet-mijn-kind-eerst-blokfluit-spelen",
+			"title": "Moet mijn kind eerst blokfluit spelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Een vooropleiding is niet nodig. In de blokfluitklas leert je kind noten lezen en samen musiceren, en maakt het kennis met de instrumenten van Soli. Daarna kiest je kind een blaas- of slaginstrument.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De blokfluitklas repeteert op donderdag van 18.00 tot 18.30 uur in het muziekcentrum en start bij het begin van het schooljaar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Aanmelding%20blokfluitklas&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20blokfluitklas%20en%20zou%20mijn%20kind%20daar%20graag%20voor%20aanmelden.%20Ik%20hoor%20graag%20wanneer%20en%20waar%20de%20lessen%20zijn.%0A%0ANaam%20kind%3A%0ALeeftijd%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je kind aan voor de blokfluitklas →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/blokfluitklas/\">Over de blokfluitklas</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"muziekles-en-opleiding"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-muziek-op-schoot",
+			"title": "Wat is Muziek op Schoot?",
+			"content": "<!-- wp:paragraph -->\n<p>Bij Muziek op Schoot zing en dans je samen met je (klein)kind onder leiding van een gediplomeerde docente. Er zijn liedjes met ballen, doeken en lintjes, liedjes om te kruipen en te fietsen, en aan het eind van elke les speelt je kind op een instrumentje. Zo werkt je kind spelend aan taal, gehoor en motoriek, en leer jij andere (groot)ouders kennen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:muziekopschoot@soli.nl?subject=Aanmelding%20Muziek%20op%20Schoot&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20Muziek%20op%20Schoot%20en%20zou%20daar%20graag%20samen%20met%20mijn%20(klein)kind%20aan%20meedoen.%20Ik%20meld%20ons%20hierbij%20aan.%0A%0ANaam%3A%0ANaam%20en%20leeftijd%20kind%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan voor Muziek op Schoot →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/muziek-op-schoot/\">Meer over Muziek op Schoot</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-het-jat",
+			"title": "Wat is het JAT?",
+			"content": "<!-- wp:paragraph -->\n<p>Het JAT is de jeugdcommissie van Soli. Het organiseert spelletjesmiddagen, cluedoavonden, disco, zwemuitjes, speurtochten en eens in de twee jaar het jeugdweekend. De opbrengst van de loterij bij het voorjaarsconcert gaat volledig naar het JAT.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur wil het JAT nieuw leven inblazen en zoekt jonge leden tot 23 jaar die de activiteiten zelf willen organiseren. Heb je ideeën of wil je meedraaien, mail dan het secretariaat. Wat het JAT gaat doen, bepalen jullie zelf.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/jat/\">Meer over het JAT →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20meedoen%20in%20het%20JAT&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20het%20JAT%20en%20zou%20graag%20meehelpen.%20Ik%20hoor%20graag%20hoe%20ik%20kan%20aansluiten.%0A%0ANaam%3A%0ALeeftijd%3A%0AOrkest%20of%20groep%3A%0AMijn%20idee%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik wil meedraaien in het JAT</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, actie Cohesie</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-young-soli",
+			"title": "Wat is Young Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Een jeugdlid heeft Young Soli begin 2026 opgezet, en zulke initiatieven van jeugdleden wil het bestuur aanmoedigen. De muzikanten spelen samen nummers, maken arrangementen en werken toe naar optredens.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ben je tussen de 12 en 19 jaar en speel je een instrument? Meld je aan bij de band.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:young@soli.nl?subject=Ik%20wil%20meedoen%20met%20Young%20Soli&amp;body=Hoi%2C%0A%0AIk%20las%20over%20Young%20Soli%20en%20wil%20graag%20meedoen.%20Hoe%20kan%20ik%20aansluiten%3F%0A%0ANaam%3A%0ALeeftijd%3A%0AInstrument%3A%0A%0AGroetjes%2C\">Join the band →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/overig/young-soli/\">Meer over Young Soli</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"orkesten-en-groepen"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-soli-bij-ons-op-school-komen",
+			"title": "Kan Soli bij ons op school komen?",
+			"content": "<!-- wp:paragraph -->\n<p>Met Meer Muziek in de Klas komen we elk jaar op basisscholen. Onze muzikanten nemen hun instrumenten mee naar school, een klas leert samen blokfluit spelen, of de kinderen geven met Soli een uitvoering. Wil een school meer dan een losse les, dan stellen we samen een jaarprogramma op.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ben je leerkracht, of ouder op een school die nog niet meedoet? Mail ons de naam van de school en een contactpersoon.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Meer%20Muziek%20in%20de%20Klas%20op%20onze%20school&amp;body=Beste%20Soli%2C%0A%0AWij%20lazen%20over%20Meer%20Muziek%20in%20de%20Klas%20en%20willen%20graag%20meer%20weten%20over%20de%20mogelijkheden%20voor%20onze%20school.%20Kunnen%20we%20daarover%20in%20gesprek%3F%0A%0ASchool%3A%0AContactpersoon%3A%0AGroep(en)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar de mogelijkheden →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/overig/project-meer-muziek-in-de-klas/\">Meer over het project</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-kan-ik-als-ouder-betrokken-zijn",
+			"title": "Hoe kan ik als ouder betrokken zijn?",
+			"content": "<!-- wp:paragraph -->\n<p>De contactpersoon van de groep is je eerste aanspreekpunt voor repetities, optredens en de voortgang van je kind. Ouders van jeugdleden hebben ook toegang tot de Algemene Ledenvergadering en brengen daar de stem van hun kind uit.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>In het vijfjarenplan noemt het bestuur de betrokkenheid van ouders een van de uitdagingen. Je kunt helpen zonder zelf te spelen: rij mee naar een optreden, sta een uur achter de bar bij een concert of denk mee in een commissie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20als%20ouder%20helpen&amp;body=Beste%20Soli%2C%0A%0AMijn%20kind%20speelt%20bij%20Soli%20en%20ik%20zou%20graag%20helpen.%20Ik%20hoor%20graag%20waar%20jullie%20een%20ouder%20goed%20kunnen%20gebruiken.%0A%0ANaam%3A%0ANaam%20kind%20en%20groep%3A%0AWaarmee%20ik%20kan%20helpen%3A%0A%0AMet%20vriendelijke%20groet%2C\">Bied je hulp aan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Uitdagingen; Statuten, artikel 15</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"kinderen-en-jeugd",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "ben-ik-niet-te-oud-om-een-instrument-te-leren",
+			"title": "Ben ik niet te oud om een instrument te leren?",
+			"content": "<!-- wp:paragraph -->\n<p>Je neemt les bij een docent en speelt vanaf het begin één uur per week mee in de volwassenen opstapklas (donderdag 19.45 tot 20.45 uur), met andere volwassen beginners. Met je A-diploma op zak schuif je door naar het opleidingsorkest, waar je naast jongeren vanaf 12 speelt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ben je al wat ouder en wil je samen muziek maken, kijk dan bij Oud Goud. Die groep speelt op woensdagochtend in de oneven weken en luncht halverwege samen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20als%20volwassene%20een%20instrument%20leren&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20je%20bij%20Soli%20op%20elke%20leeftijd%20een%20instrument%20kunt%20leren.%20Ik%20zou%20dat%20als%20volwassene%20graag%20doen%20en%20hoor%20graag%20hoe%20ik%20kan%20beginnen.%0A%0ANaam%3A%0AGewenst%20instrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Begin met een instrument →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/volwassenen-opstapklas/\">Over de volwassenen opstapklas</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"volwassenen",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-speelde-vroeger-kan-ik-weer-beginnen",
+			"title": "Ik speelde vroeger. Kan ik weer beginnen?",
+			"content": "<!-- wp:paragraph -->\n<p>Herintreders zijn welkom. Je spieren en je embouchure zijn misschien uit vorm, notenlezen verleer je niet. Vaak kun je meteen instromen in het opleidingsorkest, het Klein Orkest of het Harmonieorkest; de dirigent kijkt met jou waar je het best begint. Met een paar lessen bij een docent ben je sneller weer op niveau.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Staat je oude instrument niet meer op zolder? Dan leen je er een van Soli.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Herintreder%3A%20ik%20wil%20weer%20gaan%20spelen&amp;body=Beste%20Soli%2C%0A%0AIk%20speelde%20vroeger%20een%20instrument%20en%20zou%20graag%20weer%20beginnen.%20Ik%20las%20dat%20dat%20bij%20Soli%20kan%20en%20hoor%20graag%20hoe%20ik%20kan%20instromen.%0A%0ANaam%3A%0AInstrument%3A%0AHoe%20lang%20ik%20speelde%20en%20wanneer%20ik%20stopte%3A%0A%0AMet%20vriendelijke%20groet%2C\">Plan een avond meespelen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"volwassenen",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "geeft-soli-zelf-muziekles",
+			"title": "Geeft Soli zelf muziekles?",
+			"content": "<!-- wp:paragraph -->\n<p>Je krijgt les van een gediplomeerde muziekdocent. Soli verbindt je met een docent die bij je instrument past, en de lessen zijn in het Soli Muziekcentrum. Je schrijft je in bij de docent en betaalt de lessen rechtstreeks aan hem of haar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Soli regelt en betaalt de samenspelgroepen, je instrument in bruikleen, de theorielessen en de examens.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Aanmelding%20muziekles&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20muzieklessen%20bij%20Soli.%20Ik%20zou%20(of%20mijn%20kind%20zou)%20daar%20graag%20gebruik%20van%20maken%20en%20hoor%20graag%20hoe%20we%20kunnen%20beginnen.%0A%0ANaam%3A%0ALeeftijd%3A%0AGewenst%20instrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan voor muziekles →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/muzieklessen/\">Meer over muzieklessen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-kost-muziekles",
+			"title": "Wat kost muziekles?",
+			"content": "<!-- wp:paragraph -->\n<p>De docent bepaalt de prijs. Samen spreek je af hoeveel lessen je neemt en hoe lang ze duren, meestal een half uur per week voor zo’n € 50 per uur. Vraag het tarief vooraf. Ben je 21 jaar of ouder, dan komt er btw bij.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Soli vraagt elk jaar subsidie aan bij de gemeente Velsen. Woon je in Velsen, bewaar dan je betaalbewijzen: na toekenning krijg je daarmee tot € 150 lesgeld terug.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Voor muziekles via Soli moet je lid zijn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Docent%20gezocht%20voor%20mijn%20instrument&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20(of%20mijn%20kind%20zou)%20graag%20muziekles%20volgen%20en%20zoek%20een%20docent%20voor%20het%20instrument%20hieronder.%20Zouden%20jullie%20me%20op%20weg%20willen%20helpen%3F%0A%0ANaam%3A%0ALeeftijd%3A%0AGewenst%20instrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een docent voor je instrument →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/lidmaatschap/\">Bekijk de contributie</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-vraag-ik-de-lesgeldsubsidie-aan",
+			"title": "Hoe vraag ik de lesgeldsubsidie aan?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli vraagt de subsidie elk jaar zelf aan bij de gemeente Velsen. Kent de gemeente die toe, dan krijg je op vertoon van je betaalbewijs van de muzieklessen maximaal € 150 terug. De penningmeester laat weten wanneer en hoe je je betaalbewijzen inlevert.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Twijfel je of je in aanmerking komt, of ben je je bewijzen kwijt? Vraag het de penningmeester.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:penningmeester@soli.nl?subject=Vraag%20over%20de%20lesgeldsubsidie&amp;body=Beste%20penningmeester%2C%0A%0AIk%20las%20over%20de%20lesgeldsubsidie%20en%20zou%20daar%20graag%20gebruik%20van%20maken.%20Ik%20heb%20er%20nog%20een%20vraag%20over.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AVraag%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar de lesgeldsubsidie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": false
+		},
+		{
+			"slug": "wat-zijn-hafabra-diploma-s",
+			"title": "Wat zijn HaFaBra-diploma’s?",
+			"content": "<!-- wp:paragraph -->\n<p>HaFaBra staat voor Harmonie, Fanfare en Brassband. De diploma’s A, B, C en D lopen op in moeilijkheid en bestaan elk uit een praktijkexamen en een theorie-examen, volgens het landelijke raamleerplan. Je docent leidt je ervoor op.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Bij Soli neem je les tot minimaal het B-diploma, het instapniveau voor de eindorkesten. Over het A-diploma doe je meestal twee tot drie jaar, en van A naar B nog eens twee tot drie jaar. We moedigen iedereen aan om na B door te gaan.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Vraag%20over%20HaFaBra-examen&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20HaFaBra-examens%20en%20zou%20graag%20examen%20doen.%20Ik%20hoor%20graag%20hoe%20ik%20me%20aanmeld%20en%20wanneer%20het%20volgende%20examen%20is.%0A%0ANaam%3A%0AInstrument%3A%0ADiploma%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar je volgende diploma →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-werken-de-theorielessen-en-examens",
+			"title": "Hoe werken de theorielessen en examens?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli organiseert eens per jaar theorielessen voor het A- en het B-diploma, samen met Cultuurhuis Heemskerk. Voor leden zijn ze gratis, inclusief het oefenprogramma EARZ en het examen. Alleen het lesboek koop je zelf. Is er plek, dan mogen ook niet-leden meedoen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het praktijkexamen doe je bij Cultuurhuis Heemskerk, zonder extra kosten. Je meldt je via Soli aan, in overleg met je docent.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Inschrijving%20theorieles&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20theorielessen%20bij%20Soli%20en%20zou%20me%20daar%20graag%20voor%20inschrijven.%0A%0ANaam%3A%0AInstrument%3A%0AA-%20of%20B-diploma%3A%0A%0AMet%20vriendelijke%20groet%2C\">Schrijf je in voor theorieles →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-stroom-ik-door-naar-een-volgend-orkest",
+			"title": "Hoe stroom ik door naar een volgend orkest?",
+			"content": "<!-- wp:paragraph -->\n<p>Je stroomt door aan het begin van een nieuw seizoen. Speel je bijna twee jaar in het opleidingsorkest, of heb je bijna je B-diploma, dan nodigt het hoofd opleidingen je in het voorjaar uit voor snuffelstages bij het Harmonieorkest, het Klein Orkest of de Slagwerkgroep. Daarna kies je zelf waar je je thuis voelt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Heeft het orkest van je voorkeur op dat moment geen plek voor je instrument, dan zoeken we samen naar een andere mogelijkheid. Wil je om een goede reden langer in het opleidingsorkest blijven, bespreek dat dan met de dirigent en het hoofd opleidingen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Snuffelstage%20aanvragen&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20ik%20een%20snuffelstage%20kan%20lopen%20bij%20een%20volgend%20orkest.%20Daar%20zou%20ik%20graag%20gebruik%20van%20maken.%0A%0ANaam%3A%0AInstrument%3A%0AHuidige%20groep%20en%20diploma%3A%0AVoorkeur%20orkest%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar een snuffelstage →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"orkesten-en-groepen"
+			],
+			"public": true
+		},
+		{
+			"slug": "organiseert-soli-workshops-of-masterclasses",
+			"title": "Organiseert Soli workshops of masterclasses?",
+			"content": "<!-- wp:paragraph -->\n<p>Het vijfjarenplan noemt workshops waarvoor Soli een beroepsmuzikant uitnodigt: improviseren, dirigeren en partituur lezen, houding, andere instrumenten, muziektheorie of muziekgeschiedenis. Zo investeren we in leden buiten hun orkest om, en maken mensen van buiten kennis met Soli.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Welk onderwerp wil jij? Ken je een muzikant die zo’n workshop wil geven? Mail je idee, dan komt het hoger op de lijst.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Idee%20voor%20een%20workshop&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20dat%20Soli%20workshops%20en%20masterclasses%20organiseert.%20Ik%20zou%20graag%20een%20workshop%20volgen%20over%3A%0A%0AIk%20ken%20iemand%20die%20dit%20kan%20geven%3A%20ja%20%2F%20nee%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel een workshop voor →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, actie Cohesie</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"muziekles-en-opleiding",
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "welke-orkesten-en-groepen-heeft-soli",
+			"title": "Welke orkesten en groepen heeft Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli bestaat uit blazers, slagwerk en dans, verdeeld over:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Eindorkesten:</strong> <a href=\"/orkesten-en-groepen/harmonie-orkest/\">Harmonieorkest</a>, <a href=\"/orkesten-en-groepen/klein-orkest/\">Klein Orkest</a>, <a href=\"/orkesten-en-groepen/slagwerkgroep/\">Slagwerkgroep</a>, <a href=\"/orkesten-en-groepen/twirlteam/\">TwirlTeam</a> en <a href=\"/orkesten-en-groepen/oud-goud/\">Oud Goud</a>.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Ensembles:</strong> <a href=\"/orkesten-en-groepen/bigband/\">Bigband</a>, <a href=\"/orkesten-en-groepen/funband/\">Funband</a>, <a href=\"/orkesten-en-groepen/marsorkest/\">Marsorkest</a>, <a href=\"/orkesten-en-groepen/pietenband/\">Pietenband</a>, <a href=\"/orkesten-en-groepen/kerstensembles/\">kerstensembles</a> en het <a href=\"/orkesten-en-groepen/stil-orkest/\">Stil Orkest</a>.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Opleiding:</strong> blokfluitklas, opstapklas, volwassenen opstapklas, samenspelklas, slagwerkklas en opleidingsorkest.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/\">Bekijk alle groepen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wanneer-repeteren-de-orkesten",
+			"title": "Wanneer repeteren de orkesten?",
+			"content": "<!-- wp:paragraph -->\n<p>De vaste repetitietijden:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Slagwerkgroep en slagwerkklas: maandagavond.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Harmonieorkest: dinsdag 19.30 tot 22.00 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>TwirlTeam: woensdag vanaf 18.30 uur, per team.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Marsorkest: woensdag vanaf 20.00 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Bigband: woensdag in de even weken, 20.00 tot 22.30 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Oud Goud: woensdag in de oneven weken, 11.00 tot 14.00 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Opleidingsgroepen: donderdag tussen 18.00 en 20.45 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Klein Orkest: donderdag 19.45 tot 22.00 uur.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Funband: op vrijdag- of zaterdagavond.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Rond concerten en vakanties wijken de tijden soms af. Kijk daarom in <a href=\"/agenda/\">de agenda</a>; die is leidend.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20een%20repetitie%20bijwonen&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20graag%20een%20keer%20een%20repetitie%20bijwonen%20om%20te%20zien%20hoe%20het%20er%20bij%20Soli%20aan%20toegaat.%20Wanneer%20zou%20dat%20uitkomen%3F%0A%0AOrkest%20of%20groep%3A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Kom een repetitie bijwonen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Bekijk de agenda</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-het-marsorkest",
+			"title": "Wat is het Marsorkest?",
+			"content": "<!-- wp:paragraph -->\n<p>Het Marsorkest bestaat uit leden van het opleidingsorkest, het Klein Orkest, het Harmonieorkest, de Slagwerkgroep en het TwirlTeam. Iedere groep oefent de marsen op de eigen repetitieavond, en daarnaast zijn er loop- en speelrepetities. Je krijgt een uniform, een marsboekje en een harpje.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Bij marsoptredens rekent Soli op de inzet van iedereen. Op straat zien mensen Soli, en zo vinden we nieuwe leden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:marsorkest@soli.nl?subject=Vraag%20over%20het%20Marsorkest&amp;body=Beste%20marsorkestcommissie%2C%0A%0AIk%20las%20over%20het%20Marsorkest%20en%20heb%20daar%20nog%20een%20vraag%20over.%20Zouden%20jullie%20me%20willen%20helpen%3F%20Mijn%20vraag%3A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag de marsdata op →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/marsorkest/\">Over het Marsorkest</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "gaat-soli-op-concours",
+			"title": "Gaat Soli op concours?",
+			"content": "<!-- wp:paragraph -->\n<p>Het Harmonieorkest wil op een gezellige manier een zo hoog mogelijk niveau halen, en een concours om de vijf jaar hoort daarbij. Speel je solo op een concours, dan geeft je dirigent dat door aan het bestuur, zodat we er aandacht aan kunnen besteden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Heb je je B-diploma en wil je meedoen, dan ben je welkom voor een proefrepetitie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:harmonie@soli.nl?subject=Proefrepetitie%20Harmonieorkest&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20het%20Harmonieorkest%20en%20zou%20graag%20een%20keer%20meespelen%20tijdens%20een%20repetitie.%0A%0ANaam%3A%0AInstrument%3A%0ANiveau%20of%20diploma%3A%0A%0AMet%20vriendelijke%20groet%2C\">Speel een avond mee bij de Harmonie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-het-stil-orkest",
+			"title": "Wat is het Stil Orkest?",
+			"content": "<!-- wp:paragraph -->\n<p>“Soli, De Oude Glorie” is op 26 mei 2015 opgericht, precies 1275 maanden na Soli zelf. SOLI staat hier voor Stil Orkest, Ludiek en Innovatief: vijf tot zeven spelers in een compleet marsuniform, die met theater aandacht trekken op straat, bij evenementen en op feesten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Spelen leden van het Stil Orkest, de Funband of Oud Goud alleen in die groep, dan betalen ze een lagere contributie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:stilorkest@soli.nl?subject=Aanvraag%20Stil%20Orkest&amp;body=Beste%20Stil%20Orkest%2C%0A%0AIk%20las%20over%20het%20Stil%20Orkest%20en%20zou%20jullie%20graag%20boeken.%20Hieronder%20staan%20de%20gegevens%20van%20de%20gelegenheid.%0A%0AGelegenheid%3A%0ADatum%3A%0ALocatie%3A%0A%0AMet%20vriendelijke%20groet%2C\">Boek het Stil Orkest →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/stil-orkest/\">Over het Stil Orkest</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-in-meerdere-groepen-spelen",
+			"title": "Kan ik in meerdere groepen spelen?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Het Marsorkest, de Pietenband, de Funband en de kerstensembles bestaan grotendeels uit leden van andere orkesten. Je lidmaatschap geldt voor de hele vereniging: je betaalt één keer contributie, hoeveel groepen je ook combineert.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Overleg met de contactpersonen van beide groepen, in elk geval als er concerten op dezelfde dag vallen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20ook%20in%20een%20andere%20groep%20spelen&amp;body=Beste%20Soli%2C%0A%0AIk%20speel%20al%20bij%20Soli%20en%20zou%20graag%20ook%20in%20een%20andere%20groep%20meespelen%2C%20namelijk%3A%0A%0ANaam%3A%0AHuidige%20groep%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag of je kunt aansluiten →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hebben-leden-inspraak-bij-de-keuze-van-een-nieuwe-dirigent",
+			"title": "Hebben leden inspraak bij de keuze van een nieuwe dirigent?",
+			"content": "<!-- wp:paragraph -->\n<p>Bij een vacature stelt het bestuurslid dat commissaris van de groep is een functieprofiel op, plaatst advertenties en voert de gesprekken. Kandidaten die interessant blijven, krijgen een proefdirectie bij de groep zelf. Daarna vraagt het bestuur de muzikanten hoe het beviel en, als er meer kandidaten waren, wie hun voorkeur heeft.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur wil de hele procedure binnen twee maanden na de advertentie afronden. Ken je een goede dirigent of instructeur? Tip het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Tip%20voor%20een%20dirigent%20of%20instructeur&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20dat%20leden%20kandidaten%20mogen%20aandragen%20voor%20een%20dirigent%20of%20instructeur.%20Ik%20ken%20iemand%20die%20volgens%20mij%20goed%20bij%20Soli%20zou%20passen.%0A%0ANaam%20kandidaat%3A%0AVoor%20welke%20groep%3A%0AWaarom%3A%0A%0AMet%20vriendelijke%20groet%2C\">Tip een dirigent of instructeur →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"orkesten-en-groepen",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "mijn-instrument-is-kapot-wat-nu",
+			"title": "Mijn instrument is kapot. Wat nu?",
+			"content": "<!-- wp:paragraph -->\n<p>Meld het zo snel mogelijk bij <a href=\"mailto:instrumenten@soli.nl\">instrumenten@soli.nl</a>: wat er kapot is en, als je dat weet, hoe het gebeurd is. De commissie beoordeelt of Soli de reparatie betaalt. Na akkoord neem je zelf contact op met de reparateur die de commissie je noemt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Laat je iets repareren zonder overleg, dan kan Soli de kosten niet vergoeden. Wacht ook niet te lang met melden, want een kleine reparatie nu voorkomt een grote later.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Schademelding%20instrument&amp;body=Beste%20instrumentencommissie%2C%0A%0AEr%20is%20helaas%20iets%20mis%20met%20het%20instrument%20dat%20ik%20van%20de%20vereniging%20in%20bruikleen%20heb.%20Ik%20meld%20de%20schade%20hierbij%2C%20zodat%20het%20gerepareerd%20kan%20worden.%0A%0ANaam%3A%0AInstrument%20(en%20nummer%2C%20als%20je%20dat%20weet)%3A%0AWat%20is%20er%20aan%20de%20hand%3A%0AHoe%20is%20het%20gebeurd%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld een schade →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/instrumenten/\">Meer over instrumenten</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wie-betaalt-de-reparatie-van-mijn-instrument",
+			"title": "Wie betaalt de reparatie van mijn instrument?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli betaalt de reparatie als:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>de schade niet door jou is veroorzaakt (slijtage, ouderdom);</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>het een instrument van Soli is;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>het een reparatie is en geen verbetering of upgrade.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Heb je het instrument laten vallen of onzorgvuldig gebruikt, dan ben je zelf aansprakelijk. Kijk dan of je aansprakelijkheidsverzekering (WA) een opzichtclausule heeft: die dekt soms schade aan spullen die je in bruikleen hebt. Let op: sommige verzekeraars sluiten instrumenten van een vereniging uit.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Vraag%20over%20reparatiekosten&amp;body=Beste%20instrumentencommissie%2C%0A%0AEr%20is%20helaas%20iets%20mis%20met%20het%20instrument%20dat%20ik%20van%20de%20vereniging%20in%20bruikleen%20heb.%20Ik%20meld%20de%20schade%20hierbij%20en%20hoor%20graag%20hoe%20het%20zit%20met%20de%20kosten%20van%20de%20reparatie.%0A%0ANaam%3A%0AInstrument%20(en%20nummer%2C%20als%20je%20dat%20weet)%3A%0AWat%20is%20er%20aan%20de%20hand%3A%0AHoe%20is%20het%20gebeurd%3A%0A%0AMet%20vriendelijke%20groet%2C\">Leg je situatie voor →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "moet-ik-mijn-instrument-van-soli-verzekeren",
+			"title": "Moet ik mijn instrument van Soli verzekeren?",
+			"content": "<!-- wp:paragraph -->\n<p>Bij ontvangst van je instrument teken je een bruikleenformulier. Daarmee ben je verantwoordelijk voor het in goede staat houden van het instrument, en kan Soli je aansprakelijk stellen voor schade of vermissing. Soms verhaalt Soli een eigen risico op je.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Veel aansprakelijkheidsverzekeringen dekken dit via de opzichtclausule. Vraag het na bij je verzekeraar voordat er iets gebeurt. Speel je een eigen instrument met een flinke waarde, overweeg dan een aparte instrumentverzekering, bijvoorbeeld via een muziekbond.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Vraag%20over%20verzekeren%20van%20mijn%20instrument&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20heb%20een%20instrument%20van%20de%20vereniging%20in%20bruikleen%20en%20vraag%20me%20af%20hoe%20het%20zit%20met%20de%20verzekering.%20Mijn%20vraag%3A%0A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel je vraag over verzekeren →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "mag-ik-mijn-soli-instrument-ook-buiten-soli-gebruiken",
+			"title": "Mag ik mijn Soli-instrument ook buiten Soli gebruiken?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Je mag je instrument ook gebruiken voor les, op school of in een ander orkest, zolang Soli daar geen schade van ondervindt. Je blijft verantwoordelijk voor het instrument.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur kan een instrument bij zwaarwegende redenen direct terugvragen, bijvoorbeeld bij een grote contributieachterstand of onzorgvuldig gebruik.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Vraag%20over%20gebruik%20van%20mijn%20instrument&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20zou%20het%20instrument%20dat%20ik%20van%20de%20vereniging%20in%20bruikleen%20heb%20graag%20ook%20buiten%20Soli%20gebruiken.%20Mag%20dat%3F%20Ik%20wil%20het%20gebruiken%20voor%3A%0A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Overleg met de instrumentencommissie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-betaal-ik-zelf-aan-mijn-instrument",
+			"title": "Wat betaal ik zelf aan mijn instrument?",
+			"content": "<!-- wp:paragraph -->\n<p>Voor eigen rekening zijn rieten, tappenvet, ventielolie, poetsdoeken en instrumentstandaards. Bij je eerste instrument krijg je een startsetje mee. Adviseert je docent een ander mondstuk, overleg dan met de instrumentencommissie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Soli betaalt het instrument zelf, gewone reparaties en slijtage. Een koffer die niet meer te repareren is, vervangt Soli door een eenvoudige harde koffer.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Vraag%20over%20kosten%20instrument&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20heb%20een%20instrument%20van%20de%20vereniging%20in%20bruikleen%20en%20heb%20een%20vraag%20over%20de%20kosten%3A%0A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag het de instrumentencommissie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-mijn-instrument-van-soli-overnemen-of-een-eigen-instrument-kopen",
+			"title": "Kan ik mijn instrument van Soli overnemen of een eigen instrument kopen?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli leent al meer dan honderd jaar instrumenten uit en blijft dat doen. Het beschikbaar stellen en onderhouden van instrumenten kost ongeveer evenveel als de contributie. Daarom moedigt de vereniging sinds 2005 leden die al langer spelen aan om een eigen instrument te nemen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Speel je al jaren op hetzelfde Soli-instrument en wil je het overnemen? Of zoek je advies bij de aankoop van een eigen instrument? De instrumentencommissie denkt met je mee. Jouw geleende instrument gaat dan naar een beginner.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Instrument%20overnemen%20of%20kopen&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20zou%20graag%20mijn%20instrument%20van%20de%20vereniging%20overnemen%2C%20of%20advies%20krijgen%20bij%20het%20kopen%20van%20een%20eigen%20instrument.%0A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar overnemen of kopen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "investeert-soli-in-betere-instrumenten",
+			"title": "Investeert Soli in betere instrumenten?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Je neemt ook geen rijles in een oud barrel, en op een goed instrument leer je makkelijker spelen. Het vijfjarenplan legt vast dat Soli meer investeert in instrumenten, zodat alles compleet is en er geen versleten onderdelen in zitten. Het bestuur informeert de dirigenten over deze mogelijkheid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De opbrengst van de hyacintenactie gaat onder meer naar instrumenten. Speelt jouw instrument niet meer goed mee? Meld het, dan komt het op de lijst.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Instrument%20aan%20vervanging%20toe&amp;body=Beste%20instrumentencommissie%2C%0A%0AHet%20instrument%20dat%20ik%20van%20de%20vereniging%20in%20bruikleen%20heb%2C%20is%20volgens%20mij%20aan%20vervanging%20toe.%20Zouden%20jullie%20ernaar%20willen%20kijken%3F%0A%0ANaam%3A%0AInstrument%3A%0AWat%20er%20mis%20mee%20is%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld een instrument dat aan vervanging toe is →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, overige acties</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "lenen-jullie-instrumenten-uit-aan-niet-leden",
+			"title": "Lenen jullie instrumenten uit aan niet-leden?",
+			"content": "<!-- wp:paragraph -->\n<p>In beginsel lenen we instrumenten alleen uit als een lid van Soli het bespeelt of er verantwoordelijk voor is, het optreden niet commercieel is en het om een incidentele lening gaat. Soms vragen we een vergoeding voor risico en slijtage, en je vult een bruikleenformulier in.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Verhuren doen we niet. Als vereniging rekenen we geen btw, en we willen muziekwinkels geen oneerlijke concurrentie aandoen. Wil je een instrument blijven bespelen? Word dan lid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:instrumenten@soli.nl?subject=Aanvraag%20lenen%20instrument&amp;body=Beste%20instrumentencommissie%2C%0A%0AIk%20las%20dat%20Soli%20soms%20instrumenten%20uitleent%20aan%20niet-leden.%20Ik%20zou%20daar%20graag%20gebruik%20van%20maken%20voor%20een%20optreden.%0A%0ANaam%3A%0AInstrument%3A%0AVoor%20welk%20optreden%20en%20wanneer%3A%0AVia%20welk%20lid%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een lening aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20lid%20worden&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20graag%20lid%20worden%20van%20Soli%20en%20hoor%20graag%20hoe%20ik%20kan%20beginnen.%0A%0ANaam%3A%0AInstrument%3A%0A%0AMet%20vriendelijke%20groet%2C\">Liever lid worden</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "krijg-ik-een-uniform",
+			"title": "Krijg ik een uniform?",
+			"content": "<!-- wp:paragraph -->\n<p>Speel je in een groep die in uniform optreedt, zoals het Harmonieorkest, het Klein Orkest, de Slagwerkgroep of het Marsorkest, dan krijg je een uniform in bruikleen. Onder uniform valt alle kleding die je van Soli krijgt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Je houdt het uniform in goede staat en laat het reinigen voordat je het inlevert. Past het niet meer of is er iets kapot? Meld het bij de contactpersoon van je groep, die regelt het met de uniformcommissie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Aanvraag%20uniform&amp;body=Beste%20Soli%2C%0A%0AIk%20heb%20een%20(ander)%20uniform%20nodig%20en%20hoor%20graag%20hoe%20ik%20daaraan%20kom.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AMaat%20of%20probleem%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een (ander) uniform aan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 3.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-vinden-we-van-de-uniformen",
+			"title": "Wat vinden we van de uniformen?",
+			"content": "<!-- wp:paragraph -->\n<p>Smaak en praktische eisen veranderen. Daarom staat in het vijfjarenplan dat de orkesten de uniforme kleding evalueren, als onderdeel van een periodieke evaluatie door de orkesten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Vind je het uniform te warm of te oud, of vind je het prima? Geef het door aan de contactpersoon van je groep of mail het secretariaat. Schrijf erbij wat je zou veranderen, waarom, en welk alternatief je ziet.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Mening%20over%20de%20uniformen&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20dat%20jullie%20graag%20horen%20wat%20leden%20van%20de%20uniformen%20vinden.%20Mijn%20mening%3A%0A%0AWat%20ik%20zou%20veranderen%3A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Geef je mening over het uniform →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, actie Zelfredzaamheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"instrumenten-en-uniformen",
+				"beleid-en-toekomst"
+			],
+			"public": false
+		},
+		{
+			"slug": "hoeveel-contributie-betaal-ik",
+			"title": "Hoeveel contributie betaal ik?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli kent verschillende tarieven, allemaal per maand. Wat je betaalt, hangt af van je leeftijd, de groep waarin je speelt en hoeveel leden uit je gezin bij Soli zitten. De actuele bedragen staan op <a href=\"/vereniging/lidmaatschap/\">de pagina Lidmaatschap</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Voor je contributie krijg je een instrument in bruikleen, samenspel onder een professionele dirigent, theorielessen en examens. De Algemene Ledenvergadering stelt de bedragen elk jaar vast op voorstel van het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/lidmaatschap/\">Bekijk de tarieven →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:contributie@soli.nl?subject=Vraag%20over%20mijn%20contributie&amp;body=Beste%20Soli%2C%0A%0AIk%20heb%20een%20vraag%20over%20mijn%20contributie%20en%20hoop%20dat%20jullie%20me%20kunnen%20helpen.%20Mijn%20vraag%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag over je contributie</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"contributie-en-kosten",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "wanneer-geldt-de-gezinscontributie",
+			"title": "Wanneer geldt de gezinscontributie?",
+			"content": "<!-- wp:paragraph -->\n<p>Spelen er drie of meer leden uit één gezin bij Soli? Dan betalen jullie samen de gezinscontributie in plaats van ieder apart. Op <a href=\"/vereniging/lidmaatschap/\">de pagina Lidmaatschap</a> lees je wie er meetelt en wat het tarief is.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Is er bij jullie net een derde gezinslid lid geworden? Geef het door, dan passen we het aan.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:contributie@soli.nl?subject=Aanvraag%20gezinscontributie&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20gezinscontributie.%20Volgens%20mij%20komen%20wij%20daarvoor%20in%20aanmerking%2C%20en%20daar%20maken%20we%20graag%20gebruik%20van.%0A%0ANamen%20van%20de%20gezinsleden%3A%0AAdres%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag de gezinscontributie aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/lidmaatschap/\">Bekijk de tarieven</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-betaal-ik-de-contributie",
+			"title": "Hoe betaal ik de contributie?",
+			"content": "<!-- wp:paragraph -->\n<p>Het makkelijkst is een automatische incasso. Soli schrijft de contributie per drie maanden af en je krijgt twee weken vooraf een aankondiging per e-mail. Verandert de contributie, dan hoef je niets aan te passen. Je kunt een afschrijving binnen acht weken terug laten boeken en de machtiging altijd intrekken.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Betaal je nu nog met een maandelijkse overboeking? Stap je over, dan scheelt dat de penningmeester (een vrijwilliger) veel werk. Zet daarna je eigen overboeking stop.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/lidmaatschap/automatische-incasso/\">Regel je automatische incasso →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"contributie-en-kosten",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-kan-de-contributie-even-niet-betalen-wat-nu",
+			"title": "Ik kan de contributie even niet betalen. Wat nu?",
+			"content": "<!-- wp:paragraph -->\n<p>We willen niet dat je om geld stopt met muziek. Het bestuur kan in bijzondere gevallen gehele of gedeeltelijke ontheffing van de contributie geven. Neem vertrouwelijk contact op met de penningmeester, dan zoeken we samen een oplossing.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:penningmeester@soli.nl?subject=Vertrouwelijk%3A%20betaling%20contributie&amp;body=Beste%20penningmeester%2C%0A%0AIk%20kan%20de%20contributie%20op%20dit%20moment%20lastig%20betalen%20en%20zou%20dat%20graag%20vertrouwelijk%20met%20je%20bespreken.%20Zou%20je%20contact%20met%20me%20willen%20opnemen%3F%0A%0ANaam%3A%0ATelefoonnummer%3A%0A%0AMet%20vriendelijke%20groet%2C\">Neem vertrouwelijk contact op →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8 lid 2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"contributie-en-kosten",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-gebeurt-er-met-mijn-contributie",
+			"title": "Wat gebeurt er met mijn contributie?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli maakt geen winst. Contributie, subsidie, acties, verhuur van het muziekcentrum en giften gaan naar de dirigenten en instructeurs, de instrumenten en hun onderhoud, bladmuziek, uniformen en het gebouw. Bestuursleden krijgen geen beloning, alleen een vergoeding van gemaakte kosten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Elk jaar legt het bestuur op de Algemene Ledenvergadering de balans en de staat van baten en lasten voor, en een kascommissie van leden controleert de boeken. Wil je meekijken? Kom naar de ALV of meld je aan voor de kascommissie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:penningmeester@soli.nl?subject=Vraag%20over%20de%20financi%C3%ABn&amp;body=Beste%20penningmeester%2C%0A%0AIk%20ben%20benieuwd%20hoe%20Soli%20de%20contributie%20besteedt%20en%20heb%20een%20vraag%20over%20de%20financi%C3%ABn%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel een vraag aan de penningmeester →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 4, 12 en 13</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"contributie-en-kosten",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-staat-soli-er-financieel-voor",
+			"title": "Hoe staat Soli er financieel voor?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli is een financieel stabiele vereniging met een eigen muziekcentrum, dat we zelf beheren. De grond onder het gebouw is sinds 2015 eigendom van Soli.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur noemt ook de risico’s. Het overheidsbeleid wordt nadeliger, met lagere subsidies en hogere kosten. De gemeentelijke subsidie hangt af van voorwaarden, zoals dat minstens de helft van de leden in Velsen woont. En het instrumentarium veroudert. Elke nieuwe leerling, Vriend van Soli of sponsor helpt de vereniging om die risico’s op te vangen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/steun/\">Bekijk hoe je Soli kunt steunen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Onze kracht en Kritieke issues</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"contributie-en-kosten",
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-zeg-ik-mijn-lidmaatschap-op",
+			"title": "Hoe zeg ik mijn lidmaatschap op?",
+			"content": "<!-- wp:paragraph -->\n<p>Jammer dat je gaat. Opzeggen gaat in twee stappen:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Zeg schriftelijk op bij de ledenadministratie, per mail naar <a href=\"mailto:ledenadministratie@soli.nl\">ledenadministratie@soli.nl</a> of per brief.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Lever alles van Soli in bij je contactpersoon: instrument, uniform en bladmuziek. Jullie tekenen allebei dat alles compleet is.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Je lidmaatschap eindigt pas als je beide stappen hebt gezet; tot die tijd loopt de contributie door. Er geldt een opzegtermijn van vier weken, en leerlingen schrijven zich in voor een heel schooljaar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wil je ons vertellen waarom je stopt? Daar leren we van. Misschien is er ook een oplossing, zoals een andere groep, een pauze of een lagere contributie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:ledenadministratie@soli.nl?subject=Opzegging%20lidmaatschap&amp;body=Beste%20ledenadministratie%2C%0A%0AHierbij%20zeg%20ik%20mijn%20lidmaatschap%20van%20Soli%20op.%20Ik%20hoor%20graag%20wat%20ik%20nog%20moet%20regelen%2C%20bijvoorbeeld%20voor%20het%20inleveren%20van%20spullen%20van%20de%20vereniging.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AIn%20mijn%20bezit%20(instrument%2C%20uniform%2C%20bladmuziek)%3A%0AReden%20(mag%2C%20hoeft%20niet)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Zeg je lidmaatschap op →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20overweeg%20te%20stoppen&amp;body=Beste%20Soli%2C%0A%0AIk%20twijfel%20of%20ik%20bij%20Soli%20wil%20blijven%20en%20zou%20daar%20graag%20eerst%20over%20praten%20voordat%20ik%20een%20besluit%20neem.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AWaarom%20ik%20twijfel%3A%0A%0AMet%20vriendelijke%20groet%2C\">Eerst praten over een oplossing</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 7; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.3</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-mijn-lidmaatschap-tijdelijk-stopzetten",
+			"title": "Kan ik mijn lidmaatschap tijdelijk stopzetten?",
+			"content": "<!-- wp:paragraph -->\n<p>Het reglement kent geen vaste pauzeregeling, maar het bestuur kan in bijzondere gevallen ontheffing geven van verplichtingen en van de contributie. Ga je een tijd naar het buitenland, word je ziek of heb je tijdelijk geen tijd, laat het dan weten voordat je opzegt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Houd je je instrument in die periode, dan blijf je er verantwoordelijk voor. Soms is het handiger het tijdelijk in te leveren, zodat een leerling erop kan spelen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Verzoek%20tijdelijke%20pauze%20lidmaatschap&amp;body=Beste%20bestuur%2C%0A%0AIk%20zou%20mijn%20lidmaatschap%20graag%20tijdelijk%20stopzetten.%20Ik%20las%20dat%20dat%20in%20overleg%20kan%20en%20hoor%20graag%20wat%20daarvoor%20nodig%20is.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AReden%20en%20periode%3A%0A%0AMet%20vriendelijke%20groet%2C\">Bespreek een pauze →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 8 lid 2; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lidmaatschap",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-geef-ik-een-nieuw-adres-e-mailadres-of-iban-door",
+			"title": "Hoe geef ik een nieuw adres, e-mailadres of IBAN door?",
+			"content": "<!-- wp:paragraph -->\n<p>Adres, telefoon of e-mail veranderd? Mail het naar <a href=\"mailto:ledenadministratie@soli.nl\">ledenadministratie@soli.nl</a>. Betaal je met automatische incasso en verandert je rekeningnummer, mail dan <a href=\"mailto:contributie@soli.nl\">contributie@soli.nl</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Houd je e-mailadres actueel: de uitnodiging voor de Algemene Ledenvergadering, de aankondiging van de incasso en nieuws van je groep komen per mail.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:ledenadministratie@soli.nl?subject=Wijziging%20gegevens&amp;body=Beste%20ledenadministratie%2C%0A%0AEr%20is%20iets%20veranderd%20in%20mijn%20gegevens.%20Zouden%20jullie%20dat%20willen%20aanpassen%20in%20de%20ledenadministratie%3F%0A%0ANaam%3A%0ANieuw%20adres%20%2F%20telefoon%20%2F%20e-mail%3A%0AIngangsdatum%3A%0A%0AMet%20vriendelijke%20groet%2C\">Geef je wijziging door →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lidmaatschap"
+			],
+			"public": false
+		},
+		{
+			"slug": "hoe-meld-ik-me-af-voor-een-repetitie-of-optreden",
+			"title": "Hoe meld ik me af voor een repetitie of optreden?",
+			"content": "<!-- wp:paragraph -->\n<p>Kun je niet, meld je dan zo vroeg mogelijk af bij de contactpersoon van je groep, of bij de organisator van de activiteit. Voor de Harmonie is dat de harmoniecommissaris, voor marsoptredens de marsorkestcommissie. Dan kan de dirigent er rekening mee houden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Mis je vaker zonder af te melden, dan volgt eerst een vriendelijk gesprek met je contactpersoon. Daarin kun je uitleggen wat er speelt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Zoek de contactpersoon van je groep →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 2.1.2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lidmaatschap",
+				"orkesten-en-groepen"
+			],
+			"public": false
+		},
+		{
+			"slug": "wat-gebeurt-er-als-ik-vaak-afwezig-ben",
+			"title": "Wat gebeurt er als ik vaak afwezig ben?",
+			"content": "<!-- wp:paragraph -->\n<p>Voor leden die zonder afmelding of zonder goede reden wegblijven bij repetities, optredens of acties, hanteren bestuur, commissarissen en contactpersonen deze richtlijn:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>1e keer: een vriendelijk gesprek met je commissaris of contactpersoon, binnen een week.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>2e keer: een kritisch gesprek binnen twee weken, met de aankondiging van een brief als er niets verandert.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>3e keer: een brief van commissaris en voorzitter met een laatste kans. Bij jeugdleden gaat de brief naar de ouders.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>4e keer: een gesprek met voorzitter en commissaris, met het verzoek naar een andere vereniging uit te kijken.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Zit je in een lastige periode? Vertel het je contactpersoon voordat het zover komt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Neem contact op met je contactpersoon →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lidmaatschap",
+				"bestuur-en-alv"
+			],
+			"public": false
+		},
+		{
+			"slug": "wat-is-mijn-soli",
+			"title": "Wat is Mijn Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Mijn Soli is de ledenpagina van de website. Daar vind je onder meer de mededelingen van het bestuur en informatie die alleen voor leden is, zoals deze veelgestelde vragen voor leden. Je logt in via het Soli-account van admin.soli.nl.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Lukt inloggen niet, of heb je nog geen account? De ledenadministratie helpt je.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/mijn-pagina/\">Naar Mijn Soli →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:ledenadministratie@soli.nl?subject=Hulp%20bij%20inloggen%20op%20Mijn%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20probeer%20in%20te%20loggen%20op%20Mijn%20Soli%2C%20maar%20dat%20lukt%20niet.%20Zouden%20jullie%20me%20daarbij%20willen%20helpen%3F%0A%0ANaam%3A%0AE-mailadres%20waarmee%20ik%20bij%20Soli%20bekend%20ben%3A%0AWat%20er%20misgaat%3A%0A%0AMet%20vriendelijke%20groet%2C\">Hulp bij inloggen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"lidmaatschap",
+				"communicatie"
+			],
+			"public": true
+		},
+		{
+			"slug": "wanneer-word-ik-erelid-of-lid-van-verdienste",
+			"title": "Wanneer word ik erelid of lid van verdienste?",
+			"content": "<!-- wp:paragraph -->\n<p>Ereleden zijn mensen die buitengewoon veel voor Soli hebben betekend. Het bestuur of minstens tien stemgerechtigde leden kunnen iemand voordragen, en de Algemene Ledenvergadering beslist met twee derde van de stemmen. De ALV kan een erelid ook tot beschermheer of erevoorzitter benoemen. Ereleden krijgen een plek op de eregalerij in het muziekcentrum.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ken je iemand die al jaren veel voor Soli doet? Stuur het bestuur een voordracht.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Voordracht%20erelid&amp;body=Beste%20bestuur%2C%0A%0AIk%20ken%20iemand%20die%20veel%20voor%20Soli%20heeft%20betekend%20en%20zou%20die%20persoon%20graag%20voordragen%20als%20erelid%20of%20lid%20van%20verdienste.%0A%0ANaam%3A%0AWaarom%3A%0A%0AMijn%20naam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Draag iemand voor →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/eregalerij/\">Bekijk de eregalerij</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 4</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"lidmaatschap",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "welke-acties-en-klusdagen-zijn-er",
+			"title": "Welke acties en klusdagen zijn er?",
+			"content": "<!-- wp:paragraph -->\n<p>De Algemene Ledenvergadering heeft drie inspanningsverplichtingen vastgesteld:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><strong>Hyacintenactie</strong>: leden verkopen huis aan huis hyacintenbollen in Velsen. In korte tijd brengt dat veel geld op voor instrumenten, bladmuziek en uniformen.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Sop- en klusdagen</strong>: samen houden we ons eigen muziekcentrum schoon en heel.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><strong>Anjercollecte</strong>: een deel van de opbrengst komt terug naar de culturele verenigingen in Velsen.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Je leert er leden van andere groepen kennen. Kun je een keer niet, meld je dan af.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Zet de data in je agenda →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"meedoen",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-wil-vrijwilliger-worden-wat-kan-ik-doen",
+			"title": "Ik wil vrijwilliger worden. Wat kan ik doen?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli draait volledig op vrijwilligers, en die groep vergrijst: de meest actieve vrijwilligers doen dit werk vaak al jaren. We zoeken nieuwe mensen voor bijvoorbeeld:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>barbediening bij repetities en concerten;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>onderhoud van het muziekcentrum in de beheercommissie;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>PR: foto’s maken, berichten schrijven, sociale media bijhouden;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>de feestcommissie, het JAT of een concertcommissie;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>ledenadministratie, uniformen, instrumenten of de muziekbibliotheek;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een bestuursfunctie.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Je kunt beginnen met één keer meehelpen bij een concert, zonder vaste taak. Het bestuur brengt vrijwilligers met elkaar in contact, zodat je kunt leren van wie het werk al doet.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20vrijwilliger%20worden&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20graag%20vrijwilliger%20worden%20bij%20Soli%20en%20hoor%20graag%20waar%20jullie%20hulp%20kunnen%20gebruiken.%0A%0ANaam%3A%0AWat%20ik%20leuk%20vind%20of%20goed%20kan%3A%0AHoeveel%20tijd%20ik%20heb%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan als vrijwilliger →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/vacatures/\">Bekijk de vacatures</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Kritieke issues en strategie Zelfredzaamheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-heb-een-idee-voor-een-activiteit-hoe-pak-ik-dat-aan",
+			"title": "Ik heb een idee voor een activiteit. Hoe pak ik dat aan?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur moedigt nieuwe initiatieven aan, en in het bijzonder ideeën die verschillende groepen samenbrengen of de jeugd bij de ouderen betrekken. Young Soli begon met het idee van één jeugdlid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Zo pak je het aan:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Schrijf in een paar alinea’s wat je wilt doen, voor wie, wanneer, wat het kost en wie er meehelpt.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Stuur het naar het secretariaat.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Het bestuur bespreekt het in de eerstvolgende vergadering (maandelijks, op de tweede woensdag) en laat je weten of het doorgaat.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Gaat het om een optreden of een datum in het muziekcentrum? Dan kijkt het secretariaat ook naar de verenigingsagenda.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Idee%20voor%20een%20activiteit&amp;body=Beste%20bestuur%2C%0A%0AIk%20heb%20een%20idee%20voor%20een%20activiteit%20en%20zou%20dat%20graag%20met%20jullie%20bespreken.%20Hieronder%20beschrijf%20ik%20het%20kort.%0A%0AWat%3A%0AVoor%20wie%3A%0AWanneer%3A%0AKosten%20(schatting)%3A%0AWie%20helpt%20er%20mee%3A%0A%0AMijn%20naam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stuur je idee in →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie Cohesie en Zelfredzaamheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"meedoen",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-doen-de-commissies-en-mogen-ze-zelf-geld-uitgeven",
+			"title": "Wat doen de commissies, en mogen ze zelf geld uitgeven?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli heeft vaste commissies, zoals de beheercommissie, de marsorkestcommissie, de commissies instrumentenbeheer, uniformen, muziekbibliotheek en personeelszaken, de feestcommissie, het JAT en de voorjaarsconcertcommissie. Voor bijzondere gelegenheden komen er tijdelijke commissies bij.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Een commissie bereidt besluiten voor, neemt initiatieven en voert taken uit. In elke commissie zit een bestuurslid of iemand met een volmacht van het bestuur, behalve in de kascommissie. Elke commissie heeft een mandaat: tot een bepaald bedrag beslist ze zelf, daarboven het bestuur. Voor de meeste commissies ligt die grens op € 500, voor de feestcommissie op € 250.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Een commissie bestaat bij voorkeur uit drie of meer leden uit verschillende groepen, dus er is bijna altijd plek voor je.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20in%20een%20commissie&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20graag%20meedoen%20in%20een%20commissie%20en%20hoor%20graag%20waar%20plek%20is.%0A%0ANaam%3A%0AWelke%20commissie%20(of%3A%20weet%20ik%20nog%20niet)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Sluit aan bij een commissie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 12 lid 3</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"meedoen",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-declareer-ik-kosten-die-ik-voor-soli-maak",
+			"title": "Hoe declareer ik kosten die ik voor Soli maak?",
+			"content": "<!-- wp:paragraph -->\n<p>Bestuursleden en commissies mogen kosten declareren bij de penningmeester, voor taken en verantwoordelijkheden waar het bestuur van weet. Stuur de bon of factuur mee. Voor uitgaven boven € 500 vraag je vooraf toestemming aan het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Dirigenten en instructeurs sturen hun factuur naar de penningmeester met een kopie aan de contactpersoon van hun groep. De contactpersoon controleert de factuur, daarna betaalt de penningmeester.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Twijfel je of je iets kunt declareren? Vraag het vooraf aan de penningmeester.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:penningmeester@soli.nl?subject=Declaratie&amp;body=Beste%20penningmeester%2C%0A%0AIk%20heb%20kosten%20gemaakt%20voor%20Soli%20en%20dien%20hierbij%20mijn%20declaratie%20in.%20De%20bon%20zit%20in%20de%20bijlage.%0A%0ANaam%3A%0ACommissie%20of%20taak%3A%0ABedrag%3A%0AIBAN%3A%0AWaarvoor%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stuur je declaratie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"meedoen",
+				"contributie-en-kosten"
+			],
+			"public": false
+		},
+		{
+			"slug": "ik-ben-contactpersoon-wat-wordt-er-van-mij-verwacht",
+			"title": "Ik ben contactpersoon. Wat wordt er van mij verwacht?",
+			"content": "<!-- wp:paragraph -->\n<p>Als contactpersoon houd je je groep draaiende. Je belangrijkste taken:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>nieuwe leden welkom heten en een buddy toewijzen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>zorgen dat leden een instrument, uniform en bladmuziek hebben, en die innemen als iemand stopt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>communiceren over repetities, optredens en mededelingen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>de presentielijst bijhouden en in- en uitstroom doorgeven aan de ledenadministratie;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>facturen van dirigent of instructeur controleren;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>informatie over je groep op de website actueel houden en de PR vooraf en achteraf voorzien van nieuws en foto’s;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>minstens jaarlijks de gespeelde stukken doorgeven aan Buma.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Je bestuursverantwoordelijke en de andere contactpersonen helpen je. Het bestuur werkt aan standaardformulieren die dit werk lichter maken.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20van%20een%20contactpersoon&amp;body=Beste%20bestuur%2C%0A%0AAls%20contactpersoon%20loop%20ik%20tegen%20een%20vraag%20aan%20waar%20ik%20graag%20jullie%20hulp%20bij%20heb.%0A%0AGroep%3A%0AMijn%20vraag%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag hulp of stel een vraag →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"meedoen",
+				"orkesten-en-groepen"
+			],
+			"public": false
+		},
+		{
+			"slug": "waar-komt-de-bladmuziek-vandaan",
+			"title": "Waar komt de bladmuziek vandaan?",
+			"content": "<!-- wp:paragraph -->\n<p>De muziekbibliotheek in het muziekcentrum is uitgebreid. De commissie muziekbibliotheek bestelt nieuwe muziek, kopieert partijen (alleen voor gebruik binnen de vereniging), verdeelt ze over de groepen en archiveert ze weer. Lever je partijen na een project netjes en compleet in.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het bestuur wil de muziekbibliotheek digitaliseren, zodat je je partijen online vindt. Wil je helpen met scannen of ordenen? Meld je bij het secretariaat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20helpen%20bij%20de%20muziekbibliotheek&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20muziekbibliotheek%20en%20zou%20daar%20graag%20bij%20helpen.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Help mee met de muziekbibliotheek →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, actie Digitalisering</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"meedoen",
+				"orkesten-en-groepen"
+			],
+			"public": false
+		},
+		{
+			"slug": "wie-zit-er-in-het-bestuur-en-hoe-werkt-het",
+			"title": "Wie zit er in het bestuur en hoe werkt het?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur bestaat uit een voorzitter en minstens vier andere leden; in de praktijk zijn het er zes of meer. De Algemene Ledenvergadering benoemt ze voor drie jaar, waarna ze herkiesbaar zijn. Volgens een rooster van aftreden treden voorzitter, secretaris en penningmeester, samen het dagelijks bestuur, nooit tegelijk af.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De meeste bestuursleden spelen zelf mee. Maximaal twee bestuurders mogen van buiten de vereniging komen. Elk bestuurslid is commissaris van een of meer groepen en aanspreekpunt voor commissies. Bestuursleden krijgen geen beloning.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wie er nu in zit, zie je op <a href=\"/vereniging/bestuur/\">de bestuurspagina</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/bestuur/\">Bekijk het bestuur →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20aan%20het%20bestuur&amp;body=Beste%20bestuur%2C%0A%0AIk%20heb%20een%20idee%20of%20reactie%20die%20ik%20graag%20met%20het%20bestuur%20deel%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel het bestuur een vraag</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 9 tot en met 12; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 5</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-neemt-het-bestuur-besluiten",
+			"title": "Hoe neemt het bestuur besluiten?",
+			"content": "<!-- wp:paragraph -->\n<p>Het algemeen bestuur vergadert minstens negen keer per jaar, meestal op de tweede woensdag van de maand. Het besluit met gewone meerderheid; staken de stemmen, dan beslist de voorzitter. Van elke vergadering worden notulen gemaakt. Voorzitter en secretaris ondertekenen die na goedkeuring.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Is er direct actie nodig, dan mag het dagelijks bestuur zelf beslissen. Het informeert de rest van het bestuur dan binnen zeven dagen. In gevallen waarin het reglement niet voorziet, beslist het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wil je een onderwerp op de bestuursagenda? Mail het secretariaat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Onderwerp%20voor%20de%20bestuursvergadering&amp;body=Beste%20bestuur%2C%0A%0AIk%20zou%20graag%20een%20onderwerp%20op%20de%20agenda%20van%20de%20bestuursvergadering%20zetten%2C%20namelijk%3A%0A%0AToelichting%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Zet een onderwerp op de agenda →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikelen 5.2, 5.3 en 10</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-de-algemene-ledenvergadering-alv",
+			"title": "Wat is de Algemene Ledenvergadering (ALV)?",
+			"content": "<!-- wp:paragraph -->\n<p>De ALV heeft alle bevoegdheden die niet bij het bestuur liggen. Uiterlijk zes maanden na afloop van het boekjaar (het kalenderjaar) houdt Soli de jaarvergadering. Daar komen in ieder geval aan bod:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>het jaarverslag van het bestuur en de rekening en verantwoording;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>het verslag van de kascommissie en de benoeming van een nieuwe;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>de contributie voor het volgende jaar;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>vacatures in het bestuur;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>voorstellen van het bestuur en van leden.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>De uitnodiging met agenda krijg je minstens zeven dagen vooraf per e-mail. Kom stemmen: hoe meer leden er zijn, hoe beter de besluiten de vereniging vertegenwoordigen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Zoek de datum van de volgende ALV →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Voorstel%20voor%20de%20ALV&amp;body=Beste%20bestuur%2C%0A%0AIk%20zou%20graag%20een%20voorstel%20indienen%20voor%20de%20Algemene%20Ledenvergadering.%20Hieronder%20licht%20ik%20het%20toe.%0A%0AVoorstel%3A%0AToelichting%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Dien een voorstel in</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 13, 14 en 18</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "wie-mag-stemmen-op-de-alv",
+			"title": "Wie mag stemmen op de ALV?",
+			"content": "<!-- wp:paragraph -->\n<p>Ieder lid dat niet geschorst is, heeft één stem. Voor leden jonger dan 18 brengen de ouders of verzorgers die stem uit. Begunstigers (Vrienden van Soli) en ouders van jeugdleden mogen de vergadering bijwonen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Kun je er niet bij zijn? Machtig schriftelijk een ander lid om voor je te stemmen. Als het bestuur dat bij de uitnodiging aangeeft, kun je ook elektronisch stemmen of deelnemen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20over%20stemmen%20op%20de%20ALV&amp;body=Beste%20secretariaat%2C%0A%0AIk%20heb%20een%20vraag%20over%20het%20stemmen%20op%20de%20Algemene%20Ledenvergadering%20en%20hoop%20dat%20jullie%20me%20kunnen%20helpen.%20Mijn%20vraag%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag naar elektronisch deelnemen →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 15</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-me-kandidaat-stellen-voor-het-bestuur",
+			"title": "Kan ik me kandidaat stellen voor het bestuur?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. De meeste bestuursleden spelen zelf mee. Een termijn duurt drie jaar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Er zijn twee routes. Het bestuur draagt kandidaten voor en vermeldt die bij de uitnodiging voor de ALV. Daarnaast kunnen tien of meer leden samen een kandidaat voordragen, schriftelijk en minstens tien dagen voor de vergadering.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wil je weten wat het inhoudt? Loop een bestuursvergadering mee of praat met een bestuurslid. Je zit daarmee nergens aan vast.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:voorzitter@soli.nl?subject=Interesse%20in%20een%20bestuursfunctie&amp;body=Beste%20voorzitter%2C%0A%0AIk%20ben%20benieuwd%20naar%20een%20functie%20in%20het%20bestuur%20en%20zou%20daar%20graag%20eens%20over%20praten.%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0AWat%20me%20aanspreekt%3A%0A%0AMet%20vriendelijke%20groet%2C\">Praat met de voorzitter →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/vacatures/\">Bekijk de vacatures</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 9</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "kunnen-leden-zelf-een-alv-bijeenroepen",
+			"title": "Kunnen leden zelf een ALV bijeenroepen?",
+			"content": "<!-- wp:paragraph -->\n<p>Ja. Vraagt een groep leden met samen minstens een tiende van de stemmen schriftelijk om een Algemene Ledenvergadering, dan moet het bestuur die binnen vier weken bijeenroepen. Doet het bestuur binnen veertien dagen niets, dan mogen de leden de vergadering zelf uitschrijven.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De ALV kan ook besluiten van het bestuur aan haar goedkeuring onderwerpen, en een bestuurder ontslaan of schorsen met twee derde van de stemmen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Een gesprek met het bestuur gaat meestal sneller. Zit je ergens mee, mail dan eerst het secretariaat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20wil%20iets%20bespreken%20met%20het%20bestuur&amp;body=Beste%20bestuur%2C%0A%0AIk%20heb%20een%20idee%20of%20reactie%20die%20ik%20graag%20met%20het%20bestuur%20deel%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Bespreek het eerst met het bestuur →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 10, 12 en 14</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "wie-controleert-de-financien",
+			"title": "Wie controleert de financiën?",
+			"content": "<!-- wp:paragraph -->\n<p>De kascommissie controleert voor elke jaarvergadering de boeken, de kas en de rekening en verantwoording van het bestuur, en brengt daarover verslag uit aan de ALV. Het bestuur moet de commissie alle informatie geven waar ze om vraagt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Leden van de kascommissie zitten niet in het bestuur en zijn geen familie of huisgenoot van de penningmeester. De ALV benoemt je voor twee jaar, met maximaal drie verlengingen van een jaar. Na vijf jaar volgt een tussenjaar.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Heb je iets met cijfers? Meld je aan als kascommissielid of reservelid.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:penningmeester@soli.nl?subject=Aanmelding%20kascommissie&amp;body=Beste%20penningmeester%2C%0A%0AIk%20las%20over%20de%20kascommissie%20en%20zou%20daar%20graag%20aan%20meedoen.%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan voor de kascommissie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 13; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 6</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv",
+				"contributie-en-kosten"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-voorkomt-soli-belangenverstrengeling-in-het-bestuur",
+			"title": "Hoe voorkomt Soli belangenverstrengeling in het bestuur?",
+			"content": "<!-- wp:paragraph -->\n<p>Volgens het huishoudelijk reglement mogen familieleden in de eerste en tweede graad, en mensen die samen een huishouden vormen, niet tegelijk in het dagelijks bestuur zitten. Voor de kascommissie geldt hetzelfde ten opzichte van de penningmeester.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Twee bestuurders vertegenwoordigen de vereniging altijd samen. Voor het kopen of verkopen van bijvoorbeeld het gebouw heeft het bestuur goedkeuring van de ALV nodig. Hangende een schorsing kan het bestuur een bestuurder direct op non-actief stellen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20over%20het%20bestuur&amp;body=Beste%20bestuur%2C%0A%0AIk%20heb%20een%20idee%20of%20reactie%20die%20ik%20graag%20met%20het%20bestuur%20deel%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel je vraag aan het bestuur →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikelen 5.1, 5.4 en 6; Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 12</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "waar-vind-ik-de-statuten-en-het-huishoudelijk-reglement",
+			"title": "Waar vind ik de statuten en het huishoudelijk reglement?",
+			"content": "<!-- wp:paragraph -->\n<p>In de statuten staan het doel van de vereniging, het lidmaatschap, het bestuur en de ALV. Ze zijn op 23 oktober 2020 voor het laatst bij de notaris gewijzigd. Het huishoudelijk reglement werkt dat uit, bijvoorbeeld voor contributiecategorieën, instrumenten, opzeggen en sociale veiligheid. De ALV stelde versie 1.4 vast op 12 april 2024.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Alleen de ALV kan het reglement wijzigen, en voor een statutenwijziging is twee derde van de stemmen nodig. Wil je iets veranderen? Dien een voorstel in voor de ALV.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Graag%20statuten%20en%20huishoudelijk%20reglement&amp;body=Beste%20secretariaat%2C%0A%0AIk%20zou%20graag%20de%20statuten%20en%20het%20huishoudelijk%20reglement%20van%20Soli%20ontvangen.%20Zouden%20jullie%20die%20naar%20me%20willen%20sturen%3F%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag de documenten op →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Voorstel%20wijziging%20huishoudelijk%20reglement&amp;body=Beste%20bestuur%2C%0A%0AIk%20zou%20graag%20een%20wijziging%20van%20het%20huishoudelijk%20reglement%20voorstellen%2C%20namelijk%3A%0A%0AToelichting%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel een wijziging voor</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikelen 19 en 21; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 1</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"bestuur-en-alv",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-het-vijfjarenplan",
+			"title": "Wat is het vijfjarenplan?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur heeft in september 2024 het vijfjarenplan 2024-2029 vastgesteld. Elk jaar rond de zomer bespreekt het bestuur het plan op een heidag en stelt het bij. Het plan beschrijft:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>onze missie, visie en waarden;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>waar Soli sterk in is, en met welke problemen we worstelen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een strategie met vijf pijlers: cohesie, opleidingen, zichtbaarheid, zelfredzaamheid en digitalisering;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>concrete acties, elk met een bestuurslid als eigenaar en een prioriteit.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>In deze veelgestelde vragen lees je per onderwerp wat er in staat. Wil je meedenken over een van de acties? Mail het secretariaat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Meedenken%20over%20het%20vijfjarenplan&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20over%20het%20vijfjarenplan%20en%20denk%20graag%20mee.%20Mijn%20idee%20of%20reactie%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Denk mee over het vijfjarenplan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-is-de-missie-en-visie-van-soli",
+			"title": "Wat is de missie en visie van Soli?",
+			"content": "<!-- wp:paragraph -->\n<p><strong>Missie:</strong> Muziekvereniging Soli stelt zich ten doel de muziek te beoefenen en mee te werken aan de cultureel-muzikale vorming van haar leden en aan het cultureel-maatschappelijk leven.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>Visie:</strong> Soli is een toegankelijke, kwalitatief hoogstaande vereniging die ‘samen goede muziek maken’ faciliteert in de regio Kennemerland. De leden voelen zich thuis bij en verbonden met de vereniging en met elkaar. Ieder draagt naar kunnen een steentje bij.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Herken je dat, of mis je iets? Laat het het bestuur weten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Reactie%20op%20missie%20en%20visie&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20over%20de%20missie%20en%20visie%20van%20Soli%20en%20deel%20graag%20mijn%20reactie%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Geef je reactie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Missie en Visie</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "waar-staat-soli-voor",
+			"title": "Waar staat Soli voor?",
+			"content": "<!-- wp:paragraph -->\n<p>Het vijfjarenplan noemt vier kernwaarden: <strong>samen</strong>, <strong>kwaliteit</strong>, <strong>toegankelijkheid</strong> en <strong>verbondenheid</strong>. We zijn sociaal en bevorderen saamhorigheid. Soli is zichtbaar in de gemeenschap, en de activiteiten en het lidmaatschap zijn laagdrempelig. Binnen de vereniging moedigen we iedereen aan om zichzelf te zijn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Ik%20wil%20kennismaken%20met%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20waar%20Soli%20voor%20staat%20en%20zou%20graag%20kennismaken.%20Kunnen%20we%20iets%20afspreken%3F%0A%0ANaam%3A%0AInstrument%20(of%20wat%20ik%20wil%20leren)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Kom kennismaken →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Waarden</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "waar-is-soli-sterk-in",
+			"title": "Waar is Soli sterk in?",
+			"content": "<!-- wp:paragraph -->\n<p>Volgens het vijfjarenplan excelleert Soli in samen muziek maken en het faciliteren van opleidingen. Het aanbod loopt van peuters tot senioren en van harmonie tot twirl. Daardoor spreekt Soli veel mensen aan en blijven leden langer. Veel vrijwilligers zetten zich in, we organiseren graag evenementen, we zijn financieel stabiel en we exploiteren ons eigen gebouw.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/word-lid/\">Ontdek het zelf: word lid →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Onze kracht</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "met-welke-problemen-worstelt-soli",
+			"title": "Met welke problemen worstelt Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur noemt in het vijfjarenplan deze kritieke issues:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>Nieuwe leden aantrekken blijkt moeilijk, en bij jeugdleden het moeilijkst.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>De sfeer is niet altijd zoals we willen; het verenigingsgevoel ontbreekt soms.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Leden zijn niet altijd op de hoogte van wat er speelt.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Het overheidsbeleid wordt nadeliger: minder subsidie en hogere kosten. De gemeentelijke subsidie vraagt dat minstens de helft van de leden in Velsen woont.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Het vrijwilligersbestand vergrijst, het sterkst onder de meest actieve vrijwilligers.</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>Door de grootte van de vereniging zijn interne communicatie en zichtbaarheid lastig.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Bij elk van deze punten kun je helpen: neem een vriend mee naar een repetitie, help een keer mee of vertel het bestuur wat jij merkt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Mijn%20ervaring%20met%20de%20kritieke%20issues&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20over%20de%20problemen%20waar%20Soli%20mee%20worstelt%20en%20deel%20graag%20mijn%20ervaring%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vertel wat jij merkt →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/orkesten-en-groepen/vacatures/\">Help mee als vrijwilliger</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, Kritieke issues</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-gaat-het-bestuur-doen-aan-de-cohesie-in-de-vereniging",
+			"title": "Wat gaat het bestuur doen aan de cohesie in de vereniging?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur wil het verenigingsgevoel versterken door initiatieven te steunen die verenigingsbreed zijn of verschillende groepen samenbrengen. De acties:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>elk nieuw lid krijgt een buddy (hoogste prioriteit);</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>het JAT nieuw leven inblazen, met leden tot 23 jaar;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>workshops en bijeenkomsten met beroepsmusici, en af en toe samen naar een concert;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een slogan voor Soli ontwikkelen.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Heb je een idee voor een activiteit met meerdere groepen? Mail het bestuur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Idee%20voor%20een%20verenigingsbrede%20activiteit&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20dat%20het%20bestuur%20werkt%20aan%20de%20band%20binnen%20de%20vereniging.%20Ik%20heb%20een%20idee%20voor%20een%20activiteit%20voor%20de%20hele%20vereniging%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stel een gezamenlijke activiteit voor →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie en acties Cohesie</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-wil-soli-zichtbaarder-worden",
+			"title": "Hoe wil Soli zichtbaarder worden?",
+			"content": "<!-- wp:paragraph -->\n<p>Zichtbaarheid is een van de vijf pijlers. De acties uit het vijfjarenplan:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>vaker delen op Facebook en Instagram, vooraf en achteraf: de eerste repetitie, een concert, een JAT-uitje;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>actiever zijn op plekken waar al publiek is: markten, de feestweek, een open dag, een buitenconcert op 5 mei;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>promotieacties zoals play-ins, projectorkesten en proefperiodes, en bijhouden wat werkt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>voldoende zichtbare optredens van alle groepen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>vrijwilligersvacatures plaatsen op Vrijwillig Velsen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>kijken naar de mogelijkheden van de galerij in station Driehuis, naast ons gebouw.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Je kunt helpen door een bericht van Soli te delen of je foto’s van een optreden naar de PR te sturen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:pr@soli.nl?subject=Foto%E2%80%99s%20of%20tip%20voor%20de%20PR&amp;body=Beste%20PR%2C%0A%0AIk%20heb%20foto%E2%80%99s%20of%20een%20tip%20waarmee%20Soli%20zichtbaarder%20kan%20worden%2C%20en%20deel%20die%20graag%20met%20jullie%3A%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stuur foto’s of een tip naar de PR →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:pr@soli.nl?subject=Ik%20wil%20helpen%20met%20PR&amp;body=Beste%20PR%2C%0A%0AIk%20las%20dat%20Soli%20zichtbaarder%20wil%20worden%20en%20zou%20daar%20graag%20bij%20helpen.%0A%0ANaam%3A%0AWat%20ik%20leuk%20vind%20(foto%E2%80%99s%2C%20schrijven%2C%20sociale%20media)%3A%0A%0AMet%20vriendelijke%20groet%2C\">Help mee met PR</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie en acties Zichtbaarheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"communicatie",
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-betekent-zelfredzaamheid-in-het-vijfjarenplan",
+			"title": "Wat betekent zelfredzaamheid in het vijfjarenplan?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur wil dat vrijwilligers zelf knopen kunnen doorhakken. Daarom krijgen commissies en contactpersonen duidelijke mandaten en beleidsstukken, en brengt het bestuur vrijwilligers met elkaar in contact om kennis te delen. Zo wil het bestuur de vereniging efficiënter laten werken en vrijwilligers beter steunen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Jeugdleden mogen ook zelf dingen organiseren, en het bestuur wil jong en oud meer samenbrengen. Daarnaast gaan de orkesten periodiek evalueren.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20over%20mandaat%20of%20contact%20met%20andere%20vrijwilligers&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20over%20zelfredzaamheid%20in%20het%20vijfjarenplan%20en%20heb%20een%20vraag%20over%20mandaat%20of%20contact%20met%20andere%20vrijwilligers%3A%0A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag om een mandaat of maatje →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie en acties Zelfredzaamheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "welke-digitale-verbeteringen-komen-er",
+			"title": "Welke digitale verbeteringen komen er?",
+			"content": "<!-- wp:paragraph -->\n<p>Met de juiste digitale hulpmiddelen wil het bestuur het vrijwilligerswerk lichter maken. De acties:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>de hele route voor wie lid wil worden op de website, met een duidelijke ‘neem contact met mij op’ (hoogste prioriteit). Deze veelgestelde vragen horen daarbij;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>betere internetinfrastructuur in het muziekcentrum;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een gedigitaliseerde muziekbibliotheek;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een planningstool waarmee je zelf snel een ruimte in het muziekcentrum reserveert;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>standaardformulieren voor jaarverslag, ALV, ledenadministratie en instrumentenbeheer.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Ben je handig met websites, netwerken of scannen? Je hulp is welkom, ook voor een paar uur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:voorzitter@soli.nl?subject=Ik%20wil%20helpen%20met%20digitalisering&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20digitale%20verbeteringen%20die%20eraan%20komen%20en%20zou%20daar%20graag%20bij%20helpen.%0A%0ANaam%3A%0AWaar%20ik%20handig%20in%20ben%3A%0A%0AMet%20vriendelijke%20groet%2C\">Help mee met digitalisering →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie en acties Digitalisering</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"communicatie"
+			],
+			"public": true
+		},
+		{
+			"slug": "werkt-soli-samen-met-andere-muziekverenigingen",
+			"title": "Werkt Soli samen met andere muziekverenigingen?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli is aangesloten bij de Muziekorganisatie Noord-Holland en Utrecht (MNHU), en bij de culturele stichting De Velser Gemeenschap, die onder meer koffieconcerten en play-ins organiseert. Soli kan niet alles zelf en zoekt daarom ook samenwerking met derde partijen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>In het vijfjarenplan staan nieuwe stappen: inventariseren welke muziekverenigingen er in Kennemerland zijn, een meet & greet met hun besturen, en contact zoeken met orkesten die stoppen. Speelde je in een orkest dat is opgeheven, dan ben je welkom bij Soli.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Contact%20met%20een%20andere%20vereniging&amp;body=Beste%20bestuur%2C%0A%0AIk%20las%20dat%20Soli%20samenwerkt%20met%20andere%20muziekverenigingen.%20Ik%20zou%20jullie%20graag%20in%20contact%20brengen%20met%3A%0A%0AVereniging%20of%20orkest%3A%0AContactpersoon%3A%0A%0AMet%20vriendelijke%20groet%2C\">Breng ons in contact →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:opleidingen@soli.nl?subject=Mijn%20orkest%20stopt&amp;body=Beste%20Soli%2C%0A%0AMijn%20orkest%20stopt%20helaas%20en%20ik%20zoek%20een%20nieuwe%20plek%20om%20te%20spelen.%20Ik%20zou%20graag%20een%20keer%20bij%20Soli%20komen%20meespelen.%0A%0ANaam%3A%0AInstrument%3A%0AHuidig%20orkest%3A%0A%0AMet%20vriendelijke%20groet%2C\">Mijn orkest stopt, kan ik bij Soli?</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, overige acties</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"beleid-en-toekomst",
+				"bestuur-en-alv"
+			],
+			"public": true
+		},
+		{
+			"slug": "waar-repeteert-soli",
+			"title": "Waar repeteert Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Alle repetities, lessen en veel concerten zijn in het Soli Muziekcentrum, Kerkpad 83, 2071 CX Santpoort-Noord. Het ligt pal naast station Driehuis, en je komt er met de trein, de fiets of de auto.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Naast de concertzaal heeft het gebouw kleinere ruimtes, waaronder de spiegelzaal waar het TwirlTeam traint, en een uitgebreide muziekbibliotheek.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/muziekcentrum/\">Route naar het muziekcentrum →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekcentrum",
+				"lid-worden"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-het-muziekcentrum-huren",
+			"title": "Kan ik het muziekcentrum huren?",
+			"content": "<!-- wp:paragraph -->\n<p>Voor een vergadering, een repetitie of een cursus kun je de grote zaal of de spiegelzaal per dagdeel huren. Vraag de beheercommissie naar de beschikbaarheid en de prijs. De huurinkomsten dragen flink bij aan de begroting van de vereniging.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Feesten en partijen voor externen staat de gebruiksvergunning niet toe. Soli wil de horeca ook geen concurrentie aandoen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:muziekcentrum@soli.nl?subject=Huur%20Soli%20Muziekcentrum&amp;body=Beste%20beheercommissie%2C%0A%0AIk%20las%20dat%20het%20Soli%20Muziekcentrum%20te%20huur%20is%20en%20zou%20het%20graag%20huren.%0A%0AWaarvoor%3A%0ADatum%20en%20tijd%3A%0AAantal%20personen%3A%0AGewenste%20ruimte%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag de beschikbaarheid op →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 7</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"muziekcentrum"
+			],
+			"public": true
+		},
+		{
+			"slug": "mag-ik-als-lid-een-ruimte-gebruiken-om-te-oefenen-of-te-vergaderen",
+			"title": "Mag ik als lid een ruimte gebruiken om te oefenen of te vergaderen?",
+			"content": "<!-- wp:paragraph -->\n<p>Je mag het muziekcentrum alleen gebruiken als iemand van de beheercommissie akkoord heeft gegeven. Vraag het dus voordat je een ruimte gebruikt voor een sectierepetitie, een vergadering of een les.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Het vijfjarenplan noemt een planningstool waarmee je straks zelf snel een ruimte reserveert, zodat we het gebouw optimaal gebruiken.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:muziekcentrum@soli.nl?subject=Aanvraag%20ruimte%20muziekcentrum&amp;body=Beste%20beheercommissie%2C%0A%0AIk%20ben%20lid%20van%20Soli%20en%20zou%20graag%20een%20ruimte%20in%20het%20muziekcentrum%20gebruiken.%0A%0AWaarvoor%3A%0ADatum%20en%20tijd%3A%0AGewenste%20ruimte%3A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een ruimte aan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 7; Vijfjarenplan 2024-2029, actie Digitalisering</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"muziekcentrum",
+				"beleid-en-toekomst"
+			],
+			"public": false
+		},
+		{
+			"slug": "wie-onderhoudt-het-muziekcentrum",
+			"title": "Wie onderhoudt het muziekcentrum?",
+			"content": "<!-- wp:paragraph -->\n<p>De beheercommissie exploiteert en onderhoudt het gebouw: verhuur, onderhoud, advies over vernieuwing en de bar. Uitgaven boven € 500 keurt het bestuur goed. Vrijwilligers doen het meeste werk, op de sop- en klusdagen samen met alle leden.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Kun je klussen of schilderen, of weet je veel van installaties? De beheercommissie kan je goed gebruiken.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:muziekcentrum@soli.nl?subject=Ik%20wil%20helpen%20bij%20het%20muziekcentrum&amp;body=Beste%20beheercommissie%2C%0A%0AIk%20las%20wie%20het%20muziekcentrum%20onderhoudt%20en%20zou%20daar%20graag%20bij%20helpen.%0A%0ANaam%3A%0AWaar%20ik%20handig%20in%20ben%3A%0A%0AMet%20vriendelijke%20groet%2C\">Help de beheercommissie →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"muziekcentrum",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "kan-ik-soli-boeken-voor-een-optreden",
+			"title": "Kan ik Soli boeken voor een optreden?",
+			"content": "<!-- wp:paragraph -->\n<p>Particulieren, bedrijven en organisaties kunnen het Harmonieorkest, het Klein Orkest, het opleidingsorkest, de Slagwerkgroep of het TwirlTeam inhuren. Voor speciale gelegenheden zijn er het Marsorkest, de Pietenband, de Funband, het Stil Orkest en de kerstensembles.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Elke groep heeft vaste richtprijzen, met een lager tarief voor niet-commerciële optredens. Reiskosten komen erbij. Vertel ons de gelegenheid, de datum en de locatie, dan krijg je een voorstel.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Aanvraag%20optreden&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20Soli%20graag%20boeken%20voor%20een%20optreden%20en%20hoor%20graag%20wat%20de%20mogelijkheden%20zijn.%0A%0AGelegenheid%3A%0ADatum%3A%0ALocatie%3A%0AGewenste%20bezetting%20(indien%20bekend)%3A%0ACommercieel%20of%20niet-commercieel%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag een optreden aan →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/pr-en-boekingen/\">Meer over boekingen</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "welke-concerten-geeft-soli",
+			"title": "Welke concerten geeft Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Vaste momenten in het jaar zijn het voorjaarsconcert, waar alle groepen aan bod komen, en het kerstconcert op tweede kerstdag. De opleidingsgroepen presenteren zich aan het eind van het seizoen, en de groepen spelen bij koffieconcerten van De Velser Gemeenschap, festivals, marsen en feesten.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Vrienden van Soli krijgen korting op het voorjaarsconcert.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/agenda/\">Bekijk de concertagenda →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/vrienden-van-soli/\">Word Vriend van Soli</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"optredens-en-boekingen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-word-ik-vriend-van-soli",
+			"title": "Hoe word ik Vriend van Soli?",
+			"content": "<!-- wp:paragraph -->\n<p>Vrienden van Soli (in de statuten begunstigers) steunen de vereniging met minimaal € 15 per jaar; meer mag altijd. Je maakt het over op NL45 RABO 0145 8564 96 ten name van Muziekvereniging Soli.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Je krijgt korting op het voorjaarsconcert, minstens drie keer per jaar informatie over activiteiten waarvoor we je uitnodigen, en speciale acties voor vrienden. Je mag ook de Algemene Ledenvergadering bijwonen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Vraag opa, oma of de buren van een jeugdlid of ze al vriend zijn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/vrienden-van-soli/\">Word Vriend van Soli →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:ledenadministratie@soli.nl?subject=Aanmelding%20Vriend%20van%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20las%20over%20de%20Vrienden%20van%20Soli%20en%20word%20graag%20Vriend.%0A%0ANaam%3A%0AAdres%3A%0AE-mail%3A%0A%0AMet%20vriendelijke%20groet%2C\">Meld je aan als vriend</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 3; Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 4</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"steunen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-kan-ik-soli-verder-steunen",
+			"title": "Hoe kan ik Soli verder steunen?",
+			"content": "<!-- wp:paragraph -->\n<p>Je kunt Soli op verschillende manieren steunen:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>een eenmalige of periodieke gift;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>sponsoring door je bedrijf, bijvoorbeeld van een concert of nieuwe instrumenten;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>je stem bij acties zoals Rabo ClubSupport;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>hyacintenbollen kopen als een lid aanbelt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een kaartje kopen voor een concert, en iemand meenemen.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Soli heeft geen ANBI-status. Wil je weten wat dat betekent voor de fiscale aftrek van je gift, vraag het de penningmeester of je belastingadviseur.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/steun/\">Bekijk hoe je kunt steunen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Sponsoring%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20zou%20Soli%20graag%20steunen%20en%20hoor%20graag%20wat%20de%20mogelijkheden%20voor%20sponsoring%20zijn.%0A%0ANaam%3A%0ABedrijf%3A%0ATelefoon%3A%0A%0AMet%20vriendelijke%20groet%2C\">Bespreek sponsoring</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"steunen"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-zorgt-soli-voor-een-veilige-vereniging",
+			"title": "Hoe zorgt Soli voor een veilige vereniging?",
+			"content": "<!-- wp:paragraph -->\n<p>Soli werkt met de toolkit In veilige handen van de Vereniging Nederlandse Organisaties Vrijwilligerswerk. Bij Soli houdt dat in:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>omgangsregels waar iedereen die Soli bezoekt zich aan houdt;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een zorgvuldig aannamebeleid voor dirigenten, instructeurs en vrijwilligers;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>iedere dirigent, instructeur en vrijwilliger tekent de gedragscode en vraagt een Verklaring Omtrent Gedrag (VOG) aan;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>ten minste twee vertrouwenspersonen;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>een meldprotocol, en registratie bij de Stichting Tuchtrecht Vrijwilligerswerk.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/in-veilige-handen/\">Lees over In veilige handen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/in-veilige-handen/omgangsregels/\">Bekijk de omgangsregels</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"veiligheid-en-privacy",
+				"kinderen-en-jeugd"
+			],
+			"public": true
+		},
+		{
+			"slug": "bij-wie-kan-ik-terecht-als-ik-me-niet-veilig-of-prettig-voel",
+			"title": "Bij wie kan ik terecht als ik me niet veilig of prettig voel?",
+			"content": "<!-- wp:paragraph -->\n<p>Pesten, intimidatie, ongewenste aanrakingen en discriminatie horen niet bij Soli. Vraag eerst degene die je hindert ermee te stoppen. Lukt dat niet, of durf je dat niet, vraag dan iemand anders om hulp.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>De vertrouwenspersonen luisteren vertrouwelijk en helpen je bij de volgende stap. Hun contactgegevens staan op <a href=\"/vereniging/in-veilige-handen/\">de pagina In veilige handen</a> (log in om ze te zien). Je kunt ook bij je contactpersoon of een bestuurslid terecht. In het meldprotocol lees je wat er daarna gebeurt.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/in-veilige-handen/\">Naar de vertrouwenspersonen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/vereniging/in-veilige-handen/meldprotocol/\">Lees het meldprotocol</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"veiligheid-en-privacy"
+			],
+			"public": true
+		},
+		{
+			"slug": "moet-ik-een-vog-aanvragen",
+			"title": "Moet ik een VOG aanvragen?",
+			"content": "<!-- wp:paragraph -->\n<p>Iedere dirigent, instructeur en vrijwilliger tekent de gedragscode van de NOV. Daarmee geef je het bestuur toestemming om bij Justis een Verklaring Omtrent Gedrag (VOG) voor je aan te vragen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Ga je als vrijwilliger aan de slag en heb je nog geen VOG-verzoek gekregen? Meld je bij het secretariaat.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=VOG%20aanvragen&amp;body=Beste%20secretariaat%2C%0A%0AIk%20ben%20(nieuwe)%20vrijwilliger%20bij%20Soli%20en%20heb%20nog%20geen%20VOG.%20Zouden%20jullie%20me%20willen%20helpen%20die%20aan%20te%20vragen%3F%0A%0ANaam%3A%0ATaak%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag je VOG aan →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 8</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"veiligheid-en-privacy",
+				"meedoen"
+			],
+			"public": true
+		},
+		{
+			"slug": "worden-er-foto-s-van-mij-gepubliceerd",
+			"title": "Worden er foto’s van mij gepubliceerd?",
+			"content": "<!-- wp:paragraph -->\n<p>Bij evenementen waar Soli een rol speelt, maken we foto’s, en de pers mag dat ook. Met je aanmelding als lid ga je akkoord met publicatie van foto’s die bij verenigingsactiviteiten worden gemaakt. We plaatsen alleen foto’s van optredens, repetities en andere activiteiten, en nooit foto’s die compromitterend kunnen zijn.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Sta je herkenbaar op een foto en wil je dat niet? Laat het weten. Dan maken we je onherkenbaar of verwijderen we de foto meteen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Je mag zelf foto’s maken. Wil je een foto van een ander lid publiceren, vraag die persoon dan eerst om toestemming; dat eist de AVG.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:pr@soli.nl?subject=Verzoek%20foto%20verwijderen&amp;body=Beste%20PR%2C%0A%0AIk%20zag%20een%20foto%20van%20mij%20op%20een%20kanaal%20van%20Soli.%20Zouden%20jullie%20die%20willen%20verwijderen%2C%20of%20mij%20onherkenbaar%20willen%20maken%3F%0A%0AWaar%20staat%20de%20foto%20(link)%3A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Laat een foto verwijderen →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:pr@soli.nl?subject=Foto%E2%80%99s%20voor%20de%20PR&amp;body=Beste%20PR%2C%0A%0AIk%20heb%20foto%E2%80%99s%20gemaakt%20van%20een%20optreden%20of%20activiteit%20van%20Soli%20en%20deel%20die%20graag%20met%20jullie.%0A%0AWelke%20activiteit%3A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Deel je foto’s met de PR</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 9</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"veiligheid-en-privacy",
+				"communicatie"
+			],
+			"public": true
+		},
+		{
+			"slug": "wat-doet-soli-met-mijn-persoonsgegevens",
+			"title": "Wat doet Soli met mijn persoonsgegevens?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur houdt een register bij met de namen en adressen van alle leden, zoals de statuten voorschrijven. We gebruiken je gegevens voor de ledenadministratie, de contributie, de uitnodiging voor de ALV en nieuws over je groep. Binnen het bestuur is één persoon aanspreekpunt voor privacy.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wil je weten welke gegevens we van je hebben, of iets laten aanpassen? Lees <a href=\"/privacy/\">het privacyreglement</a> of mail de ledenadministratie.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/privacy/\">Lees het privacyreglement →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:ledenadministratie@soli.nl?subject=Inzage%20persoonsgegevens&amp;body=Beste%20ledenadministratie%2C%0A%0AIk%20zou%20graag%20willen%20weten%20welke%20persoonsgegevens%20Soli%20van%20mij%20bewaart.%20Zouden%20jullie%20me%20een%20overzicht%20willen%20sturen%3F%0A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Vraag je gegevens op</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Statuten van Muziekvereniging Soli (23 oktober 2020), artikel 5 lid 2</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"veiligheid-en-privacy",
+				"lidmaatschap"
+			],
+			"public": true
+		},
+		{
+			"slug": "hoe-blijf-ik-op-de-hoogte-van-wat-er-speelt",
+			"title": "Hoe blijf ik op de hoogte van wat er speelt?",
+			"content": "<!-- wp:paragraph -->\n<p>Het bestuur weet dat leden niet altijd horen wat er speelt, en wil de interne communicatie en transparantie verbeteren. Je vindt het nieuws:</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li>op <a href=\"/nieuws/\">de nieuwspagina</a> en in <a href=\"/agenda/\">de agenda</a>;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>in de mededelingen op <a href=\"/mijn-pagina/\">Mijn Soli</a> (voor leden);</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>op de Facebook- en Instagrampagina van Muziekvereniging Soli;</li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li>via de contactpersoon van je groep.</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:paragraph -->\n<p>Hoorde je iets te laat? Laat het weten, dan zoeken wij uit waar de informatie bleef hangen.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"/nieuws/\">Lees het laatste nieuws →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Ik%20mis%20informatie&amp;body=Beste%20Soli%2C%0A%0AIk%20had%20graag%20eerder%20iets%20gehoord%20over%20het%20volgende%2C%20en%20ik%20denk%20dat%20anderen%20dat%20ook%20zouden%20willen%3A%0A%0ANaam%3A%0AOrkest%20of%20groep%3A%0A%0AMet%20vriendelijke%20groet%2C\">Ik mis informatie</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Vijfjarenplan 2024-2029, strategie Zichtbaarheid</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"communicatie"
+			],
+			"public": true
+		},
+		{
+			"slug": "wie-mag-namens-soli-spreken-op-sociale-media",
+			"title": "Wie mag namens Soli spreken op sociale media?",
+			"content": "<!-- wp:paragraph -->\n<p>Alleen officiële kanalen met de titel “Muziekvereniging Soli” spreken namens de vereniging. Een bestuurslid is verantwoordelijk voor de officiële communicatie en bepaalt wie er berichten mag plaatsen. Als lid mag je zelf over Soli posten en berichten van Soli delen, en daar help je de vereniging mee.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Wil je dat er iets over jouw groep op de website of sociale media komt? Stuur het naar de PR.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:pr@soli.nl?subject=Bericht%20voor%20website%20of%20sociale%20media&amp;body=Beste%20PR%2C%0A%0AIk%20heb%20nieuws%20dat%20volgens%20mij%20goed%20op%20de%20website%20of%20sociale%20media%20van%20Soli%20past%2C%20namelijk%3A%0A%0AWanneer%3A%0AFoto%E2%80%99s%20(in%20de%20bijlage)%3A%0ANaam%3A%0A%0AMet%20vriendelijke%20groet%2C\">Stuur een bericht naar de PR →</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->\n\n<!-- wp:paragraph {\"className\":\"soli-faq-source\",\"fontSize\":\"small\"} -->\n<p class=\"soli-faq-source has-small-font-size\"><em>Vastgelegd in: Huishoudelijk reglement (versie 1.4, 12 april 2024), artikel 9</em></p>\n<!-- /wp:paragraph -->",
+			"topics": [
+				"communicatie"
+			],
+			"public": true
+		},
+		{
+			"slug": "ik-heb-een-vraag-die-hier-niet-tussen-staat-wie-helpt-me",
+			"title": "Ik heb een vraag die hier niet tussen staat. Wie helpt me?",
+			"content": "<!-- wp:paragraph -->\n<p>Mail <a href=\"mailto:secretariaat@soli.nl\">secretariaat@soli.nl</a>, dan zorgen wij dat je vraag bij de juiste persoon komt. Met vragen over lessen en lid worden kun je meteen terecht bij <a href=\"mailto:opleidingen@soli.nl\">opleidingen@soli.nl</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Komt jouw vraag vaker voor? Dan zetten we hem in deze lijst.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:buttons -->\n<div class=\"wp-block-buttons\"><!-- wp:button -->\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"mailto:secretariaat@soli.nl?subject=Vraag%20aan%20Soli&amp;body=Beste%20Soli%2C%0A%0AIk%20heb%20een%20vraag%20die%20ik%20niet%20tussen%20de%20veelgestelde%20vragen%20kon%20vinden.%20Zouden%20jullie%20me%20willen%20helpen%3F%20Mijn%20vraag%3A%0A%0A%0AMet%20vriendelijke%20groet%2C\">Stel je vraag →</a></div>\n<!-- /wp:button -->\n\n<!-- wp:button {\"className\":\"is-style-outline\"} -->\n<div class=\"wp-block-button is-style-outline\"><a class=\"wp-block-button__link wp-element-button\" href=\"/contact/\">Bekijk alle contactgegevens</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->",
+			"topics": [
+				"communicatie",
+				"lid-worden"
+			],
+			"public": true
+		}
+	]
+}
