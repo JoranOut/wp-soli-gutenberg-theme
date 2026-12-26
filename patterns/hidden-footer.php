@@ -53,6 +53,7 @@
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/veelgestelde-vragen/' ) ); ?>"><?php esc_html_e( 'Veelgestelde vragen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Muziekcentrum', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/eregalerij/' ) ); ?>"><?php esc_html_e( 'Eregalerij', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vrijwilligerstaken/' ) ); ?>"><?php esc_html_e( 'Vrijwilligerstaken', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 			</ul>
 			<!-- /wp:list -->
 		</div>

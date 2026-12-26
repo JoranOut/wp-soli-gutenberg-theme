@@ -2,7 +2,7 @@
 /**
  * Mijn Soli
  *
- * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, taken uit wp-soli-taken-plugin; onderaan een verwijzing naar de pagina Veelgestelde vragen. Gebruik het paginacanvas-sjabloon.
+ * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, een link naar de pagina Vrijwilligerstaken; onderaan een verwijzing naar de pagina Veelgestelde vragen. Gebruik het paginacanvas-sjabloon.
  *
  * @package Soli_Gutenberg_Theme
  */
@@ -144,23 +144,7 @@
 </section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","align":"full","backgroundColor":"sand","anchor":"mijn-taken","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|30"}}} -->
-<section id="mijn-taken" class="wp-block-group alignfull has-sand-background-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
-	<!-- wp:group {"align":"wide","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
-	<div class="wp-block-group alignwide">
-		<!-- wp:heading {"level":2,"fontSize":"xx-large"} -->
-		<h2 class="wp-block-heading has-xx-large-font-size"><?php esc_html_e( 'Taken', 'soli-gutenberg-theme' ); ?></h2>
-		<!-- /wp:heading -->
-
-		<!-- wp:paragraph -->
-		<p><?php esc_html_e( 'Wie doet wat bij Soli? Zoek een taak en zie bij wie je terechtkunt.', 'soli-gutenberg-theme' ); ?></p>
-		<!-- /wp:paragraph -->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:soli-taken/taken-index {"align":"wide"} /-->
-</section>
-<!-- /wp:group -->
+<!-- wp:pattern {"slug":"soli-gutenberg-theme/taken-teaser"} /-->
 
 <!-- wp:group {"tagName":"section","anchor":"mijn-agenda","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} -->
 <section id="mijn-agenda" class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">

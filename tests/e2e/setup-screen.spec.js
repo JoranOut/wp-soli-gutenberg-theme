@@ -45,8 +45,8 @@ test.describe( 'Soli setup screen', () => {
 	test( 'reports the seeded site as complete', async ( { admin, page } ) => {
 		await visit( admin );
 
-		// 35 manifest pages + 17 groups + home.
-		await expect( page.getByText( '53 van de 53' ) ).toBeVisible();
+		// 36 manifest pages + 17 groups + home.
+		await expect( page.getByText( '54 van de 54' ) ).toBeVisible();
 
 		// Pages init-pages just created must compare equal to their files,
 		// or every site would list its whole structure as changed.
@@ -357,6 +357,19 @@ test.describe( 'Soli setup screen', () => {
 				data: { content: original },
 			} );
 		}
+	} );
+
+	test( 'creates no taken without the taken plugin', async ( {
+		admin,
+		page,
+	} ) => {
+		// The tests env has no plugins, so soli_taak is not registered.
+		await visit( admin );
+		await page.getByRole( 'button', { name: 'Taken aanmaken' } ).click();
+
+		await expect( page.locator( '.notice-warning' ) ).toContainText(
+			'activeer eerst de plugin wp-soli-taken-plugin'
+		);
 	} );
 
 	test( 'creates no FAQs without the FAQ plugin', async ( {

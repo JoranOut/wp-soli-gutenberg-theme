@@ -30,6 +30,7 @@ final class CLI {
 		\WP_CLI::add_command( 'soli init-pages', array( self::class, 'init_pages' ) );
 		\WP_CLI::add_command( 'soli seed-demo', array( self::class, 'seed_demo' ) );
 		\WP_CLI::add_command( 'soli init-menu', array( self::class, 'init_menu' ) );
+		\WP_CLI::add_command( 'soli init-taken', array( self::class, 'init_taken' ) );
 		\WP_CLI::add_command( 'soli init-faqs', array( self::class, 'init_faqs' ) );
 	}
 
@@ -131,6 +132,23 @@ final class CLI {
 			\WP_CLI::error( 'Hoofdmenu niet geïnstalleerd.' );
 		}
 		self::report( $report, 'Hoofdmenu' );
+	}
+
+	/**
+	 * Create and publish the volunteer taken. Needs wp-soli-taken-plugin.
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp soli init-taken
+	 *
+	 * @return void
+	 */
+	public static function init_taken(): void {
+		$report = Taken_Installer::install();
+		foreach ( $report['warnings'] as $warning ) {
+			\WP_CLI::warning( $warning );
+		}
+		self::report( $report, 'Taken' );
 	}
 
 	/**

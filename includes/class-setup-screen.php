@@ -78,6 +78,8 @@ final class Setup_Screen {
 				$report = Site_Initializer::seed_demo_content();
 			} elseif ( 'menu' === $action ) {
 				$report = Main_Menu::install();
+			} elseif ( 'taken' === $action ) {
+				$report = Taken_Installer::install();
 			} elseif ( 'faqs' === $action ) {
 				$report = Faq_Installer::install();
 			} elseif ( 'overwrite' === $action ) {
@@ -170,6 +172,24 @@ final class Setup_Screen {
 					<?php wp_nonce_field( 'soli_setup' ); ?>
 					<input type="hidden" name="soli_action" value="menu" />
 					<?php submit_button( __( 'Hoofdmenu installeren', 'soli-gutenberg-theme' ), 'secondary', 'submit', false ); ?>
+				</form>
+			</div>
+
+			<div class="card">
+				<h2><?php esc_html_e( 'Vrijwilligerstaken', 'soli-gutenberg-theme' ); ?></h2>
+				<p>
+					<?php
+					printf(
+						/* translators: %d: number of taken. */
+						esc_html__( 'Maakt %d vrijwilligerstaken aan en publiceert ze, van schoonmaakteam tot penningmeester. Ze zijn alleen zichtbaar voor ingelogde leden. Een taak met dezelfde naam of slug wordt overgeslagen, dus herhaald uitvoeren maakt niets dubbel. Vereist de plugin wp-soli-taken-plugin.', 'soli-gutenberg-theme' ),
+						count( Taken_Installer::taken() )
+					);
+					?>
+				</p>
+				<form method="post">
+					<?php wp_nonce_field( 'soli_setup' ); ?>
+					<input type="hidden" name="soli_action" value="taken" />
+					<?php submit_button( __( 'Taken aanmaken', 'soli-gutenberg-theme' ), 'secondary', 'submit', false ); ?>
 				</form>
 			</div>
 

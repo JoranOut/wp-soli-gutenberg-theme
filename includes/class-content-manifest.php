@@ -104,6 +104,14 @@ final class Content_Manifest {
 				'members_only' => true,
 			),
 			array(
+				'slug'         => 'vrijwilligerstaken',
+				'title'        => 'Vrijwilligerstaken',
+				'parent'       => '',
+				'template'     => 'page-canvas',
+				'file'         => 'page-vrijwilligerstaken',
+				'members_only' => true,
+			),
+			array(
 				'slug'         => 'orkesten-en-groepen',
 				'title'        => 'Orkesten en groepen',
 				'parent'       => '',
