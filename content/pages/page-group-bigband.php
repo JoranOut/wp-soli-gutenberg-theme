@@ -2,7 +2,7 @@
 /**
  * Groepspagina: Bigband
  *
- * Volledige inhoud voor de Bigband-pagina (tekst, setlist, oproep voor trompet en trombone, zijbalk met praktische info, contact en agenda). Gebruik het Groepspagina-sjabloon.
+ * Volledige inhoud voor de Bigband-pagina (tekst, setlist met opnames om af te spelen, oproep voor trompet en trombone, zijbalk met praktische info, contact en agenda). Gebruik het Groepspagina-sjabloon.
  *
  * @package Soli_Gutenberg_Theme
  */
@@ -16,6 +16,16 @@ $soli_bb_cta = array(
 		"Beste Marjolein,\n\nGraag kom ik een keer langs bij de bigband.\n\nNaam:\nInstrument:\nErvaring:\n\nMet vriendelijke groet,",
 		'soli-gutenberg-theme'
 	),
+);
+
+// Concert of 1 November 2026, the latest recording with the whole setlist. Swap in media library files via the block once they are uploaded.
+$soli_bb_recording = 'https://sad.soli.nl/opnamen/bigband/20261101%20BB%20Solicentrum/';
+$soli_bb_tracks    = array(
+	array( '08%20Skyfall.mp3', 'Skyfall', 'James Bond' ),
+	array( '03%20Love%20boat%20theme.mp3', 'Love Boat', '' ),
+	array( '05%20I%20wanna%20be%20like%20you.mp3', 'I Wanna Be Like You', 'Jungle Book' ),
+	array( '06%20Feeling%20good.mp3', 'Feeling Good', '' ),
+	array( '01%20Hawaii%205-0.mp3', 'Hawaii Five-O', '' ),
 );
 ?>
 <!-- wp:soli/featured-image {"lock":{"move":true,"remove":true}} /-->
@@ -74,25 +84,13 @@ $soli_bb_cta = array(
 			<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Zo spelen we onder andere', 'soli-gutenberg-theme' ); ?></h2>
 			<!-- /wp:heading -->
 
-			<!-- wp:list {"ordered":true} -->
-			<ol class="wp-block-list">
-				<!-- wp:list-item -->
-				<li>Skyfall (James Bond)</li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li>Love Boat</li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li>I Wanna Be Like You (Jungle Book)</li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li>Feeling Good</li>
-				<!-- /wp:list-item -->
-				<!-- wp:list-item -->
-				<li>Hawaii Five-O</li>
-				<!-- /wp:list-item -->
-			</ol>
-			<!-- /wp:list -->
+			<?php foreach ( $soli_bb_tracks as $soli_bb_track ) : ?>
+			<!-- wp:soli/audio <?php echo wp_json_encode( array_filter( array( 'url' => $soli_bb_recording . $soli_bb_track[0], 'title' => $soli_bb_track[1], 'caption' => $soli_bb_track[2] ) ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_json_encode returns valid JSON for the block comment. ?> /-->
+			<?php endforeach; ?>
+
+			<!-- wp:paragraph {"className":"soli-fact-note"} -->
+			<p class="soli-fact-note"><?php esc_html_e( 'Live opgenomen op 1 november 2026 in het Soli Muziekcentrum.', 'soli-gutenberg-theme' ); ?></p>
+			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 

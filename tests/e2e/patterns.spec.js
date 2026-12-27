@@ -79,7 +79,12 @@ test.describe( 'Soli patterns', () => {
 		await expect(
 			page.locator( '.soli-fb-aside h2', { hasText: 'Praktisch' } )
 		).toBeVisible();
-		await expect( page.locator( '.soli-setlist li' ) ).toHaveCount( 5 );
+		const players = page.locator( '.soli-setlist .wp-block-soli-audio' );
+		await expect( players ).toHaveCount( 5 );
+		await expect( players.first().locator( '.soli-audio__title' ) ).toHaveText( 'Skyfall' );
+		await expect(
+			players.first().getByRole( 'button', { name: 'Afspelen: Skyfall' } )
+		).toBeVisible();
 		await expect( page.locator( '#bigband-meespelen' ) ).toHaveCount( 1 );
 	} );
 
