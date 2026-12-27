@@ -18,19 +18,19 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">In de samenspelklas werk je samen toe naar je eerste &eacute;chte diploma. De meeste leerlingen komen uit de opstapklas en spelen dan al een jaar of twee.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'De samenspelklas staat onder leiding van dirigent Helen van Wolferen. In de samenspelklas spelen leerlingen vanaf ongeveer één à twee jaar les. De meeste leerlingen hebben in de periode daarvoor meegespeeld in de opstapklas.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De samenspelklas staat onder leiding van dirigent Helen van Wolferen. Je zit hier in het traject naar het HaFaBra A-diploma: een landelijk erkend diploma met theorie en praktijk. Gemiddeld doen leerlingen daar twee tot drie jaar over. Dat hangt af van je instrument, je talent en je inzet. Heb je het A-diploma binnen, dan stroom je aan het begin van het nieuwe cursusjaar door naar het opleidingsorkest.</p>
+		<p><?php esc_html_e( 'De leerlingen van de samenspelklas zitten in het traject dat naar het HaFaBra A-diploma leidt. Het A-diploma is landelijk erkend. Gemiddeld doen de leerlingen er twee tot drie jaar over om het A-diploma te halen (theorie en praktijk). De leerlingen zitten dus meestal één tot twee jaar in de samenspelklas. Dit hangt samen met de moeilijkheidsgraad van het instrument en de vorderingen van de leerling (talent en inzet). Na het behalen van het A-diploma kunnen de leerlingen doorstromen naar het opleidingsorkest. Deze overgang vindt plaats aan het begin van een nieuw cursusjaar.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>En we oefenen niet alleen: de samenspelklas geeft elk jaar een paar concerten. Denk aan VG-sessions Young, het decemberconcert, het voorjaarsconcert van de hele vereniging en het familieconcert aan het eind van het seizoen, waar alle opleidingsgroepen zich presenteren.</p>
+		<p><?php esc_html_e( 'Door de samenspelklas worden enkele concerten per jaar gegeven. Zo zijn er het ‘VG-sessions Young’, en het decemberconcert. En is het gebruikelijk om aan het eind van het seizoen mee te doen aan de presentatie van alle opleidingsgroepen in het Solicentrum (familieconcert). Ook speelt de samenspelklas op het verenigingsbrede voorjaarsconcert.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Alle blaas- en slagwerkinstrumenten zijn welkom. Kom gerust eens kijken op donderdagavond. Samenspelen is niet alleen heel leuk, je leert er ook nog eens veel van.</p>
+		<p><?php esc_html_e( 'In de samenspelklas zijn alle blaas- en percussie-instrumenten welkom. Neem contact op of kom eens langs, want samenspelen is heel leuk, en je leert er veel van.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<?php echo Dino_Image::band( array( 'saxofoon-oranje', 'euphonium', 'trombone', 'trom' ), false, '40' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
@@ -92,7 +92,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Kom eens langs bij een repetitie, of mail ons over lessen, instrument en lidmaatschap.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Neem contact op of kom eens langs.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -104,7 +104,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_ssk_cta = array(
-				'buttonText'  => __( 'Kom eens meespelen →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Kom eens meespelen', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden samenspelklas', 'soli-gutenberg-theme' ),
 				'to'          => 'opleidingen@soli.nl',
 				'subject'     => __( 'Aanmelding samenspelklas', 'soli-gutenberg-theme' ),

@@ -17,15 +17,15 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">De pietenband van Soli, een vijftiental enthousiaste muzikanten, luistert elk jaar met veel plezier sinterklaasintochten en -feesten op. In de omgeving is de band niet meer weg te denken.</p>
+		<p class="soli-page-lede">De pietenband van Soli bestaat uit een 15-tal enthousiaste muzikanten die elk jaar met veel plezier sinterklaasoptochten en -festiviteiten opluistert. Inmiddels is de pietenband in de omgeving niet meer weg te denken.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Ook elders in het land speelt de band op grote evenementen, zoals de intocht van Den Haag en het pietendorp van Harderwijk.</p>
+		<p>Ook op andere plekken in het land wordt deelgenomen aan grote evenementen, zoals de intocht van Den Haag en het pietendorp van Harderwijk.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Het repertoire is breed: kinderen zingen mee met de gezellige, ouderwetse liedjes als &ldquo;Zie ginds komt de stoomboot&rdquo; en springen mee op nieuwere nummers als &ldquo;Sinterklaas wie kent hem niet&rdquo;.</p>
+		<p>De band beschikt over een uitgebreid repertoire. Zo kunnen kinderen meezingen met de altijd gezellige, ouderwetse liedjes als &ldquo;Zie ginds komt de stoomboot&rdquo;, maar ook meespringen met nieuwere liedjes als &ldquo;Sinterklaas wie kent hem niet&rdquo;.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -39,7 +39,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'In verband met de maatschappelijke discussie zijn wij niet langer te boeken als zwarte pietenband. We denken graag met u mee hoe we van uw sintviering tóch een muzikaal feest maken.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'I.v.m. de recente maatschappelijke discussie zijn wij niet langer te boeken als zwarte pietenband. Wij denken graag mee hoe we van uw sintviering toch een muzikaal feest kunnen maken.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -68,7 +68,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Seizoen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'rond Sinterklaas, door het hele land', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'sinterklaasoptochten en -festiviteiten, in de omgeving en elders in het land', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
@@ -83,7 +83,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Een sinterklaasfeest gepland? Neem contact met ons op.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Ook een Sinterklaasfeestje gepland? Neem contact met ons op via pietenband@soli.nl.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -95,7 +95,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_pb_cta = array(
-				'buttonText'  => __( 'Boek de pietenband →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Boek de pietenband', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Boek de pietenband', 'soli-gutenberg-theme' ),
 				'to'          => 'pietenband@soli.nl',
 				'subject'     => __( 'Boekingsaanvraag pietenband', 'soli-gutenberg-theme' ),

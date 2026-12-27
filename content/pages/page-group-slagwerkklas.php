@@ -18,11 +18,11 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Alle trommelaars opgelet: in de slagwerkklas leer je bij Soli zelf trommelen &eacute;n samenspelen op alle soorten slagwerkinstrumenten.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'Vanaf september 2012 is er bij Soli een nieuwe groep: de slagwerkklas. Dit is een groep leerlingen waarvoor we de opleiding in eigen huis verzorgen en één keer per week samenspelen op de verschillende slagwerkinstrumenten.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De opleiding verzorgen we in eigen huis. Beginners spelen onder leiding van Wendy Palomeque op maandagavond in het Soli Muziekcentrum, en &eacute;&eacute;n keer per week spelen we samen. Zijn de eerste stappen gezet, dan promoveer je naar de tweede groep, die af en toe zelfs al meedoet met optredens van de slagwerkgroep.</p>
+		<p><?php esc_html_e( 'Beginners spelen onder leiding van Wendy Palomeque op maandagavond in het Soli muziekcentrum. Als de eerste stappen gezet zijn worden de leerlingen gepromoveerd naar de tweede groep, die af en toe zelfs al met optredens van de slagwerkgroep mee mag doen.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -36,7 +36,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'Kom eens kijken op maandagavond. Meespelen mag meteen: trommels genoeg.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'Trommel je graag? Kom naar Soli.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<?php echo Dino_Image::block( 'trom', '', 'soli-dino-peek' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
@@ -97,7 +97,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_swk_cta = array(
-				'buttonText'  => __( 'Kom een keer trommelen →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Kom een keer trommelen', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden slagwerkklas', 'soli-gutenberg-theme' ),
 				'to'          => 'opleidingen@soli.nl',
 				'subject'     => __( 'Aanmelding slagwerkklas', 'soli-gutenberg-theme' ),

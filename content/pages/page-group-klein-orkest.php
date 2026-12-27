@@ -17,23 +17,31 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Het Klein Orkest is een enthousiast ensemble van zo'n veertig muzikanten, van 15 tot 65 jaar. Gezelligheid, samenspel en sfeervolle concerten staan er voorop.</p>
+		<p class="soli-page-lede">Het klein orkest is een enthousiast ensemble waar gezelligheid, samenspel en het verzorgen van sfeervolle concerten voorop staan.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Met het accent op populaire en lichte muziek brengt het orkest een swingend en vooral afwisselend programma: pop-, film- en musicalmuziek. Op de lessenaar staan nu onder andere Amy Winehouse, Andrew Lloyd Webber, Cabaret, Count Basie en House of Horrors. Onder leiding van Frank Bollebakker wordt het repertoire wekelijks verder uitgebreid.</p>
+		<p>Met het accent op populaire en lichte muziek is het klein orkest in staat een swingend en vooral afwisselend programma te brengen. Wekelijks repeteert het klein orkest in het Soli-centrum en wordt het repertoire van onder andere pop-, film- en musicalmuziek uitgebreid. Het klein orkest telt ongeveer 40 leden vari&euml;rend in leeftijd van 15 t/m 65 jaar.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De muziekstijl en de relatief kleine omvang lenen zich prima voor optredens op braderie&euml;n, dorpsfeesten en in caf&eacute;s. Het Klein Orkest staat garant voor een spetterend optreden.</p>
+		<p>De muziekstijl en relatief kleine omvang van het orkest lenen zich ook prima voor optredens bij bijvoorbeeld braderie&euml;n, (dorps) feesten en in caf&eacute;s. Het klein orkest staat garant voor een spetterend en swingend optreden.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Het orkest speelt in harmoniebezetting: hout- en koperblazers en slagwerk. Het instapniveau is het B-diploma; leerlingen stromen vanuit het opleidingsorkest door naar het Klein Orkest.</p>
+		<p>Het opleidingsniveau voor het Klein Orkest is het B-diploma. Leerlingen kunnen vanuit het opleidingsorkest doorstromen naar het klein orkest.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Het klein orkest heeft een harmoniebezetting. Dit betekent dat de bezetting bestaat uit zowel hout- als koperblaasinstrumenten en slagwerk.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Nieuwe stukken die op dit moment worden ingestudeerd zijn o.a. A Child&rsquo;s Lullaby, Amy Winehouse, Andrew Lloyd Webber, Cabaret, Count Basie en House of Horrors.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Het Klein Orkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het Klein Orkest: swingend en afwisselend.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Het Klein Orkest van Soli tijdens een optreden', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Het klein orkest staat onder leiding van Frank Bollebakker.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:group {"className":"is-style-soli-card","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
@@ -46,7 +54,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<p class="has-small-font-size"><?php
 			printf(
 				/* translators: %s: the instruments the orchestra is looking for, rendered in bold. */
-				esc_html__( 'Versterking voor de %s is zeer welkom. Kom gerust eens langs op donderdagavond.', 'soli-gutenberg-theme' ),
+				esc_html__( 'Versterking voor de %s is zeer welkom. Het Klein Orkest repeteert op donderdagavond van 19.45 tot 22.00 uur.', 'soli-gutenberg-theme' ),
 				'<strong>' . esc_html__( 'klarinetten en de hoorn', 'soli-gutenberg-theme' ) . '</strong>'
 			);
 			?></p>
@@ -115,7 +123,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_ko_cta = array(
-				'buttonText'  => __( 'Speel een keer mee →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Speel een keer mee', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Meespelen met het Klein Orkest', 'soli-gutenberg-theme' ),
 				'to'          => 'kleinorkest@soli.nl',
 				'subject'     => __( 'Meespelen Klein Orkest', 'soli-gutenberg-theme' ),

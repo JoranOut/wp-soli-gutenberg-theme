@@ -17,11 +17,11 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Tijdens de kerstdagen is Soli overal te vinden. De hele vereniging komt in feeststemming, en dat hoor je.</p>
+		<p class="soli-page-lede">Ook tijdens de kerstdagen is Soli altijd volledig in de feestsfeer en zijn wij op veel plekken te vinden.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Op kerstavond spelen twee gelegenheidsorkesten van Soli op verschillende plekken, de harmonie speelt geregeld in Heliomare, en de Funband heeft een eigen kerstrepertoire. Voor de opluistering van een kerstfeest of gewoon wat extra kerstsfeer helpt Soli graag.</p>
+		<p>Zo spelen er 2 (gelegenheids)orkesten van Soli gedurende kerstavond, de Harmonie wel eens in Heliomare en heeft de Funband ook een apart repertoire voor de kerst. Kortom, ook voor de opluistering van een kerstfeest of de algemene kerstsfeer is Soli altijd bereid te helpen.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -45,14 +45,14 @@ use Soli\GutenbergTheme\Placeholder_Image;
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Seizoen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'rond de kerstdagen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'kerstavond en de kerstdagen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
-						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Bezetting', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'op maat, passend bij uw evenement', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Wie spelen er', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '2 (gelegenheids)orkesten, de Harmonie en de Funband', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
@@ -67,7 +67,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Neem contact op met ons secretariaat: samen kijken we wat het beste past bij uw evenement.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Neem contact op met ons secretariaat om te kijken wat bij uw evenement de beste oplossing is.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -79,7 +79,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_kerst_cta = array(
-				'buttonText'  => __( 'Boek een kerstensemble →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Boek een kerstensemble', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Boek een kerstensemble', 'soli-gutenberg-theme' ),
 				'to'          => 'secretariaat@soli.nl',
 				'subject'     => __( 'Boekingsaanvraag kerstensemble', 'soli-gutenberg-theme' ),

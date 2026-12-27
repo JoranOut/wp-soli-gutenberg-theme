@@ -15,11 +15,15 @@
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Het harmonieorkest speelt alles: van klassieke concourswerken tot pop- en filmmuziek. Onder leiding van Vincent van den Bijlaard repeteert het orkest elke dinsdagavond in het Soli Muziekcentrum.</p>
+		<p class="soli-page-lede">Het harmonieorkest, onder leiding van Vincent van den Bijlaard, repeteert op dinsdagavond van 19.30 tot 22.00 uur in het Solimuziekcentrum (naast station Driehuis).</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Het seizoen heeft zijn vaste hoogtepunten. In het voorjaar doet de harmonie mee aan het Voorjaarsconcert van Soli, in het najaar staat er meestal een VG-concert op het programma, en op tweede kerstdag geven we samen met het opleidingsorkest het kerstconcert. Traditioneel sluiten we het seizoen af met concerten bij De Luchte en De Roos en Beek.</p>
+		<p>Het repertoire is breed en afwisselend, en bestaat uit klassieke muziekstukken, popmuziek, filmmuziek. De harmonie speelt zowel lichte muziek als concourswerken. Tijdens het kerstconcert wordt voornamelijk kerst(achtige) muziek ten gehore gebracht.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Het seizoen wordt traditioneel afgesloten met concerten bij De Luchte en De Roos en Beek. Het kerstconcert wordt gehouden met het opleidingsorkest op tweede kerstdag, in het voorjaar doet het orkest mee aan het Voorjaarsconcert van Soli en meestal in het najaar staat een VG-concert op het programma.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -42,10 +46,14 @@ https://www.youtube.com/watch?v=5it8rQ8PrdQ
 			<p class="has-small-font-size"><?php
 			printf(
 				/* translators: %s: the instruments the orchestra is looking for, rendered in bold. */
-				esc_html__( 'We zoeken vooral %s. HaFaBra B-diploma of een gelijkwaardig niveau is vereist. Kom gerust eens langs op dinsdagavond.', 'soli-gutenberg-theme' ),
-				'<strong>' . esc_html__( 'trombonisten, hoornisten en trompettisten', 'soli-gutenberg-theme' ) . '</strong>'
+				esc_html__( 'We hebben nog ruimte voor %s. Hafabra B-diploma of gelijkwaardig niveau is vereist.', 'soli-gutenberg-theme' ),
+				'<strong>' . esc_html__( 'trompet, trombone en een 2e fagot', 'soli-gutenberg-theme' ) . '</strong>'
 			);
 			?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><?php esc_html_e( 'Je kunt vrijblijvend een paar keer meerepeteren, om de sfeer te proeven, neem dan wel even contact op met Helen zodat we je warm kunnen ontvangen.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -74,7 +82,7 @@ https://www.youtube.com/watch?v=5it8rQ8PrdQ
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Repetitie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'dinsdag 19.30-22.00 uur, Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'dinsdag 19.30-22.00 uur, Solimuziekcentrum', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
@@ -88,7 +96,7 @@ https://www.youtube.com/watch?v=5it8rQ8PrdQ
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Repertoire', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'klassiek, pop- en filmmuziek, concourswerken', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'klassiek, pop- en filmmuziek, lichte muziek en concourswerken', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
@@ -111,7 +119,7 @@ https://www.youtube.com/watch?v=5it8rQ8PrdQ
 
 <?php
 			$soli_harm_cta = array(
-				'buttonText'  => __( 'Speel een keer mee →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Speel een keer mee', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Meespelen met de harmonie', 'soli-gutenberg-theme' ),
 				'to'          => 'harmonie@soli.nl',
 				'subject'     => __( 'Meespelen harmonieorkest', 'soli-gutenberg-theme' ),

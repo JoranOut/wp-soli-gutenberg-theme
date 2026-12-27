@@ -18,15 +18,15 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">In de opstapklas speel je je allereerste noten meteen samen met anderen. Want een instrument leren bespelen is leuk, maar samenspelen vindt iedereen het leukste wat er is.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'De opstapklas is een orkest waarbij de allereerste muzikale noten in een samenspel gespeeld worden. Kinderen vanaf zo’n 9 jaar krijgen muziekles bij een muziekdocent en spelen daarnaast één keer per week samen in een orkest.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>De opstapklas is er voor kinderen vanaf een jaar of negen die net zijn begonnen met muziekles. Na ongeveer drie maanden les kun je al meedoen. E&eacute;n keer per week komen we bij elkaar en leer je spelenderwijs naar elkaar luisteren, naar de dirigent kijken en het ritme volgen.</p>
+		<p><?php esc_html_e( 'Iedereen vindt dat het leukste wat er is: samenspelen. Tegelijk leren ze naar elkaar te luisteren, te kijken naar de dirigent, het ritme te volgen etc.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Wat langer achter elkaar blazen is best vermoeiend. Daarom wisselen we het spelen af met andere muzikale activiteiten. Na een jaar schuift iedereen door naar het volgende orkest: de samenspelklas.</p>
+		<p><?php esc_html_e( 'Het blazen op je instrument gaan we afwisselen met andere muzikale activiteiten, omdat het best wel vermoeiend is om wat langer achter elkaar te spelen. Na een jaar schuift iedereen door naar het volgende orkest; de samenspelklas. Al vanaf ongeveer 3 maanden les, kun je meespelen bij de opstapklas.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -42,7 +42,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size">In 2026/2027 starten we weer met een nieuwe opstapklas. Speel je al een (blaas)instrument of wil je dat graag leren? Laat het ons weten, dan denken we mee over les, instrument en lidmaatschap.</p>
+			<p class="has-small-font-size"><?php esc_html_e( 'We willen in 2026/2027 weer van start gaan met een nieuwe opstapklas. Heb je zin om mee te doen, en speel je al een (blaas)instrument of wil je dat graag spelen, neem dan contact op met Marian Miessen, hoofd opleidingen, opleidingen@soli.nl voor lessen, instrument en lidmaatschap.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -108,7 +108,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_opstap_cta = array(
-				'buttonText'  => __( 'Doe mee met de opstapklas →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Doe mee met de opstapklas', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden opstapklas', 'soli-gutenberg-theme' ),
 				'to'          => 'opleidingen@soli.nl',
 				'subject'     => __( 'Aanmelding opstapklas', 'soli-gutenberg-theme' ),
