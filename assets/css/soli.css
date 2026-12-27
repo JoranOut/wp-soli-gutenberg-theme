@@ -1392,6 +1392,7 @@ a.soli-more-button:hover::after {
 
 .soli-post-pill {
 	display: inline-flex;
+	width: fit-content;
 	margin: 0 auto 1.2rem;
 	padding: 0.4rem 1rem;
 	border-radius: 999px;
@@ -3144,4 +3145,15 @@ textarea {
 	position: absolute;
 	inset: 0;
 	border-radius: inherit;
+}
+
+/* A post without a featured image (or with a carousel, which hides it) leaves its media band empty. */
+.soli-post-media:not(:has(.wp-block-post-featured-image)),
+.soli-post-band-media:not(:has(.wp-block-post-featured-image)) {
+	display: none;
+}
+
+/* Without the media band the article sits right under the header; !important beats the template's inline padding. */
+.soli-post-media:not(:has(.wp-block-post-featured-image)) + .wp-block-group {
+	padding-top: var(--wp--preset--spacing--60) !important;
 }

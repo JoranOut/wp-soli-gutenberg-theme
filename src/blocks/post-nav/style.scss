@@ -1,15 +1,14 @@
 /* soli/post-nav: previous/next post cards (mockup related navigation). */
 .wp-block-soli-post-nav.soli-post-nav {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: start;
 	gap: 1rem;
 
 	.soli-post-nav__card {
+		box-sizing: border-box;
 		display: flex;
 		flex-direction: column;
-		flex: 0 1 auto;
-		max-width: calc(50% - 0.5rem);
 		padding: 1.5rem;
 		background: var(--wp--preset--color--white, #fff);
 		border: 1px solid var(--wp--preset--color--line, #e6e2da);
@@ -20,9 +19,10 @@
 
 	/* Stack full width on narrow screens. */
 	@media (max-width: 599.98px) {
-		.soli-post-nav__card {
-			max-width: none;
-			flex-basis: 100%;
+		grid-template-columns: 1fr;
+
+		.soli-post-nav__card--empty {
+			display: none;
 		}
 	}
 
