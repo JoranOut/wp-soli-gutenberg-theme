@@ -2,7 +2,7 @@
 /**
  * Mijn Soli
  *
- * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, een link naar de pagina Vrijwilligerstaken; onderaan een verwijzing naar de pagina Veelgestelde vragen. Gebruik het paginacanvas-sjabloon.
+ * Ledenpagina, alleen voor ingelogde leden (`members_only` in de manifest). Alle persoonlijke inhoud komt uit plugin-blokken: groepen en agenda uit wp-soli-event-plugin, mededelingen uit wp-soli-mededelingen-plugin, en één band met links naar Vrijwilligerstaken, Veelgestelde vragen, Portaal en Muzitheek. Gebruik het paginacanvas-sjabloon.
  *
  * @package Soli_Gutenberg_Theme
  */
@@ -144,7 +144,7 @@
 </section>
 <!-- /wp:group -->
 
-<!-- wp:pattern {"slug":"soli-gutenberg-theme/taken-teaser"} /-->
+<!-- wp:pattern {"slug":"soli-gutenberg-theme/leden-links"} /-->
 
 <!-- wp:group {"tagName":"section","anchor":"mijn-agenda","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}}} -->
 <section id="mijn-agenda" class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
@@ -174,4 +174,3 @@
 </section>
 <!-- /wp:group -->
 
-<!-- wp:pattern {"slug":"soli-gutenberg-theme/faq-teaser"} /-->

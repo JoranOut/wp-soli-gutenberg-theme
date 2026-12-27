@@ -678,6 +678,88 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 	transform: translateX(4px);
 }
 
+/* Mijn Soli "Snel naar": link rows on the sand band, two columns when wide.
+   The rule colour is ink-based because the palette's line grey vanishes on
+   sand. */
+ul.soli-member-links {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	column-gap: var(--wp--preset--spacing--50);
+	border-bottom: 1px solid rgba(42, 26, 51, 0.2);
+}
+
+ul.soli-member-links li {
+	margin: 0;
+	border-top: 1px solid rgba(42, 26, 51, 0.2);
+}
+
+ul.soli-member-links a {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	column-gap: 1rem;
+	row-gap: 0.2rem;
+	align-items: center;
+	padding: 1rem 0;
+	color: var(--wp--preset--color--ink);
+	text-decoration: none;
+}
+
+.soli-member-links-label {
+	font-family: var(--wp--preset--font-family--serif);
+	font-size: var(--wp--preset--font-size--x-large);
+	line-height: 1.15;
+	transition: color 0.18s ease;
+}
+
+.soli-member-links-desc {
+	grid-column: 1;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.45;
+	color: var(--wp--preset--color--muted);
+}
+
+.soli-member-links-arrow {
+	grid-column: 2;
+	grid-row: 1 / span 2;
+	font-family: var(--wp--preset--font-family--sans);
+	font-weight: 600;
+	color: var(--wp--preset--color--maroon);
+	transition: transform 0.22s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+ul.soli-member-links a:is(:hover, :focus-visible) .soli-member-links-label {
+	color: var(--wp--preset--color--maroon);
+}
+
+ul.soli-member-links a:is(:hover, :focus-visible) .soli-member-links-arrow {
+	transform: translateX(4px);
+}
+
+ul.soli-member-links a:focus-visible {
+	outline: 2px solid var(--wp--preset--color--maroon);
+	outline-offset: 2px;
+}
+
+@container soli (min-width: 782px) {
+	ul.soli-member-links {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.soli-member-links-label,
+	.soli-member-links-arrow {
+		transition: none;
+	}
+
+	ul.soli-member-links a:is(:hover, :focus-visible) .soli-member-links-arrow {
+		transform: none;
+	}
+}
+
 /* Fact list (group "Praktisch" / "Boeken & contact"): stacked uppercase label
    above its value. */
 .soli-fact-label {
