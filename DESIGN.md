@@ -187,6 +187,9 @@ A heritage palette of uniform maroon and logo purple, with silver and lilac as s
 - **Line** (#e6e2da): every hairline (section seams, list-row dividers, card borders, table rules, the 1px ring on framed images).
 - **White** (#ffffff): the reading canvas of all content pages (`body:not(.home)`), card and panel surfaces.
 
+### Status
+- **Success Green** (#1e5b22, 8.16:1 on white): the text of a completed action only, such as "Gekopieerd" in the calendar-subscribe dialog. Not a palette token and never decoration; it lives in the plugin that shows the state.
+
 ### Named Rules
 **The One Ink Rule.** Maroon is the only color that speaks on light grounds; it carries every interactive and every emphatic element there, including the keyword-linker string underline. On maroon and purple bands the same role passes to cream. Purple, silver and lilac are grounds, never a second voice.
 
