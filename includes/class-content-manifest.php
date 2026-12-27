@@ -387,7 +387,6 @@ final class Content_Manifest {
 				'title'     => 'Bigband',
 				'rehearsal' => 'wo (even weken) · 20:00',
 				'image'     => 'bigband.jpg',
-				'template'  => 'page-canvas',
 				'excerpt'   => 'Swing, film-, tv- en musicalmuziek onder leiding van Daniël Follmann, met vaste zangeres Suzanne van Dam.',
 			),
 			array(
