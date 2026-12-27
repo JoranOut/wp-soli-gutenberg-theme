@@ -292,16 +292,16 @@ function soli_gutenberg_theme_register_block_styles(): void {
 		)
 	);
 
-	// Gold call-to-action button.
+	// Cream call-to-action button for dark grounds (named gold-cta for existing content).
 	register_block_style(
 		'core/button',
 		array(
 			'name'       => 'gold-cta',
-			'label'      => __( 'Gold CTA', 'soli-gutenberg-theme' ),
+			'label'      => __( 'Light CTA', 'soli-gutenberg-theme' ),
 			'style_data' => array(
 				'color' => array(
-					'background' => 'var:preset|color|gold',
-					'text'       => 'var:preset|color|ink',
+					'background' => 'var:preset|color|cream',
+					'text'       => 'var:preset|color|maroon',
 				),
 			),
 		)

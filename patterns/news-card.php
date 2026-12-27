@@ -13,15 +13,12 @@
  * @package Soli_Gutenberg_Theme
  */
 
-// JSON-encoded (quotes included) because it sits inside the block comment attributes.
-$soli_more_text = wp_json_encode( __( 'Lees meer →', 'soli-gutenberg-theme' ) );
-
 ?>
 <!-- wp:group {"className":"is-style-soli-card","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-soli-card">
 	<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10","style":{"border":{"radius":"var:custom|card-radius"}}} /-->
 	<!-- wp:post-date {"format":"j F Y"} /-->
 	<!-- wp:post-title {"isLink":true,"level":3,"fontSize":"x-large"} /-->
-	<!-- wp:post-excerpt {"moreText":<?php echo $soli_more_text; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON-encoded literal. ?>,"excerptLength":25,"fontSize":"small"} /-->
+	<!-- wp:post-excerpt {"excerptLength":25,"fontSize":"small"} /-->
 </div>
 <!-- /wp:group -->

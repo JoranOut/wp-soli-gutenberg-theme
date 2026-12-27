@@ -23,7 +23,7 @@
 	var COLORS = [
 		'var(--wp--preset--color--maroon, #7a1f2b)',
 		'var(--wp--preset--color--gold, #c9a24a)',
-		'var(--wp--preset--color--ink, #1a1a2e)',
+		'var(--wp--preset--color--ink, #2a1a33)',
 	];
 
 	// Small LCG so a given click point always bursts the same way (matches mockup).

@@ -12,8 +12,8 @@
  */
 
 ?>
-<!-- wp:group {"tagName":"section","className":"soli-event-section","backgroundColor":"paper","layout":{"type":"constrained"},"align":"full","style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}},"border":{"top":{"color":"var:preset|color|line","width":"1px","style":"solid"},"bottom":{"color":"var:preset|color|line","width":"1px","style":"solid"}}}} -->
-<section class="wp-block-group alignfull soli-event-section has-paper-background-color has-background" style="border-top-color:var(--wp--preset--color--line);border-top-style:solid;border-top-width:1px;border-bottom-color:var(--wp--preset--color--line);border-bottom-style:solid;border-bottom-width:1px;padding-top:80px;padding-bottom:80px">
+<!-- wp:group {"tagName":"section","className":"soli-event-section soli-band-dark","backgroundColor":"maroon","layout":{"type":"constrained"},"align":"full","style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->
+<section class="wp-block-group alignfull soli-event-section soli-band-dark has-maroon-background-color has-background" style="padding-top:80px;padding-bottom:80px">
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide">
 		<!-- wp:column {"width":"36%"} -->
@@ -29,7 +29,7 @@
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Volledige agenda →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Volledige agenda', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

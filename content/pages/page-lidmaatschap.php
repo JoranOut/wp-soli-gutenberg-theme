@@ -155,7 +155,7 @@
 	<!-- /wp:list -->
 
 	<!-- wp:paragraph -->
-	<p><?php esc_html_e( 'Alle prijzen en details staan op de pagina', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Muzieklessen →', 'soli-gutenberg-theme' ); ?></a></p>
+	<p><?php esc_html_e( 'Alle prijzen en details staan op de pagina', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Muzieklessen', 'soli-gutenberg-theme' ); ?></a></p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

@@ -34,8 +34,8 @@
 <!-- wp:paragraph -->
 <p>Dat is iets anders dan een periodieke overschrijving bij uw bank. Bij een automatische incasso geeft Soli de bank de opdracht om de contributie af te schrijven. Soli bepaalt het bedrag, dus u hoeft bij een contributieverhoging niets aan te passen.</p>
 <!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">Zo werkt het</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">Zo werkt het</h2>
 <!-- /wp:heading -->
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
@@ -48,8 +48,8 @@
 <li>Intrekken kan altijd: een e-mail aan <a href="mailto:contributie@soli.nl">contributie@soli.nl</a> is genoeg.</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">De machtiging invullen</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">De machtiging invullen</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Download de <a class="soli-file-chip" href="https://www.soli.nl/wp-content/uploads/Doorlopende-machtiging.pdf" data-type="PDF">doorlopende machtiging</a>, druk hem af en vul deze velden in:</p>

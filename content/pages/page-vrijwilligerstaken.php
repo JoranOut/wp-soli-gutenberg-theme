@@ -16,8 +16,8 @@
 		<p class="soli-mp-hi"><a href="<?php echo esc_url( home_url( '/mijn-pagina/' ) ); ?>"><?php esc_html_e( '← Mijn Soli', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:heading {"level":1,"textColor":"white","style":{"typography":{"fontSize":"clamp(30px, 4vw, 46px)","lineHeight":"1"}}} -->
-		<h1 class="wp-block-heading has-white-color has-text-color" style="font-size:clamp(30px, 4vw, 46px);line-height:1"><?php esc_html_e( 'Vrijwilligerstaken', 'soli-gutenberg-theme' ); ?></h1>
+		<!-- wp:heading {"level":1,"textColor":"white","style":{"typography":{"fontSize":"var:preset|font-size|xx-large","lineHeight":"1"}}} -->
+		<h1 class="wp-block-heading has-white-color has-text-color" style="font-size:var(--wp--preset--font-size--xx-large);line-height:1"><?php esc_html_e( 'Vrijwilligerstaken', 'soli-gutenberg-theme' ); ?></h1>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph -->

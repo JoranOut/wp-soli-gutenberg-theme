@@ -22,38 +22,38 @@
 
 				<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:paragraph {"fontFamily":"display","style":{"typography":{"fontSize":"20px","fontWeight":"700"}}} -->
-					<p class="has-display-font-family" style="font-size:20px;font-weight:700">Muziekvereniging Soli</p>
+					<!-- wp:paragraph {"fontFamily":"display","style":{"typography":{"fontSize":"var:preset|font-size|x-large","fontWeight":"700"}}} -->
+					<p class="has-display-font-family" style="font-size:var(--wp--preset--font-size--x-large);font-weight:700">Muziekvereniging Soli</p>
 					<!-- /wp:paragraph -->
 
-					<!-- wp:paragraph {"fontFamily":"sans","style":{"typography":{"fontSize":"11px","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
-					<p class="has-sans-font-family" style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Sinds 1909 · Driehuis', 'soli-gutenberg-theme' ); ?></p>
+					<!-- wp:paragraph {"fontFamily":"sans","style":{"typography":{"fontSize":"var:preset|font-size|x-small","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
+					<p class="has-sans-font-family" style="font-size:var(--wp--preset--font-size--x-small);letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Sinds 1909 · Driehuis', 'soli-gutenberg-theme' ); ?></p>
 					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:paragraph {"style":{"color":{"text":"#dcd6cd"},"typography":{"fontSize":"15px","lineHeight":"1.625"}}} -->
-			<p class="has-text-color" style="color:#dcd6cd;font-size:15px;line-height:1.625"><?php esc_html_e( 'Al sinds 1909 is Soli een van de grootste en gezelligste verenigingen uit de omgeving. Welkom bij repetitie, les of concert.', 'soli-gutenberg-theme' ); ?></p>
+			<!-- wp:paragraph {"style":{"color":{"text":"#dcd6cd"},"typography":{"fontSize":"var:preset|font-size|medium","lineHeight":"1.625"}}} -->
+			<p class="has-text-color" style="color:#dcd6cd;font-size:var(--wp--preset--font-size--medium);line-height:1.625"><?php esc_html_e( 'Al sinds 1909 is Soli een van de grootste en gezelligste verenigingen uit de omgeving. Welkom bij repetitie, les of concert.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:heading {"level":4,"textColor":"gold","fontFamily":"sans","style":{"typography":{"fontSize":"12px","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
-			<h4 class="wp-block-heading has-gold-color has-text-color has-sans-font-family" style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Vereniging', 'soli-gutenberg-theme' ); ?></h4>
+			<!-- wp:heading {"level":4,"textColor":"silver","fontFamily":"sans","style":{"typography":{"fontSize":"var:preset|font-size|x-small","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
+			<h4 class="wp-block-heading has-silver-color has-text-color has-sans-font-family" style="font-size:var(--wp--preset--font-size--x-small);letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Vereniging', 'soli-gutenberg-theme' ); ?></h4>
 			<!-- /wp:heading -->
 
-			<!-- wp:list {"style":{"typography":{"fontSize":"14px"}}} -->
-			<ul style="font-size:14px" class="wp-block-list">
+			<!-- wp:list {"style":{"typography":{"fontSize":"var:preset|font-size|small"}}} -->
+			<ul style="font-size:var(--wp--preset--font-size--small)" class="wp-block-list">
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/' ) ); ?>"><?php esc_html_e( 'Over Soli', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Lid worden', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/veelgestelde-vragen/' ) ); ?>"><?php esc_html_e( 'Veelgestelde vragen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Muziekcentrum', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/eregalerij/' ) ); ?>"><?php esc_html_e( 'Eregalerij', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
-				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vrijwilligerstaken/' ) ); ?>"><?php esc_html_e( 'Vrijwilligerstaken', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
+				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vrijwilligerstaken/' ) ); ?>"><?php esc_html_e( 'Vrijwilligerstaken (leden)', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 			</ul>
 			<!-- /wp:list -->
 		</div>
@@ -61,12 +61,12 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:heading {"level":4,"textColor":"gold","fontFamily":"sans","style":{"typography":{"fontSize":"12px","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
-			<h4 class="wp-block-heading has-gold-color has-text-color has-sans-font-family" style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Muziek maken', 'soli-gutenberg-theme' ); ?></h4>
+			<!-- wp:heading {"level":4,"textColor":"silver","fontFamily":"sans","style":{"typography":{"fontSize":"var:preset|font-size|x-small","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
+			<h4 class="wp-block-heading has-silver-color has-text-color has-sans-font-family" style="font-size:var(--wp--preset--font-size--x-small);letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Muziek maken', 'soli-gutenberg-theme' ); ?></h4>
 			<!-- /wp:heading -->
 
-			<!-- wp:list {"style":{"typography":{"fontSize":"14px"}}} -->
-			<ul style="font-size:14px" class="wp-block-list">
+			<!-- wp:list {"style":{"typography":{"fontSize":"var:preset|font-size|small"}}} -->
+			<ul style="font-size:var(--wp--preset--font-size--small)" class="wp-block-list">
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/' ) ); ?>"><?php esc_html_e( 'Orkesten en groepen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Muzieklessen', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li><a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Agenda', 'soli-gutenberg-theme' ); ?></a></li><!-- /wp:list-item -->
@@ -78,8 +78,8 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:heading {"level":4,"textColor":"gold","fontFamily":"sans","style":{"typography":{"fontSize":"12px","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
-			<h4 class="wp-block-heading has-gold-color has-text-color has-sans-font-family" style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Contact', 'soli-gutenberg-theme' ); ?></h4>
+			<!-- wp:heading {"level":4,"textColor":"silver","fontFamily":"sans","style":{"typography":{"fontSize":"var:preset|font-size|x-small","letterSpacing":"0.16em","textTransform":"uppercase"}}} -->
+			<h4 class="wp-block-heading has-silver-color has-text-color has-sans-font-family" style="font-size:var(--wp--preset--font-size--x-small);letter-spacing:0.16em;text-transform:uppercase"><?php esc_html_e( 'Contact', 'soli-gutenberg-theme' ); ?></h4>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0"}}},"fontSize":"small"} -->
@@ -90,7 +90,7 @@
 			<p class="has-small-font-size"><?php esc_html_e( 'Secretariaat:', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl">secretariaat@soli.nl</a></p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:social-links {"iconColor":"ink","iconColorValue":"#1a1a2e","iconBackgroundColor":"cream","iconBackgroundColorValue":"#faf6ee","size":"has-small-icon-size"} -->
+			<!-- wp:social-links {"iconColor":"ink","iconColorValue":"#2a1a33","iconBackgroundColor":"cream","iconBackgroundColorValue":"#faf6ee","size":"has-small-icon-size"} -->
 			<ul class="wp-block-social-links has-small-icon-size has-icon-color has-icon-background-color">
 				<!-- wp:social-link {"url":"https://www.facebook.com/Muziekvereniging-Soli-464559090251091/","service":"facebook"} /-->
 			</ul>

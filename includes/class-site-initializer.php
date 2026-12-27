@@ -181,6 +181,17 @@ final class Site_Initializer {
 
 			$group_ids[ $group['slug'] ] = $result['id'];
 			$report[ $result['created'] ? 'created' : 'skipped' ][] = $group['slug'];
+
+			// Without a manual excerpt the overview card summarises the page itself,
+			// breadcrumb and fact labels included. An excerpt set on the site wins.
+			if ( ! empty( $group['excerpt'] ) && $result['id'] > 0 && ! self::$dry_run && '' === get_post_field( 'post_excerpt', $result['id'] ) ) {
+				wp_update_post(
+					array(
+						'ID'           => $result['id'],
+						'post_excerpt' => wp_slash( $group['excerpt'] ),
+					)
+				);
+			}
 		}
 
 		foreach ( $deferred as $key => $page ) {
@@ -249,7 +260,7 @@ final class Site_Initializer {
 	}
 
 	/**
-	 * Seed the demo content: group photos, group excerpts and the news archive.
+	 * Seed the demo content: group photos and the news archive.
 	 *
 	 * Local/demo only: this puts mockup news and stock photography on the site.
 	 *
@@ -276,15 +287,6 @@ final class Site_Initializer {
 				$report['created'][] = $group['slug'] . ' (afbeelding)';
 			} else {
 				$report['skipped'][] = $group['slug'] . ' (afbeelding)';
-			}
-
-			if ( ! empty( $group['excerpt'] ) && '' === $page->post_excerpt ) {
-				wp_update_post(
-					array(
-						'ID'           => $page->ID,
-						'post_excerpt' => $group['excerpt'],
-					)
-				);
 			}
 		}
 

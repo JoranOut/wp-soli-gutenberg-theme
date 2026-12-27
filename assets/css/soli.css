@@ -38,7 +38,7 @@ body:not(.home) {
 .soli-topbar {
 	height: var(--soli-topbar-height, 1.75rem);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	line-height: 1;
 }
 
@@ -169,7 +169,7 @@ footer .wp-block-list li {
 }
 
 .wp-block-soli-menu-link a {
-	font-weight: 300;
+	font-weight: 400;
 }
 
 /* Page hero title on light sections: maroon, with a short gold rule beneath
@@ -264,14 +264,15 @@ footer .wp-block-list li {
 	color: var(--wp--preset--color--maroon);
 }
 
-/* Gold eyebrow variant, used on the dark hero. */
+/* Eyebrow on dark grounds (hero, ink cards): silver, the tuba in the logo. The
+   class keeps its old name so existing content stays styled. */
 .soli-eyebrow-gold {
 	font-family: var(--wp--preset--font-family--sans);
 	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 400;
 	letter-spacing: var(--wp--custom--letter-spacing--eyebrow);
 	text-transform: uppercase;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 /* Section rhythm: tight eyebrow→heading, roomier heading→lead (mockup mt-3/mt-5). */
@@ -301,7 +302,7 @@ h2 + .soli-lead,
 
 /* Section lead paragraph: slightly larger, relaxed, soft ink. */
 .soli-lead {
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.625;
 	color: #3a3a3e;
 	max-width: 44ch;
@@ -311,7 +312,7 @@ h2 + .soli-lead,
    maroon-dark, so the intro reads as the club's voice instead of merely
    bigger body text. */
 .soli-page-lede {
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	font-weight: 500;
 	line-height: 1.6;
 	color: var(--wp--preset--color--maroon-dark);
@@ -343,7 +344,7 @@ h2 + .soli-lead,
 	content: "";
 	position: absolute;
 	inset: 0;
-	background: linear-gradient(90deg, rgba(26, 26, 46, 0.85), rgba(26, 26, 46, 0.35));
+	background: linear-gradient(90deg, rgba(42, 26, 51, 0.85), rgba(42, 26, 51, 0.35));
 }
 
 .soli-card-ink > * {
@@ -358,17 +359,17 @@ h2 + .soli-lead,
 .soli-card-ink .wp-element-button,
 .soli-spotlight .wp-element-button,
 .soli-card-ink .wp-block-soli-email-cta .soli-email-cta__button {
-	background: var(--wp--preset--color--gold);
-	border-color: var(--wp--preset--color--gold);
-	color: var(--wp--preset--color--ink);
+	background: var(--wp--preset--color--cream);
+	border-color: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--maroon);
 }
 
 .soli-card-ink .wp-element-button:hover,
 .soli-spotlight .wp-element-button:hover,
 .soli-card-ink .wp-block-soli-email-cta .soli-email-cta__button:hover {
-	background: var(--wp--preset--color--cream);
-	border-color: var(--wp--preset--color--cream);
-	color: var(--wp--preset--color--ink);
+	background: var(--wp--preset--color--white);
+	border-color: var(--wp--preset--color--white);
+	color: var(--wp--preset--color--maroon-dark);
 }
 
 /* Front-page hero: the columns row spans the hero's content height (min-height
@@ -384,7 +385,7 @@ h2 + .soli-lead,
 /* Read-more links (query loops): maroon uppercase with underline. */
 .wp-block-post-excerpt__more-link {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.12em;
 	text-transform: uppercase;
@@ -415,7 +416,7 @@ h2 + .soli-lead,
 .wp-block-soli-masonry .is-style-soli-card:hover,
 .soli-news-grid .is-style-soli-card:hover,
 .soli-news-feature:hover {
-	box-shadow: 0 8px 20px rgba(26, 26, 46, 0.1);
+	box-shadow: 0 8px 20px rgba(42, 26, 51, 0.1);
 }
 
 /* Images inside cards keep the signature asymmetric corner radius. */
@@ -448,7 +449,7 @@ h2 + .soli-lead,
 	opacity: 0.7;
 }
 
-/* Hero title: cream first line, gold italic second line. */
+/* Hero title: cream, the second line in italic. */
 .soli-hero-title {
 	color: var(--wp--preset--color--cream);
 }
@@ -461,7 +462,7 @@ h2 + .soli-lead,
 
 .soli-hero-title em {
 	font-style: italic;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--cream);
 }
 
 .soli-hero-lede {
@@ -483,7 +484,7 @@ h2 + .soli-lead,
 .soli-agenda-date {
 	min-width: 110px;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 11.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	color: var(--wp--preset--color--maroon);
@@ -507,7 +508,7 @@ h2 + .soli-lead,
 	align-items: center;
 	justify-content: center;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 26px;
+	font-size: var(--wp--preset--font-size--x-large);
 	color: #fff;
 }
 
@@ -517,7 +518,7 @@ h2 + .soli-lead,
 	border-radius: var(--wp--custom--card-radius);
 	padding: 0.75rem 1.4rem;
 	gap: 1.6rem;
-	box-shadow: 0 6px 18px rgba(26, 26, 46, 0.18);
+	box-shadow: 0 6px 18px rgba(42, 26, 51, 0.18);
 }
 
 .soli-quicklinks p {
@@ -545,7 +546,7 @@ h2 + .soli-lead,
 	background: rgba(255, 255, 255, 0.12);
 	border: 1px solid rgba(255, 255, 255, 0.35);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.04em;
 	color: #fff;
@@ -603,7 +604,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 /* Small note under placeholder sections that plugins will replace. */
 .soli-placeholder-note {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-style: italic;
 	color: var(--wp--preset--color--muted);
 }
@@ -655,7 +656,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 
 .soli-index-label {
 	font-family: var(--wp--preset--font-family--serif);
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	color: var(--wp--preset--color--ink);
 	transition: color 0.18s ease;
 }
@@ -663,7 +664,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 .soli-index-arrow {
 	flex: 0 0 auto;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
 	color: var(--wp--preset--color--maroon);
 	transition: transform 0.22s cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -682,7 +683,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 .soli-fact-label {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 500;
 	text-transform: uppercase;
 	letter-spacing: var(--wp--custom--letter-spacing--label);
@@ -691,7 +692,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 
 .soli-fact-value {
 	margin: 0;
-	font-size: 15px;
+	font-size: var(--wp--preset--font-size--medium);
 	line-height: 1.5;
 	color: var(--wp--preset--color--ink);
 }
@@ -711,7 +712,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 }
 
 .soli-group-hero-back a {
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 	text-decoration: none;
 	text-transform: uppercase;
 	letter-spacing: var(--wp--custom--letter-spacing--label);
@@ -748,13 +749,13 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 	margin-top: 2rem;
 	border-radius: var(--wp--custom--card-radius);
 	background: var(--wp--preset--color--ink);
-	box-shadow: 0 18px 40px rgba(26, 26, 46, 0.16);
+	box-shadow: 0 18px 40px rgba(42, 26, 51, 0.16);
 }
 
 .soli-embed-label {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 15px;
+	font-size: var(--wp--preset--font-size--medium);
 	letter-spacing: 0.05em;
 	color: rgba(255, 255, 255, 0.85);
 }
@@ -764,7 +765,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 .soli-mp-hi {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--x-small);
 	text-transform: uppercase;
 	letter-spacing: 0.18em;
 	color: rgba(255, 255, 255, 0.75);
@@ -782,14 +783,14 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 	border-radius: var(--wp--custom--card-radius);
 	background: rgba(255, 255, 255, 0.12);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	line-height: 1.2;
 	color: rgba(255, 255, 255, 0.85);
 }
 
 .soli-stat strong {
 	display: block;
-	font-size: 15px;
+	font-size: var(--wp--preset--font-size--medium);
 	color: #fff;
 }
 
@@ -816,7 +817,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 	content: "";
 	position: absolute;
 	inset: 0;
-	background: linear-gradient(90deg, rgba(26, 26, 46, 0.85), rgba(26, 26, 46, 0.35));
+	background: linear-gradient(90deg, rgba(42, 26, 51, 0.85), rgba(42, 26, 51, 0.35));
 }
 
 .soli-spotlight-body {
@@ -889,7 +890,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 
 .soli-lees-meer a {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.12em;
 	text-transform: uppercase;
@@ -902,7 +903,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 .soli-card-date {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
@@ -960,7 +961,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 
 .soli-ork-meet {
 	flex: 0 0 auto;
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	color: var(--wp--preset--color--muted);
 	white-space: nowrap;
 }
@@ -977,7 +978,7 @@ body:not(.editor-styles-wrapper) .soli-event-section:not(:has(.block-event-view-
 	padding: 1rem 1.5rem;
 	cursor: pointer;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
 	color: var(--wp--preset--color--ink);
 }
@@ -1005,7 +1006,7 @@ a.soli-more-button {
 	background: var(--wp--preset--color--maroon);
 	color: var(--wp--preset--color--cream) !important;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: var(--wp--custom--letter-spacing--button);
 	text-transform: uppercase;
@@ -1078,7 +1079,7 @@ a.soli-more-button:hover::after {
 .wp-block-quote.is-style-soli-quote p {
 	font-family: var(--wp--preset--font-family--display);
 	font-style: italic;
-	font-size: clamp(23px, 2.4vw, 30px);
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 	color: var(--wp--preset--color--ink);
 }
@@ -1088,7 +1089,7 @@ a.soli-more-button:hover::after {
 	margin-top: 0.75rem;
 	font-family: var(--wp--preset--font-family--sans);
 	font-style: normal;
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
 	color: var(--wp--preset--color--muted);
@@ -1120,7 +1121,7 @@ a.soli-more-button:hover::after {
 /* Kruimelpad (breadcrumb): small uppercase links above the post title. */
 .soli-breadcrumb {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	text-transform: uppercase;
 	letter-spacing: 0.18em;
 	color: var(--wp--preset--color--muted);
@@ -1144,7 +1145,7 @@ a.soli-more-button:hover::after {
    framed featured image (mockup blog post header). */
 .soli-post-title {
 	font-family: var(--wp--preset--font-family--display);
-	font-size: clamp(36px, 4.4vw, 64px);
+	font-size: var(--wp--preset--font-size--huge);
 	line-height: 1.02;
 	letter-spacing: -0.02em;
 	color: var(--wp--preset--color--ink);
@@ -1166,7 +1167,7 @@ a.soli-more-button:hover::after {
 .soli-post-byline__name {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	letter-spacing: 0.22em;
 	text-transform: uppercase;
 	color: var(--wp--preset--color--muted);
@@ -1175,7 +1176,7 @@ a.soli-more-button:hover::after {
 /* Featured image: hairline ring + soft grounded shadow. */
 .soli-post-hero-image img {
 	box-shadow: 0 0 0 1px var(--wp--preset--color--line),
-		0 30px 60px -30px rgba(26, 26, 46, 0.25);
+		0 30px 60px -30px rgba(42, 26, 51, 0.25);
 }
 
 /* Post sidebar (single.html): sticky Concertagenda / Word lid cards. */
@@ -1194,7 +1195,7 @@ a.soli-more-button:hover::after {
 
 .soli-aside-card__title {
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 20px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.15;
 	color: var(--wp--preset--color--ink);
 }
@@ -1208,7 +1209,7 @@ a.soli-more-button:hover::after {
 .soli-post-back {
 	margin: 0 0 1.6rem;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	text-transform: uppercase;
 	letter-spacing: 0.28em;
 }
@@ -1232,10 +1233,10 @@ a.soli-more-button:hover::after {
 .soli-post-kicker-row > * {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	text-transform: uppercase;
 	letter-spacing: 0.28em;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 .soli-post-kicker-row .wp-block-post-date::before {
@@ -1272,7 +1273,7 @@ a.soli-more-button:hover::after {
 .soli-post-setlist__label {
 	margin: 0 0 0.3rem;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.2em;
@@ -1295,7 +1296,7 @@ a.soli-more-button:hover::after {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--display);
 	font-style: italic;
-	font-size: 20px;
+	font-size: var(--wp--preset--font-size--x-large);
 	color: var(--wp--preset--color--ink);
 }
 
@@ -1358,7 +1359,7 @@ a.soli-more-button:hover::after {
 .soli-post-next__kicker {
 	display: block;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	text-transform: uppercase;
 	letter-spacing: 0.2em;
 	color: var(--wp--preset--color--muted);
@@ -1368,7 +1369,7 @@ a.soli-more-button:hover::after {
 	display: block;
 	margin-top: 0.5rem;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 	color: var(--wp--preset--color--ink);
 }
@@ -1377,7 +1378,7 @@ a.soli-more-button:hover::after {
 	display: block;
 	margin-top: 0.8rem;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.14em;
@@ -1401,7 +1402,7 @@ a.soli-more-button:hover::after {
 .soli-post-pill > * {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	text-transform: uppercase;
 	letter-spacing: 0.18em;
@@ -1411,7 +1412,7 @@ a.soli-more-button:hover::after {
 .soli-post-title--poster {
 	max-width: 16ch;
 	margin-inline: auto;
-	font-size: clamp(44px, 7vw, 92px);
+	font-size: var(--wp--preset--font-size--huge);
 	line-height: 1;
 }
 
@@ -1427,7 +1428,7 @@ a.soli-more-button:hover::after {
 	max-width: 56ch;
 	margin: 1.4rem auto 0;
 	font-family: var(--wp--preset--font-family--serif);
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.65;
 	color: var(--wp--preset--color--ink);
 }
@@ -1455,13 +1456,13 @@ a.soli-more-button:hover::after {
 
 .soli-ticket-strip .soli-fact-value {
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 }
 
 .soli-fact-note {
 	margin: 0.25rem 0 0;
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--small);
 	color: var(--wp--preset--color--muted);
 }
 
@@ -1493,7 +1494,7 @@ a.soli-more-button:hover::after {
 	margin: 0 0 1.2rem;
 	padding-bottom: 0.9rem;
 	border-bottom: 2px solid var(--wp--preset--color--gold);
-	font-size: 26px;
+	font-size: var(--wp--preset--font-size--x-large);
 	color: var(--wp--preset--color--maroon);
 }
 
@@ -1504,7 +1505,7 @@ a.soli-more-button:hover::after {
 	align-items: baseline;
 	margin: 0;
 	padding: 0.65rem 0;
-	font-size: 15.5px;
+	font-size: var(--wp--preset--font-size--medium);
 	line-height: 1.55;
 	color: var(--wp--preset--color--ink);
 }
@@ -1515,7 +1516,7 @@ a.soli-more-button:hover::after {
 
 .soli-program-rows__item strong {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.1em;
@@ -1527,7 +1528,7 @@ a.soli-more-button:hover::after {
 	padding: 1rem 1.2rem;
 	border-radius: 8px;
 	background: var(--wp--preset--color--paper);
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 	line-height: 1.6;
 	color: var(--wp--preset--color--ink);
 }
@@ -1611,7 +1612,7 @@ a.soli-more-button:hover::after {
 .wp-block-table thead th {
 	background: var(--wp--preset--color--paper);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
@@ -1641,25 +1642,22 @@ a.soli-more-button:hover::after {
 
 .soli-video-title {
 	margin: 0;
-	font-size: clamp(56px, 7vw, 100px);
+	font-size: var(--wp--preset--font-size--huge);
 	line-height: 0.95;
 	letter-spacing: -0.025em;
 	color: #fff;
 }
 
 .soli-video-title em {
-	margin-left: 0.2em;
-	font-size: 0.32em;
+	display: block;
 	font-weight: 400;
-	letter-spacing: 0;
-	vertical-align: 0.15em;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--cream);
 }
 
 .soli-video-lede {
 	margin: 0;
 	max-width: 40ch;
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.6;
 	color: rgba(250, 246, 238, 0.78);
 }
@@ -1676,7 +1674,7 @@ a.soli-more-button:hover::after {
 	overflow: hidden;
 	border-radius: var(--wp--custom--card-radius);
 	background: #0e0e1a;
-	box-shadow: 0 18px 40px rgba(26, 26, 46, 0.16), 0 0 0 1px var(--wp--preset--color--line);
+	box-shadow: 0 18px 40px rgba(42, 26, 51, 0.16), 0 0 0 1px var(--wp--preset--color--line);
 }
 
 .wp-block-embed.is-type-video .wp-element-caption,
@@ -1687,7 +1685,7 @@ a.soli-more-button:hover::after {
 	gap: 0.5rem 1.5rem;
 	margin-top: 1rem;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--small);
 	letter-spacing: 0.04em;
 	text-align: left;
 	color: var(--wp--preset--color--muted);
@@ -1695,6 +1693,9 @@ a.soli-more-button:hover::after {
 
 .wp-block-embed.is-type-video .wp-element-caption a,
 .wp-block-video .wp-element-caption a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
 	color: var(--wp--preset--color--maroon);
 	text-decoration: none;
 }
@@ -1707,7 +1708,7 @@ a.soli-more-button:hover::after {
 
 .soli-video-stage .wp-block-embed.is-type-video .wp-block-embed__wrapper,
 .soli-video-stage .wp-block-video video {
-	box-shadow: 0 30px 70px rgba(26, 26, 46, 0.55), 0 0 0 1px rgba(250, 246, 238, 0.08);
+	box-shadow: 0 30px 70px rgba(42, 26, 51, 0.55), 0 0 0 1px rgba(250, 246, 238, 0.08);
 }
 
 .soli-video-stage .wp-block-embed.is-type-video .wp-element-caption,
@@ -1717,7 +1718,7 @@ a.soli-more-button:hover::after {
 
 .soli-video-stage .wp-block-embed.is-type-video .wp-element-caption a,
 .soli-video-stage .wp-block-video .wp-element-caption a {
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 .soli-video-stage .wp-block-embed.is-type-video .wp-element-caption a:hover,
@@ -1748,7 +1749,7 @@ a.soli-more-button:hover::after {
 	border-radius: 999px;
 	background: var(--wp--preset--color--paper);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--small);
 	font-weight: 500;
 	color: var(--wp--preset--color--maroon);
 }
@@ -1772,7 +1773,7 @@ a.soli-more-button:hover::after {
 	align-items: baseline;
 	padding: 0.8rem 0;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 20px;
+	font-size: var(--wp--preset--font-size--x-large);
 	font-weight: 700;
 	line-height: 1.25;
 }
@@ -1784,22 +1785,23 @@ a.soli-more-button:hover::after {
 .soli-setlist ol.wp-block-list li::before {
 	content: counter(soli-setlist);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	font-variant-numeric: tabular-nums;
 	color: var(--wp--preset--color--muted);
 }
 
 /* Recruitment band: club photo with a left-weighted ink fade and a big
-   two-line pitch. */
+   two-line pitch. The fade stays dark under the whole text column (up to
+   ~60%) so the title and buttons never sit on the light part of a photo. */
 .soli-promo-band::after {
 	content: "";
 	position: absolute;
 	inset: 0;
 	z-index: 0;
 	background:
-		linear-gradient(90deg, rgba(26, 26, 46, 0.88) 0%, rgba(26, 26, 46, 0.55) 45%, rgba(26, 26, 46, 0) 75%),
-		linear-gradient(180deg, transparent 50%, rgba(26, 26, 46, 0.6) 100%);
+		linear-gradient(90deg, rgba(42, 26, 51, 0.92) 0%, rgba(42, 26, 51, 0.82) 45%, rgba(42, 26, 51, 0.6) 62%, rgba(42, 26, 51, 0) 90%),
+		linear-gradient(180deg, transparent 50%, rgba(42, 26, 51, 0.6) 100%);
 	pointer-events: none;
 }
 
@@ -1814,7 +1816,7 @@ a.soli-more-button:hover::after {
 .soli-promo-title {
 	max-width: 14ch;
 	margin-top: 0.75rem;
-	font-size: clamp(40px, 5.6vw, 76px);
+	font-size: var(--wp--preset--font-size--huge);
 	line-height: 0.98;
 	letter-spacing: -0.02em;
 	font-variant-numeric: lining-nums;
@@ -1825,12 +1827,12 @@ a.soli-more-button:hover::after {
 .soli-promo-title em {
 	display: block;
 	font-weight: 400;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--cream);
 }
 
 .soli-promo-sub {
 	max-width: 40ch;
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.55;
 	color: rgba(250, 246, 238, 0.85);
 }
@@ -1857,7 +1859,7 @@ a.soli-more-button:hover::after {
 	}
 
 	.soli-promo-band::after {
-		background: linear-gradient(180deg, rgba(26, 26, 46, 0.2) 0%, rgba(26, 26, 46, 0.88) 45%, rgba(26, 26, 46, 0.95) 100%);
+		background: linear-gradient(180deg, rgba(42, 26, 51, 0.2) 0%, rgba(42, 26, 51, 0.88) 45%, rgba(42, 26, 51, 0.95) 100%);
 	}
 
 	.soli-promo-band .wp-block-cover__inner-container {
@@ -2103,7 +2105,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 	padding: 0.7rem 0;
 	border-bottom: 1px dashed var(--wp--preset--color--sand);
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	font-weight: 700;
 	line-height: 1.3;
 	color: var(--wp--preset--color--ink);
@@ -2155,7 +2157,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 
 .soli-oud-goud .soli-og-list li em {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 13px;
+	font-size: var(--wp--preset--font-size--small);
 	font-style: normal;
 	font-weight: 400;
 	color: var(--wp--preset--color--muted);
@@ -2184,7 +2186,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 
 .is-style-soli-kids:hover {
 	transform: translateY(-2px);
-	box-shadow: 0 8px 20px rgba(26, 26, 46, 0.1);
+	box-shadow: 0 8px 20px rgba(42, 26, 51, 0.1);
 }
 
 .is-style-soli-kids > p:not(.soli-eyebrow) {
@@ -2252,7 +2254,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 .soli-dino-band figcaption {
 	margin: 0.35rem 0 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
@@ -2285,7 +2287,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 	height: 26px;
 	border-radius: 50%;
 	background: var(--wp--preset--color--maroon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3.5 2.2v5.6L8 5z' fill='white'/%3E%3C/svg%3E") center / 14px no-repeat;
-	box-shadow: 0 2px 6px rgba(26, 26, 46, 0.25);
+	box-shadow: 0 2px 6px rgba(42, 26, 51, 0.25);
 	transition: transform 0.2s ease;
 }
 
@@ -2310,7 +2312,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 	}
 
 	.soli-dino-band figcaption {
-		font-size: 10px;
+		font-size: var(--wp--preset--font-size--x-small);
 		letter-spacing: 0.04em;
 	}
 
@@ -2372,7 +2374,7 @@ body:has(.soli-oud-goud) .soli-group-hero .soli-group-hero-back a:hover {
 	margin: 0;
 	font-weight: 400;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12.5px;
+	font-size: var(--wp--preset--font-size--x-small);
 	letter-spacing: 0.22em;
 	text-transform: uppercase;
 	color: var(--wp--preset--color--muted);
@@ -2456,16 +2458,16 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-post-band .soli-post-back a,
 .soli-post-band .soli-post-back a:hover {
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 .soli-post-band__date {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	letter-spacing: 0.26em;
 	text-transform: uppercase;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 .soli-post-title.soli-post-title--band {
@@ -2489,7 +2491,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	padding: 10px;
 	background: var(--wp--preset--color--white);
 	border-radius: var(--wp--custom--card-radius);
-	box-shadow: 0 40px 70px -35px rgba(26, 26, 46, 0.55);
+	box-shadow: 0 40px 70px -35px rgba(42, 26, 51, 0.55);
 }
 
 .soli-post-band-media .soli-post-band__image img {
@@ -2508,7 +2510,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	margin: 0;
 	text-align: center;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	letter-spacing: 0.22em;
 	text-transform: uppercase;
 	color: var(--wp--preset--color--muted);
@@ -2525,7 +2527,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 .soli-post-title.soli-post-title--brief {
 	max-width: 20ch;
 	margin-inline: auto;
-	font-size: clamp(32px, 4cqi, 50px);
+	font-size: var(--wp--preset--font-size--xx-large);
 }
 
 .soli-post-title--brief::after {
@@ -2534,7 +2536,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	margin-top: 1.2rem;
 	text-indent: 0.6em;
 	font-family: var(--wp--preset--font-family--serif);
-	font-size: 24px;
+	font-size: var(--wp--preset--font-size--x-large);
 	letter-spacing: 0.6em;
 	color: var(--wp--preset--color--gold);
 }
@@ -2544,7 +2546,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-post-content--brief > p {
-	font-size: 18px;
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.65;
 }
 
@@ -2570,7 +2572,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	max-height: 560px;
 	border-radius: var(--wp--custom--card-radius);
 	box-shadow: 0 0 0 1px var(--wp--preset--color--line),
-		0 30px 60px -30px rgba(26, 26, 46, 0.25);
+		0 30px 60px -30px rgba(42, 26, 51, 0.25);
 }
 
 /* ---------------------------------------------------------------------------
@@ -2597,7 +2599,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 .soli-join-title.soli-join-title {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: clamp(48px, 7vw, 104px);
+	font-size: var(--wp--preset--font-size--huge);
 	font-weight: 700;
 	line-height: 0.95;
 	letter-spacing: -0.025em;
@@ -2611,29 +2613,29 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-lede {
 	max-width: 52ch;
-	font-size: clamp(18px, 1.5vw, 21px);
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.6;
 	color: #3a3a3e;
 }
 
 .wp-block-column > .soli-join-intro ~ p {
 	max-width: 52ch;
-	font-size: clamp(18px, 1.5vw, 21px);
+	font-size: var(--wp--preset--font-size--large);
 	line-height: 1.6;
 	color: #3a3a3e;
 }
 
 /* One scale on this page: 12 labels, 14 pills and notes, 16 body, lede. */
 .soli-join-scene .soli-tag-list li {
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 }
 
 .soli-join-scene .soli-fact-value {
-	font-size: 16px;
+	font-size: var(--wp--preset--font-size--medium);
 }
 
 .soli-join-scene .soli-card-ink .has-large-font-size {
-	font-size: clamp(18px, 1.5vw, 21px) !important;
+	font-size: var(--wp--preset--font-size--large) !important;
 }
 
 .soli-join-why .soli-join-lede {
@@ -2686,7 +2688,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 .soli-join-choice:focus-within {
 	transform: translateY(-4px);
 	border-color: var(--wp--preset--color--maroon);
-	box-shadow: 0 18px 40px -24px rgba(26, 26, 46, 0.35);
+	box-shadow: 0 18px 40px -24px rgba(42, 26, 51, 0.35);
 }
 
 .soli-join-choice:has(a:focus-visible) {
@@ -2696,7 +2698,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-choice__who {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
@@ -2704,7 +2706,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-join-choice__title.soli-join-choice__title {
-	font-size: clamp(24px, 2.2vw, 30px);
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.15;
 }
 
@@ -2728,7 +2730,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	margin-top: auto !important;
 	padding-top: 0.75rem;
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
@@ -2769,7 +2771,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-join-ork__name.soli-join-ork__name {
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.15;
 }
 
@@ -2845,7 +2847,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-route__when {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 12px;
+	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: 0.16em;
 	text-transform: uppercase;
@@ -2853,7 +2855,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-join-route__name.soli-join-route__name {
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 }
 
@@ -2880,7 +2882,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	padding-top: 1rem;
 	border-top: 1px solid rgba(255, 255, 255, 0.25);
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 	line-height: 1.4;
 	color: rgba(255, 255, 255, 0.8);
 }
@@ -2889,16 +2891,16 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	display: block;
 	margin-bottom: 0.35rem;
 	font-family: var(--wp--preset--font-family--display);
-	font-size: clamp(44px, 5vw, 72px);
+	font-size: var(--wp--preset--font-size--huge);
 	font-weight: 700;
 	line-height: 1;
-	color: var(--wp--preset--color--gold);
+	color: var(--wp--preset--color--silver);
 }
 
 /* Fixed, not inline: WordPress makes inline sizes fluid and they drop below body text on phones. */
 .soli-join-scene h3.wp-block-heading,
 .soli-join-scene .is-style-soli-panel > h2.wp-block-heading {
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 }
 
@@ -2933,7 +2935,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-price__amount {
 	font-family: var(--wp--preset--font-family--display);
-	font-size: clamp(42px, 4.5vw, 60px);
+	font-size: var(--wp--preset--font-size--huge);
 	font-weight: 700;
 	line-height: 1;
 	color: var(--wp--preset--color--maroon);
@@ -2941,7 +2943,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-price__amount span {
 	font-family: var(--wp--preset--font-family--sans);
-	font-size: 14px;
+	font-size: var(--wp--preset--font-size--small);
 	font-weight: 500;
 	color: var(--wp--preset--color--muted);
 }
@@ -2987,7 +2989,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 
 .soli-join-step__number {
 	font-family: var(--wp--preset--font-family--display);
-	font-size: 72px;
+	font-size: var(--wp--preset--font-size--huge);
 	font-weight: 400;
 	font-style: italic;
 	line-height: 1;
@@ -2995,7 +2997,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-join-step__title.soli-join-step__title {
-	font-size: 22px;
+	font-size: var(--wp--preset--font-size--x-large);
 	line-height: 1.2;
 }
 
@@ -3021,7 +3023,7 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 }
 
 .soli-join-faq summary {
-	font-size: 16px;
+	font-size: var(--wp--preset--font-size--medium);
 	padding-block: 1.15rem;
 }
 
@@ -3064,4 +3066,82 @@ main:not(:has(.wp-block-soli-image-carousel)) .soli-post-band:has(+ .soli-post-b
 	.soli-join-choice--kids:hover .soli-dino img {
 		animation: none;
 	}
+}
+
+/* ---------------------------------------------------------------------------
+   Coloured bands: each front-page section sits on its own ground (maroon,
+   logo purple, lilac, silver). On the two dark ones headings, lead and buttons
+   turn light; cards inside keep their own colours. */
+.soli-band-dark .wp-block-heading,
+.soli-band-dark .soli-lead,
+.soli-band-dark > .wp-block-group p,
+.soli-band-dark .wp-block-column > p {
+	color: var(--wp--preset--color--cream);
+}
+
+.soli-band-dark .soli-eyebrow {
+	color: var(--wp--preset--color--silver);
+}
+
+.soli-band-dark .wp-block-button:not(.is-style-outline-maroon) .wp-block-button__link {
+	background: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-band-dark .wp-block-button:not(.is-style-outline-maroon) .wp-block-button__link:hover {
+	background: var(--wp--preset--color--white);
+	color: var(--wp--preset--color--maroon-dark);
+}
+
+.soli-band-dark .is-style-outline-maroon .wp-block-button__link {
+	border-color: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--cream);
+}
+
+.soli-band-dark .is-style-outline-maroon .wp-block-button__link:hover,
+.soli-band-dark .is-style-outline-maroon .wp-block-button__link:focus-visible {
+	background: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-band-dark .soli-slider-chip {
+	background: transparent;
+	border-color: rgba(250, 246, 238, 0.4);
+	color: var(--wp--preset--color--cream);
+}
+
+.soli-band-dark .soli-slider-chip:hover {
+	border-color: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--cream);
+}
+
+.soli-band-dark .soli-slider-chip.is-active {
+	background: var(--wp--preset--color--cream);
+	border-color: var(--wp--preset--color--cream);
+	color: var(--wp--preset--color--maroon);
+}
+
+.soli-band-dark :focus-visible {
+	outline-color: var(--wp--preset--color--cream);
+}
+
+/* Buttons and form controls take the theme font instead of the UA default (Arial). */
+button,
+input,
+select,
+textarea {
+	font-family: inherit;
+}
+
+/* News cards: the title link covers the whole card, so there is no separate
+   "Lees meer" link. */
+.is-style-soli-card:has(.wp-block-post-title a) {
+	position: relative;
+}
+
+.is-style-soli-card .wp-block-post-title a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
 }

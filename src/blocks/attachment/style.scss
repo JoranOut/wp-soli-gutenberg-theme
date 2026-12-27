@@ -9,7 +9,7 @@
 	padding: 20px 22px;
 	background: var(--wp--preset--color--paper, #f5efe6);
 	border-radius: 14px;
-	box-shadow: 0 10px 30px -18px rgba(26, 26, 46, 0.35);
+	box-shadow: 0 10px 30px -18px rgba(42, 26, 51, 0.35);
 
 	&.alignwide {
 		max-width: var(--wp--style--global--wide-size, 1100px);
@@ -77,10 +77,10 @@
 
 	.soli-attachment__title {
 		font-family: var(--wp--preset--font-family--display, serif);
-		font-size: 21px;
+		font-size: var(--wp--preset--font-size--x-large, 21px);
 		font-weight: 600;
 		line-height: 1.2;
-		color: var(--wp--preset--color--ink, #1a1a2e);
+		color: var(--wp--preset--color--ink, #2a1a33);
 		overflow-wrap: anywhere;
 	}
 

@@ -15,7 +15,10 @@
 				{ "slug": "maroon", "name": "Maroon", "color": "#7a1f2b" },
 				{ "slug": "maroon-dark", "name": "Maroon dark", "color": "#5a1620" },
 				{ "slug": "gold", "name": "Gold", "color": "#c9a24a" },
-				{ "slug": "ink", "name": "Ink", "color": "#1a1a2e" },
+				{ "slug": "ink", "name": "Ink", "color": "#2a1a33" },
+				{ "slug": "purple", "name": "Logo purple", "color": "#482365" },
+				{ "slug": "silver", "name": "Silver", "color": "#b9b4bd" },
+				{ "slug": "lilac", "name": "Lilac", "color": "#f2eef4" },
 				{ "slug": "muted", "name": "Muted", "color": "#5a5a5e" },
 				{ "slug": "cream", "name": "Cream", "color": "#faf6ee" },
 				{ "slug": "paper", "name": "Paper", "color": "#f5efe6" },
@@ -32,7 +35,7 @@
 				{
 					"slug": "ink-overlay",
 					"name": "Ink overlay",
-					"gradient": "linear-gradient(180deg, rgba(26,26,46,0.15) 0%, rgba(26,26,46,0.65) 100%)"
+					"gradient": "linear-gradient(180deg, rgba(42,26,51,0.15) 0%, rgba(42,26,51,0.65) 100%)"
 				}
 			]
 		},
@@ -93,28 +96,14 @@
 				}
 			],
 			"fontSizes": [
-				{ "slug": "x-small", "name": "Eyebrow", "size": "12px", "fluid": false },
+				{ "slug": "x-small", "name": "Label", "size": "12px", "fluid": false },
 				{ "slug": "small", "name": "Small", "size": "14px", "fluid": false },
 				{ "slug": "medium", "name": "Body", "size": "16px", "fluid": false },
-				{ "slug": "large", "name": "Large", "size": "18px", "fluid": false },
-				{
-					"slug": "x-large",
-					"name": "Heading",
-					"size": "26px",
-					"fluid": false
-				},
-				{
-					"slug": "xx-large",
-					"name": "Section heading",
-					"size": "clamp(30px, 3.6vw, 46px)",
-					"fluid": false
-				},
-				{
-					"slug": "huge",
-					"name": "Hero",
-					"size": "clamp(44px, 8vw + 12px, 120px)",
-					"fluid": false
-				}
+				{ "slug": "large", "name": "Lead", "size": "18px", "fluid": false },
+				{ "slug": "x-large", "name": "Card title", "size": "22px", "fluid": false },
+				{ "slug": "xx-large", "name": "Section heading", "size": "clamp(28px, 3.2vw, 40px)", "fluid": false },
+				{ "slug": "huge", "name": "Page title", "size": "clamp(40px, 6vw, 72px)", "fluid": false },
+				{ "slug": "display", "name": "Front-page hero", "size": "clamp(56px, 9vw, 112px)", "fluid": false }
 			]
 		},
 		"spacing": {
@@ -137,7 +126,7 @@
 				"button": "0.08em"
 			},
 			"shadow": {
-				"card": "0 16px 34px rgba(26, 26, 46, 0.13)"
+				"card": "0 16px 34px rgba(42, 26, 51, 0.13)"
 			}
 		}
 	},
@@ -212,7 +201,7 @@
 				},
 				"typography": {
 					"fontFamily": "var:preset|font-family|sans",
-					"fontSize": "13px",
+					"fontSize": "var:preset|font-size|x-small",
 					"fontWeight": "600",
 					"letterSpacing": "0.08em",
 					"lineHeight": "1.5",
@@ -248,7 +237,7 @@
 				"typography": {
 					"fontFamily": "var:preset|font-family|display",
 					"fontWeight": "600",
-					"fontSize": "20px",
+					"fontSize": "var:preset|font-size|x-large",
 					"letterSpacing": "-0.025em",
 					"lineHeight": "1"
 				},
@@ -271,7 +260,7 @@
 			"core/navigation": {
 				"typography": {
 					"fontFamily": "var:preset|font-family|sans",
-					"fontSize": "14px",
+					"fontSize": "var:preset|font-size|small",
 					"fontWeight": "500"
 				}
 			},

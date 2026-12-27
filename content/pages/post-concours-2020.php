@@ -25,8 +25,8 @@
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
 <p class="has-muted-color has-text-color has-small-font-size">10 maart 2020 · Beatrijs Claessens</p>
 <!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">De drie werken en het thema</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">De drie werken en het thema</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Het gaat om drie werken: een inspeelwerk en twee stukken die voldoen aan de eisen van de eerste divisie, het niveau waarin Soli speelt. Het inspeelwerk wordt niet beoordeeld en mag het orkest zelf kiezen, maar mag maximaal vijf minuten duren. Het hele programma mag niet langer zijn dan 45 minuten, en daar houden we ons ook aan.</p>
@@ -132,8 +132,8 @@
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
 <!-- wp:group {"layout":{"type":"constrained","contentSize":"680px","justifyContent":"left"}} -->
 <div class="wp-block-group">
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px"><span class="has-gold-color">1.</span> Abracadabra</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)"><span class="has-maroon-color">1.</span> Abracadabra</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
 <p class="has-muted-color has-text-color has-small-font-size">Frank Ticheli, 2005</p>
@@ -156,8 +156,8 @@
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
 <!-- wp:group {"layout":{"type":"constrained","contentSize":"680px","justifyContent":"left"}} -->
 <div class="wp-block-group">
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px"><span class="has-gold-color">2.</span> Between the Two Rivers</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)"><span class="has-maroon-color">2.</span> Between the Two Rivers</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
 <p class="has-muted-color has-text-color has-small-font-size">Philip Sparke, 2004</p>
@@ -205,8 +205,8 @@
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)">
 <!-- wp:group {"layout":{"type":"constrained","contentSize":"680px","justifyContent":"left"}} -->
 <div class="wp-block-group">
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px"><span class="has-gold-color">3.</span> The Fool’s Journey</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)"><span class="has-maroon-color">3.</span> The Fool’s Journey</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
 <p class="has-muted-color has-text-color has-small-font-size">Hans van der Heide, 2011</p>

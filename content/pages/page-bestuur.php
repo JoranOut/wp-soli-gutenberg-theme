@@ -115,7 +115,7 @@
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Het bestuur zoekt nog één of meer vrijwilligers die als algemeen bestuurslid willen toetreden. Inhoud en tijdsbesteding zijn bespreekbaar. Het bestuur vergadert één keer per maand.', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl"><?php esc_html_e( 'Mail het secretariaat →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Het bestuur zoekt nog één of meer vrijwilligers die als algemeen bestuurslid willen toetreden. Inhoud en tijdsbesteding zijn bespreekbaar. Het bestuur vergadert één keer per maand.', 'soli-gutenberg-theme' ); ?> <a href="mailto:secretariaat@soli.nl"><?php esc_html_e( 'Mail het secretariaat', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

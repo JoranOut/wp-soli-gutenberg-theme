@@ -37,8 +37,8 @@
 <!-- wp:paragraph -->
 <p>Daarvoor gelden binnen de vereniging omgangsregels voor alle betrokkenen, vastgelegd in een gedragscode. Die code wordt in het Nederlandse verenigingsleven, vooral bij sportverenigingen, veel gebruikt en is opgesteld door de Nederlandse Organisaties Vrijwilligerswerk (NOV). We hebben het stappenplan <a href="https://www.inveiligehanden.nl">In Veilige Handen</a> van de NOV gevolgd en eind 2014 als vereniging de intentieverklaring ondertekend.</p>
 <!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">De gedragscode ondertekenen</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">De gedragscode ondertekenen</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Sinds 2015 ondertekenen alle vrijwilligers en vaste medewerkers, zoals instructeurs en dirigenten, de gedragscode. Grensoverschrijdend gedrag valt daarmee niet te voorkomen, maar we hebben wel een gemeenschappelijk kader om elkaar aan te spreken op ongewenst gedrag, zoals seksuele intimidatie.</p>
@@ -46,8 +46,8 @@
 <!-- wp:paragraph -->
 <p>Bij een overtreding treedt niet alleen Soli op: na een veroordeling door een externe tuchtcommissie volgt ook registratie, zodat verenigingen kennis kunnen nemen van iemands verleden.</p>
 <!-- /wp:paragraph -->
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">Verklaring Omtrent Gedrag</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">Verklaring Omtrent Gedrag</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Wie de gedragscode tekent, geeft het bestuur ook toestemming om een Verklaring Omtrent Gedrag (VOG) aan te vragen. Die verklaring wordt afgegeven door Justis, onderdeel van het Ministerie van Justitie en Veiligheid.</p>

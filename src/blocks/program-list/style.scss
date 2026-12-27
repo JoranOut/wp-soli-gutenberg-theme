@@ -32,7 +32,7 @@
 	}
 
 	.soli-program-list__text {
-		font-size: 15px;
+		font-size: var(--wp--preset--font-size--medium, 15px);
 		line-height: 1.35;
 		color: #2a2a2e;
 	}

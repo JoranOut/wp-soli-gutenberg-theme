@@ -13,8 +13,8 @@
 <div class="wp-block-group">
 	<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 	<div class="wp-block-group is-style-soli-panel">
-		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"22px"}}} -->
-		<h3 class="wp-block-heading" style="font-size:22px"><?php esc_html_e( 'Praktisch', 'soli-gutenberg-theme' ); ?></h3>
+		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+		<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Praktisch', 'soli-gutenberg-theme' ); ?></h3>
 		<!-- /wp:heading -->
 
 		<!-- wp:group {"className":"soli-fact-list","layout":{"type":"default"},"style":{"spacing":{"blockGap":"1rem"}}} -->
@@ -46,8 +46,8 @@
 
 	<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 	<div class="wp-block-group is-style-soli-panel">
-		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"22px"}}} -->
-		<h3 class="wp-block-heading" style="font-size:22px"><?php esc_html_e( 'Boeken & contact', 'soli-gutenberg-theme' ); ?></h3>
+		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+		<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Boeken & contact', 'soli-gutenberg-theme' ); ?></h3>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
@@ -64,7 +64,7 @@
 		<!-- wp:buttons -->
 		<div class="wp-block-buttons">
 			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:info@soli.nl"><?php esc_html_e( 'Boek deze groep →', 'soli-gutenberg-theme' ); ?></a></div>
+			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:info@soli.nl"><?php esc_html_e( 'Boek deze groep', 'soli-gutenberg-theme' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->

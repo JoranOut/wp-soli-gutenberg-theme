@@ -11,7 +11,7 @@ import { store, getContext, getElement } from '@wordpress/interactivity';
 const SHUTTER_COLORS = [
 	'var(--wp--preset--color--maroon, #7a1f2b)',
 	'var(--wp--preset--color--gold, #c9a24a)',
-	'var(--wp--preset--color--ink, #1a1a2e)',
+	'var(--wp--preset--color--ink, #2a1a33)',
 	'var(--wp--preset--color--maroon-dark, #5a1620)',
 	'var(--wp--preset--color--gold, #c9a24a)',
 ];

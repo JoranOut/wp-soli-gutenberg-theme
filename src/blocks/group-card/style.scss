@@ -13,7 +13,7 @@
 	&:hover {
 		transform: translateY(-4px);
 		border-color: var(--wp--preset--color--maroon, #7a1f2b);
-		box-shadow: var(--wp--custom--shadow--card, 0 16px 34px rgba(26, 26, 46, 0.13));
+		box-shadow: var(--wp--custom--shadow--card, 0 16px 34px rgba(42, 26, 51, 0.13));
 	}
 
 	.soli-og-card-img {
@@ -46,7 +46,7 @@
 		background: var(--wp--preset--color--paper, #f5efe6);
 		border: 1px solid var(--wp--preset--color--line, #e6e2da);
 		font-family: var(--wp--preset--font-family--sans, sans-serif);
-		font-size: 12.5px;
+		font-size: var(--wp--preset--font-size--x-small, 12.5px);
 		font-weight: 600;
 		letter-spacing: 0.01em;
 		color: var(--wp--preset--color--maroon, #7a1f2b);
@@ -57,16 +57,16 @@
 		display: block;
 		margin: 0 0 0.3rem;
 		font-family: var(--wp--preset--font-family--display, serif);
-		font-size: 21px;
+		font-size: var(--wp--preset--font-size--x-large, 21px);
 		font-weight: 400;
 		line-height: 1.15;
-		color: var(--wp--preset--color--ink, #1a1a2e);
+		color: var(--wp--preset--color--ink, #2a1a33);
 	}
 
 	.soli-og-card-tag {
 		display: block;
 		margin: 0;
-		font-size: 14px;
+		font-size: var(--wp--preset--font-size--small, 14px);
 		line-height: 1.5;
 		color: var(--wp--preset--color--muted, #5a5a5e);
 	}
@@ -76,7 +76,7 @@
 		right: 1.3rem;
 		bottom: 1.3rem;
 		color: var(--wp--preset--color--maroon, #7a1f2b);
-		font-size: 20px;
+		font-size: var(--wp--preset--font-size--x-large, 20px);
 		opacity: 0;
 		transform: translateX(-6px);
 		transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -164,14 +164,14 @@
 		display: block;
 		width: 100%;
 		padding: 1.2rem 1.1rem 1rem;
-		background: linear-gradient(to top, rgba(26, 26, 46, 0.82), rgba(26, 26, 46, 0.1) 70%, transparent);
+		background: linear-gradient(to top, rgba(42, 26, 51, 0.82), rgba(42, 26, 51, 0.1) 70%, transparent);
 		color: #fff;
 	}
 
 	.soli-tile-name {
 		display: block;
 		font-family: var(--wp--preset--font-family--display, serif);
-		font-size: clamp(17px, 1.4vw, 22px);
+		font-size: var(--wp--preset--font-size--large, 18px);
 		font-weight: 400;
 		line-height: 1.05;
 	}
@@ -180,7 +180,7 @@
 		display: block;
 		margin-top: 0.3rem;
 		font-family: var(--wp--preset--font-family--sans, sans-serif);
-		font-size: 12px;
+		font-size: var(--wp--preset--font-size--x-small, 12px);
 		color: rgba(255, 255, 255, 0.85);
 	}
 }

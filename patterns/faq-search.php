@@ -18,8 +18,8 @@
 	<div class="wp-block-group alignwide has-paper-background-color has-background" style="border-radius:16px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
 		<!-- wp:group {"layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|10"}}} -->
 		<div class="wp-block-group">
-			<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"22px"}}} -->
-			<h2 class="wp-block-heading" style="font-size:22px">Staat je vraag er niet tussen?</h2>
+			<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+			<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Staat je vraag er niet tussen?</h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph -->
@@ -30,7 +30,7 @@
 
 		<!-- wp:buttons -->
 		<div class="wp-block-buttons"><!-- wp:button -->
-		<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:secretariaat@soli.nl?subject=Vraag%20aan%20Soli">Stel je vraag →</a></div>
+		<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:secretariaat@soli.nl?subject=Vraag%20aan%20Soli">Stel je vraag</a></div>
 		<!-- /wp:button --></div>
 		<!-- /wp:buttons -->
 	</div>

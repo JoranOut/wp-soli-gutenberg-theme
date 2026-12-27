@@ -16,8 +16,8 @@
 		<p class="soli-mp-hi"><?php esc_html_e( 'Voor leden', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:heading {"level":1,"textColor":"white","style":{"typography":{"fontSize":"clamp(30px, 4vw, 46px)","lineHeight":"1"}}} -->
-		<h1 class="wp-block-heading has-white-color has-text-color" style="font-size:clamp(30px, 4vw, 46px);line-height:1"><?php esc_html_e( 'Welkom op Mijn Soli', 'soli-gutenberg-theme' ); ?></h1>
+		<!-- wp:heading {"level":1,"textColor":"white","style":{"typography":{"fontSize":"var:preset|font-size|xx-large","lineHeight":"1"}}} -->
+		<h1 class="wp-block-heading has-white-color has-text-color" style="font-size:var(--wp--preset--font-size--xx-large);line-height:1"><?php esc_html_e( 'Welkom op Mijn Soli', 'soli-gutenberg-theme' ); ?></h1>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph -->
@@ -58,9 +58,9 @@
 						<div class="wp-block-group is-style-soli-card soli-mp-mini">
 							<!-- wp:post-date {"format":"j F Y","fontSize":"small"} /-->
 
-							<!-- wp:post-title {"isLink":true,"level":3,"style":{"typography":{"fontSize":"20px","lineHeight":"1.2"}}} /-->
+							<!-- wp:post-title {"isLink":true,"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large","lineHeight":"1.2"}}} /-->
 
-							<!-- wp:post-excerpt {"moreText":"Lees meer →","excerptLength":30,"fontSize":"small"} /-->
+							<!-- wp:post-excerpt {"excerptLength":30,"fontSize":"small"} /-->
 						</div>
 						<!-- /wp:group -->
 					<!-- /wp:post-template -->
@@ -159,7 +159,7 @@
 			<!-- wp:soli/event-view-list {"events_per_page":5,"show_navigation":true} /-->
 
 			<!-- wp:paragraph {"className":"soli-lees-meer"} -->
-			<p class="soli-lees-meer"><a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Hele agenda →', 'soli-gutenberg-theme' ); ?></a></p>
+			<p class="soli-lees-meer"><a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Hele agenda', 'soli-gutenberg-theme' ); ?></a></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->

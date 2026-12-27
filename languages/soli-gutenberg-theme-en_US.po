@@ -52,7 +52,7 @@ msgid "Outline"
 msgstr ""
 
 #: functions.php:94
-msgid "Gold CTA"
+msgid "Light CTA"
 msgstr ""
 
 #: functions.php:109
@@ -81,8 +81,8 @@ msgid "Steun Soli"
 msgstr "Support Soli"
 
 #: patterns/cta-booking.php:32
-msgid "Steun Soli →"
-msgstr "Support Soli →"
+msgid "Steun Soli"
+msgstr "Support Soli"
 
 #: patterns/cta-booking.php:36
 msgid "Boek Soli voor uw feest"
@@ -131,8 +131,8 @@ msgid "Contactpersoon"
 msgstr "Contact person"
 
 #: patterns/group-detail-aside.php:43
-msgid "Boek deze groep →"
-msgstr "Book this group →"
+msgid "Boek deze groep"
+msgstr "Book this group"
 
 #: patterns/group-section.php
 msgctxt "Pattern title"
@@ -158,8 +158,8 @@ msgid "Volgende concert"
 msgstr "Next concert"
 
 #: patterns/hero-concert.php:36
-msgid "Kaarten & agenda →"
-msgstr "Tickets & calendar →"
+msgid "Kaarten & agenda"
+msgstr "Tickets & calendar"
 
 #: patterns/hero-concert.php:40
 msgid "Word lid van Soli"
@@ -187,8 +187,8 @@ msgstr "Conductor"
 
 #: patterns/hero-concert.php:96
 #: patterns/home-agenda-teaser.php:38
-msgid "Volledige agenda →"
-msgstr "Full calendar →"
+msgid "Volledige agenda"
+msgstr "Full calendar"
 
 #: patterns/hidden-404.php
 msgctxt "Pattern title"
@@ -343,8 +343,8 @@ msgid "Een vereniging voor iedereen"
 msgstr "An association for everyone"
 
 #: patterns/home-groups-slider.php:33
-msgid "Alle orkesten en groepen →"
-msgstr "All orchestras and groups →"
+msgid "Alle orkesten en groepen"
+msgstr "All orchestras and groups"
 
 #: patterns/home-news.php
 msgctxt "Pattern title"
@@ -356,8 +356,8 @@ msgid "Laatste nieuws"
 msgstr "Latest news"
 
 #: patterns/home-news.php:31
-msgid "Meer nieuws →"
-msgstr "More news →"
+msgid "Meer nieuws"
+msgstr "More news"
 
 #: patterns/home-welcome.php
 msgctxt "Pattern title"
@@ -365,16 +365,16 @@ msgid "Welkom en muzieklessen"
 msgstr ""
 
 #: patterns/home-welcome.php:32
-msgid "Meld je aan →"
-msgstr "Sign up →"
+msgid "Meld je aan"
+msgstr "Sign up"
 
 #: patterns/home-welcome.php:36
 msgid "Over de vereniging"
 msgstr "About the association"
 
 #: patterns/home-welcome.php:69
-msgid "Alle lessen en groepen →"
-msgstr "All lessons and groups →"
+msgid "Alle lessen en groepen"
+msgstr "All lessons and groups"
 
 #: patterns/page-agenda.php
 msgctxt "Pattern title"
@@ -489,8 +489,8 @@ msgid "Startinhoud voor de verenigingspagina: intro, waarom lid worden en linkra
 msgstr ""
 
 #: patterns/page-vereniging.php:43
-msgid "Waarom lid worden →"
-msgstr "Why become a member →"
+msgid "Waarom lid worden"
+msgstr "Why become a member"
 
 #: patterns/page-vereniging.php:57
 msgid "Groepsfoto van Muziekvereniging Soli voor de muziektent"

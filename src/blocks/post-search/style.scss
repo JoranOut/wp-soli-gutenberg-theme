@@ -5,7 +5,7 @@
 	gap: 0.5rem;
 
 	.soli-post-search__label {
-		font-size: 13px;
+		font-size: var(--wp--preset--font-size--small, 13px);
 		font-weight: 600;
 		letter-spacing: var(--wp--custom--letter-spacing--label, 0.16em);
 		text-transform: uppercase;
@@ -23,7 +23,7 @@
 		min-width: 0;
 		padding: 0.7rem 1rem;
 		font-family: inherit;
-		font-size: 16px; /* 16px keeps iOS Safari from zooming on focus. */
+		font-size: var(--wp--preset--font-size--medium, 16px); /* 16px keeps iOS Safari from zooming on focus. */
 		color: inherit;
 		background: var(--wp--preset--color--white, #fff);
 		border: 1px solid var(--wp--preset--color--line, #e6e2da);
@@ -38,7 +38,7 @@
 	.soli-post-search__button {
 		padding: 0.7rem 1.4rem;
 		font-family: inherit;
-		font-size: 14px;
+		font-size: var(--wp--preset--font-size--small, 14px);
 		font-weight: 600;
 		letter-spacing: var(--wp--custom--letter-spacing--button, 0.08em);
 		/* DESIGN.md: cream is the button text on maroon; maroon-dark is the hover. */
@@ -54,14 +54,14 @@
 		}
 
 		&:focus-visible {
-			outline: 2px solid var(--wp--preset--color--ink, #1a1a2e);
+			outline: 2px solid var(--wp--preset--color--ink, #2a1a33);
 			outline-offset: 2px;
 		}
 	}
 
 	.soli-post-search__reset {
 		align-self: flex-start;
-		font-size: 13px;
+		font-size: var(--wp--preset--font-size--small, 13px);
 		color: var(--wp--preset--color--muted, #5a5a5e);
 	}
 }
