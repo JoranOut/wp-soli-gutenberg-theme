@@ -1,0 +1,218 @@
+/* soli/audio: a setlist row that plays. Maroon is kept for the play button and the played part of the bar. */
+.wp-block-soli-audio.soli-audio {
+	--soli-audio-track: #8a8175; /* warm grey, 3.3:1 on paper and cream */
+
+	display: grid;
+	grid-template-columns: 44px minmax(0, 1fr);
+	gap: 0 16px;
+	align-items: center;
+	padding-block: 0.8rem;
+
+	& + & {
+		margin-block-start: 0;
+		border-top: 1px dashed var(--wp--preset--color--sand, #e8dcc6);
+	}
+
+	&:not(.is-ready) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.soli-audio__toggle {
+		position: relative;
+		display: grid;
+		place-items: center;
+		width: 44px;
+		height: 44px;
+		padding: 0;
+		color: #fff;
+		cursor: pointer;
+		background: var(--wp--preset--color--maroon, #7a1f2b);
+		border: 0;
+		border-radius: 50%;
+		transition: background-color 0.15s ease, transform 0.1s ease;
+
+		&:hover {
+			background: var(--wp--preset--color--maroon-dark, #5a1620);
+		}
+
+		&:active {
+			transform: scale(0.94);
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--wp--preset--color--ink, #2a1a33);
+			outline-offset: 3px;
+		}
+
+		&:disabled {
+			cursor: not-allowed;
+			background: var(--soli-audio-track);
+			transform: none;
+		}
+	}
+
+	.soli-audio__icon {
+		width: 22px;
+		height: 22px;
+		fill: currentColor;
+	}
+
+	.soli-audio__icon--pause,
+	&.is-playing .soli-audio__icon--play {
+		display: none;
+	}
+
+	&.is-playing .soli-audio__icon--pause {
+		display: block;
+	}
+
+	/* Ring around the button while the browser buffers. */
+	&.is-loading .soli-audio__toggle::after {
+		content: "";
+		position: absolute;
+		inset: -4px;
+		border: 2px solid transparent;
+		border-top-color: var(--wp--preset--color--maroon, #7a1f2b);
+		border-radius: 50%;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		&.is-loading .soli-audio__toggle::after {
+			animation: soli-audio-spin 0.9s linear infinite;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		&.is-loading .soli-audio__toggle::after {
+			border-color: var(--wp--preset--color--maroon, #7a1f2b);
+			border-style: dashed;
+		}
+	}
+
+	.soli-audio__body {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+		min-width: 0;
+	}
+
+	.soli-audio__title {
+		font-family: var(--wp--preset--font-family--display, serif);
+		font-size: var(--wp--preset--font-size--x-large, 20px);
+		font-weight: 700;
+		line-height: 1.25;
+		color: var(--wp--preset--color--ink, #2a1a33);
+		overflow-wrap: anywhere;
+		transition: color 0.15s ease;
+	}
+
+	&.is-playing .soli-audio__title {
+		color: var(--wp--preset--color--maroon, #7a1f2b);
+	}
+
+	.soli-audio__caption {
+		font: 500 var(--wp--preset--font-size--small, 14px)/1.4 var(--wp--preset--font-family--sans, sans-serif);
+		color: var(--wp--preset--color--muted, #5a5a5e);
+	}
+
+	.soli-audio__bar {
+		display: flex;
+		gap: 12px;
+		align-items: center;
+		margin-top: 4px;
+	}
+
+	.soli-audio__time {
+		flex: none;
+		font: 600 var(--wp--preset--font-size--x-small, 12px)/1 var(--wp--preset--font-family--sans, sans-serif);
+		font-variant-numeric: tabular-nums;
+		color: var(--wp--preset--color--muted, #5a5a5e);
+	}
+
+	.soli-audio__seek {
+		--soli-audio-progress: 0%;
+
+		flex: 1 1 auto;
+		min-width: 0;
+		height: 24px;
+		margin: 0;
+		cursor: pointer;
+		background: transparent;
+		appearance: none;
+
+		&:disabled {
+			cursor: not-allowed;
+		}
+
+		&:focus-visible {
+			outline: 2px solid var(--wp--preset--color--ink, #2a1a33);
+			outline-offset: 2px;
+		}
+
+		&::-webkit-slider-runnable-track {
+			height: 4px;
+			background: linear-gradient(to right, var(--wp--preset--color--maroon, #7a1f2b) var(--soli-audio-progress), var(--soli-audio-track) var(--soli-audio-progress));
+			border-radius: 999px;
+		}
+
+		&::-moz-range-track {
+			height: 4px;
+			background: var(--soli-audio-track);
+			border-radius: 999px;
+		}
+
+		&::-moz-range-progress {
+			height: 4px;
+			background: var(--wp--preset--color--maroon, #7a1f2b);
+			border-radius: 999px;
+		}
+
+		&::-webkit-slider-thumb {
+			width: 14px;
+			height: 14px;
+			margin-top: -5px;
+			background: var(--wp--preset--color--maroon, #7a1f2b);
+			border: 2px solid #fff;
+			border-radius: 50%;
+			appearance: none;
+		}
+
+		&::-moz-range-thumb {
+			width: 14px;
+			height: 14px;
+			box-sizing: border-box;
+			background: var(--wp--preset--color--maroon, #7a1f2b);
+			border: 2px solid #fff;
+			border-radius: 50%;
+		}
+
+		&:disabled::-webkit-slider-thumb {
+			background: var(--soli-audio-track);
+		}
+
+		&:disabled::-moz-range-thumb {
+			background: var(--soli-audio-track);
+		}
+	}
+
+	.soli-audio__error {
+		margin: 4px 0 0;
+		font: 500 var(--wp--preset--font-size--small, 14px)/1.4 var(--wp--preset--font-family--sans, sans-serif);
+		color: var(--wp--preset--color--maroon, #7a1f2b);
+	}
+
+	.soli-audio__media {
+		width: 100%;
+		margin-top: 6px;
+	}
+
+	&.is-ready .soli-audio__media {
+		display: none;
+	}
+}
+
+@keyframes soli-audio-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}

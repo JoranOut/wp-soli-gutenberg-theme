@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "soli/audio",
+	"version": "0.1.0",
+	"title": "Audiospeler",
+	"category": "media",
+	"icon": "format-audio",
+	"description": "Speelt één opname af met een eigen speler: afspeelknop, titel, onderschrift, tijdbalk en tijd. Er speelt altijd maar één opname tegelijk.",
+	"keywords": [ "audio", "mp3", "opname", "muziek", "speler", "luisteren" ],
+	"textdomain": "soli-gutenberg-theme",
+	"attributes": {
+		"id": {
+			"type": "number",
+			"default": 0
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"caption": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScriptModule": "file:./view.js"
+}

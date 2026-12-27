@@ -41,6 +41,30 @@ test.describe( 'Soli content blocks', () => {
 		);
 	} );
 
+	test( 'audio names the track after its file and reports a file that will not play', async ( {
+		page,
+		content,
+	} ) => {
+		const markup =
+			'<!-- wp:soli/audio {"url":"/wp-content/uploads/bestaat-niet/07%20Feeling%20good.mp3","caption":"Live in het Soli Muziekcentrum"} /-->';
+		const path = await publishPage( content, 'Audio E2E', markup );
+		await page.goto( path );
+
+		const player = page.locator( '.wp-block-soli-audio' );
+		// The leading track number is dropped from the file name.
+		await expect( player.locator( '.soli-audio__title' ) ).toHaveText( 'Feeling good' );
+		await expect( player.locator( '.soli-audio__caption' ) ).toHaveText(
+			'Live in het Soli Muziekcentrum'
+		);
+		await expect( player ).toHaveClass( /is-ready/ );
+		await expect( player.locator( 'audio' ) ).toBeHidden();
+
+		await expect( player.locator( '.soli-audio__error' ) ).toBeVisible();
+		await expect(
+			player.getByRole( 'button', { name: 'Afspelen: Feeling good' } )
+		).toBeDisabled();
+	} );
+
 	test( 'flyer-callout renders a link card that opens in a new tab', async ( {
 		page,
 		content,
