@@ -15,23 +15,31 @@
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Op 26 februari 1909 werd Muziekvereniging Soli opgericht. Precies 1275 maanden later, op 26 mei 2015, kwam daar het jongste en tegelijk oudste onderdeel bij: het Stil Orkest &ldquo;Soli, De Oude Glorie&rdquo;.</p>
+		<p class="soli-page-lede">Op 26 februari 1909 werd geschiedenis geschreven met de oprichting van de Rooms Katholieke Muziekvereniging Soli Deo Gloria. Precies 1275 maanden later (26 mei 2015) is opgericht het jongste en tegelijkertijd oudste onderdeel van de vereniging: &ldquo;Soli, De Oude Glorie&rdquo;.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Bij dit orkest staat Soli voor iets anders dan je denkt:</p>
+		<p>Het betreft een Stil Orkest. Het woord Soli staat in deze voor: Stil-Orkest, Ludiek &amp; Innovatief:</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list -->
 		<ul class="wp-block-list">
-			<!-- wp:list-item --><li><strong>S</strong>til orkest: er wordt geen enkele noot gespeeld.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>L</strong>udiek: in complete marsorkest-outfit en gepresenteerd als echte oude bejaarden zaaien de heren verwarring, en het uitblijven van muziek zorgt gegarandeerd voor een glimlach bij het publiek.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>I</strong>nnovatief: met een kleine bezetting van vijf tot zeven muzikanten cre&euml;ert het orkest in een theaterachtige setting aandacht, voor de vereniging &eacute;n voor opdrachtgevers.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Een stil-orkest</strong>, omdat er geen enkele noot wordt gespeeld.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Ludiek</strong>, omdat er verwarring wordt gezaaid met hun complete outfit van een marsorkest, hun presentatie als echte oude bejaarden en een glimlach bij het publiek veroorzaken vanwege het uitblijven van de daarbij behorende muziek.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Innovatief</strong>, omdat ze in een theater-achtige setting, met op straat een relatief kleine bezetting van 5 tot maximaal 7 muzikanten, aandacht cre&euml;ren en dat deze aandacht niet alleen ten goede komt aan de gehele vereniging, maar ook aan eventuele opdrachtgevers.</li><!-- /wp:list-item -->
 		</ul>
 		<!-- /wp:list -->
 
 		<!-- wp:paragraph -->
-		<p>Ook u kunt met &ldquo;Soli, De Oude Glorie&rdquo; extra aandacht cre&euml;ren voor uw zaak, jubileum, evenement of feestje. Tegen een zeer bescheiden vergoeding krijgt u een ludiek optreden van 20 tot 30 minuten: een kleine rondgang in de buurt, een presentatie voor de deur of in uw pand en een toepasselijke speech. In goed overleg draagt het orkest zelfs uw vlag of een bescheiden reclamebord mee. Uw gasten praten er nog lang over na.</p>
+		<p>Met &ldquo;Soli, De Oude Glorie&rdquo; kunt ook u extra aandacht cre&euml;ren voor uw zaak, uw jubileum, evenement, feestje of wat dan ook. Tegen een zeer bescheiden vergoeding krijgt u een ludiek optreden van 20-30 minuten.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Dit optreden bestaat uit een kleine rondgang bij u in de buurt, een presentatie van het stil-orkest bij u voor de deur of in uw pand, een toepasselijke speech en tot slot kan het orkest in goed overleg uw reclame-uiting in de vorm van een vlag of bescheiden reclamebord gedurende het gehele optreden meedragen.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Kortom: een innovatief project waar uw omgeving en/of gasten nog lang over zullen napraten.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:embed {"url":"https://www.youtube.com/watch?v=UKNGyoC9PTA","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
@@ -94,7 +102,7 @@ https://www.youtube.com/watch?v=UKNGyoC9PTA
 
 <?php
 			$soli_so_cta = array(
-				'buttonText'  => __( 'Boek het Stil Orkest →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Boek het Stil Orkest', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Boek het Stil Orkest', 'soli-gutenberg-theme' ),
 				'to'          => 'stilorkest@soli.nl',
 				'subject'     => __( 'Boekingsaanvraag Stil Orkest', 'soli-gutenberg-theme' ),

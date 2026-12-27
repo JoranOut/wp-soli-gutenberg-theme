@@ -17,15 +17,11 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Altijd al een instrument willen leren spelen? Bij Soli begin je gewoon, hoe oud je ook bent. In de volwassenen opstapklas maak je vanaf je eerste lessen al samen muziek.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'Vanaf september 2012 heeft Soli ook een samenspelgroep voor volwassenen die net starten met een muziekopleiding.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Naast je muziekles speel je een uurtje per week samen met andere volwassen beginners, onder leiding van Jeroen Huijbens. Zo breng je meteen in de praktijk wat je leert, en merk je hoeveel leuker muziek maken is met anderen erbij.</p>
-		<!-- /wp:paragraph -->
-
-		<!-- wp:paragraph -->
-		<p>Heb je het A-diploma gehaald, dan stroom je door naar het opleidingsorkest, waar jong en oud samen spelen.</p>
+		<p><?php esc_html_e( 'Naast de muziekles spelen volwassen leerlingen een uurtje in de week samen onder leiding van Jeroen Huijbens tot ze het A diploma hebben gehaald en doorstromen naar het opleidingsorkest. Donderdagavond van 19.45 tot 20.45 in het Soli muziekcentrum.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -39,7 +35,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'Neem contact op met ons secretariaat om te kijken of de volwassenen opstapklas iets voor jou is. Een instrument krijg je van Soli in bruikleen.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'Neem contact op met ons secretariaat om te kijken of de volwassenen opstapklas iets voor jou is.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -105,7 +101,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_vok_cta = array(
-				'buttonText'  => __( 'Probeer het gewoon →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Probeer het gewoon', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden volwassenen opstapklas', 'soli-gutenberg-theme' ),
 				'to'          => 'secretariaat@soli.nl',
 				'subject'     => __( 'Aanmelding volwassenen opstapklas', 'soli-gutenberg-theme' ),

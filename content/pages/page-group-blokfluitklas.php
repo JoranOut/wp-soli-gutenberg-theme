@@ -18,21 +18,43 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">De blokfluitklas is de eerste stap de muziek in. Kinderen leren er blokfluit spelen en noten lezen. En vooral: hoe leuk het is om samen muziek te maken.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'Zit jij in groep 4, 5 of 6? Wil je graag muziek maken en leuke liedjes leren spelen? Kom dan kennismaken met de blokfluit bij muziekvereniging Soli.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:paragraph -->
-		<p>Onderweg maken ze ook kennis met de andere instrumenten die Soli in huis heeft. Zo ontdekt je kind vanzelf wat het na de blokfluit het liefst wil spelen: een trompet, een klarinet, slagwerk?</p>
-		<!-- /wp:paragraph -->
+		<!-- wp:list -->
+		<ul class="wp-block-list">
+			<!-- wp:list-item -->
+			<li><?php esc_html_e( 'Leer je eerste noten spelen', 'soli-gutenberg-theme' ); ?></li>
+			<!-- /wp:list-item -->
+			<!-- wp:list-item -->
+			<li><?php esc_html_e( 'Speel samen met andere kinderen', 'soli-gutenberg-theme' ); ?></li>
+			<!-- /wp:list-item -->
+			<!-- wp:list-item -->
+			<li><?php esc_html_e( 'Ontdek hoe leuk muziek maken is', 'soli-gutenberg-theme' ); ?></li>
+			<!-- /wp:list-item -->
+		</ul>
+		<!-- /wp:list -->
 
 		<?php echo Dino_Image::band( array( 'trompet', 'klarinet', 'trom' ), false, '40' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
 
-		<!-- wp:paragraph -->
-		<p>De lessen worden gegeven door Helen van Wolferen, op donderdag van 18.00 tot 18.30 uur in het Soli Muziekcentrum. De cursus start op 2 oktober 2025 en loopt door tot 22 januari 2026; in de herfst- en kerstvakantie is er geen les.</p>
-		<!-- /wp:paragraph -->
+		<!-- wp:group {"className":"is-style-soli-kids","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
+		<div class="wp-block-group is-style-soli-kids has-paper-background-color has-background" style="margin-top:var(--wp--preset--spacing--50)">
+			<!-- wp:paragraph {"className":"soli-eyebrow"} -->
+			<p class="soli-eyebrow"><?php esc_html_e( 'Gratis proefles', 'soli-gutenberg-theme' ); ?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph -->
+			<p><?php esc_html_e( '📅 Donderdag 17 september 2026', 'soli-gutenberg-theme' ); ?><br><?php esc_html_e( '🕕 18.00 – 18.30 uur', 'soli-gutenberg-theme' ); ?><br><?php esc_html_e( 'Solimuziekcentrum, Kerkpad 85, Santpoort-Noord', 'soli-gutenberg-theme' ); ?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><?php esc_html_e( 'Iedereen is welkom. Kom ook muziek maken.', 'soli-gutenberg-theme' ); ?></p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
-		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Kinderen van de blokfluitklas tijdens de les', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'De blokfluitklas: de eerste noten, samen.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<figure class="wp-block-image size-large soli-card-media" style="margin-top:2rem"><img src="<?php echo esc_url( Placeholder_Image::src() ); ?>" alt="<?php esc_attr_e( 'Kinderen van de blokfluitklas tijdens de les', 'soli-gutenberg-theme' ); ?>"<?php echo Placeholder_Image::class_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/><figcaption class="wp-element-caption"><?php esc_html_e( 'Maak muziek, maak plezier.', 'soli-gutenberg-theme' ); ?></figcaption></figure>
 		<!-- /wp:image -->
 	</div>
 	<!-- /wp:column -->
@@ -51,29 +73,29 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<div class="wp-block-group soli-fact-list">
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
-						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Docent', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Helen van Wolferen</p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Voor wie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'kinderen uit groep 4, 5 en 6, geen ervaring nodig', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
-						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Les', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'donderdag 18.00-18.30 uur, Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Gratis proefles', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'donderdag 17 september 2026, 18.00-18.30 uur, Soli Muziekcentrum', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Cursus', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '2 oktober 2025 t/m 22 januari 2026 (niet in de schoolvakanties)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '10 lessen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Kosten', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '€ 90,00 (inclusief blokfluit en muziek)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( '€ 65,- inclusief blokfluit en lesmateriaal', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 				</div>
@@ -84,21 +106,21 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- wp:group {"className":"is-style-soli-panel","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group is-style-soli-panel">
 				<!-- wp:heading {"style":{"typography":{"fontSize":"22px"}}} -->
-				<h2 class="wp-block-heading" style="font-size:22px"><?php esc_html_e( 'Aanmelden', 'soli-gutenberg-theme' ); ?></h2>
+				<h2 class="wp-block-heading" style="font-size:22px"><?php esc_html_e( 'Aanmelden en meer informatie', 'soli-gutenberg-theme' ); ?></h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Aanmelden of eerst even overleggen? Mail naar opleidingen@soli.nl.', 'soli-gutenberg-theme' ); ?></p>
+				<!-- wp:paragraph {"className":"soli-fact-value"} -->
+				<p class="soli-fact-value">Helen van Wolferen<br><a href="mailto:soli@xs4all.nl">soli@xs4all.nl</a></p>
 				<!-- /wp:paragraph -->
 
 <?php
 			$soli_bfk_cta = array(
-				'buttonText'  => __( 'Meld je kind aan →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Meld je kind aan', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden blokfluitklas', 'soli-gutenberg-theme' ),
-				'to'          => 'opleidingen@soli.nl',
+				'to'          => 'soli@xs4all.nl',
 				'subject'     => __( 'Aanmelding blokfluitklas', 'soli-gutenberg-theme' ),
 				'body'        => __(
-					"Beste Soli,\n\nGraag meld ik mijn kind aan voor de blokfluitklas.\n\nNaam kind:\nLeeftijd:\n\nMet vriendelijke groet,",
+					"Beste Helen,\n\nGraag meld ik mijn kind aan voor de blokfluitcursus.\n\nNaam kind:\nGroep:\n\nMet vriendelijke groet,",
 					'soli-gutenberg-theme'
 				),
 			);

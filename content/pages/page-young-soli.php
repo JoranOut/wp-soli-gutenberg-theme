@@ -38,7 +38,7 @@
 <p>Young Soli is begin 2026 gestart op initiatief van Mirthe Borst. Haar idee was simpel: jonge muzikanten bij elkaar brengen en kijken wat er ontstaat. Want muziek maken is leuker als je het samen doet. Je leert van elkaar, ontdekt nieuwe muziek en ontmoet mensen met dezelfde passie.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Inmiddels wordt er volop gerepeteerd en gewerkt aan arrangementen en optredens. Mirthe combineert het opzetten van Young Soli met haar eindexamenwerkstuk, waarvoor ze de muziek arrangeert en een optreden organiseert.</p>
+<p>Inmiddels wordt er volop gerepeteerd en gewerkt aan arrangementen en optredens. Mirthe combineert het opzetten van Young Soli bovendien met haar eindexamenwerkstuk, waarvoor ze de muziek arrangeert en een optreden organiseert.</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

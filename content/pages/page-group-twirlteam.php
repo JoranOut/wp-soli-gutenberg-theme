@@ -17,33 +17,59 @@ use Soli\GutenbergTheme\Dino_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">TwirlTeam Soli doet aan dancetwirl: een showsport waarin gymnastiek en dans op muziek worden gecombineerd met een baton (een draaistok waarmee je twirls en andere tricks doet).</p>
+		<p class="soli-page-lede">TwirlTeamSoli doet aan dancetwirl</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Dat maakt het dansen soms best lastig, maar juist dat is de uitdaging: samen met je team een show neerzetten. Voor de variatie werken we ook regelmatig met pompoms, vlaggen en andere attributen.</p>
+		<p>Dancetwirl is een showsport waarbij gymnastiek- en dansoefeningen op ritmische muziek worden gecombineerd met bewegingen van een baton (stok). Met de baton doe je verschillende twirls (draaien) of andere tricks. Dat maakt het dansen soms best lastig, maar het geeft ook een extra uitdaging om zo met het team een show te maken.</p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-		<h3 class="wp-block-heading" style="font-size:20px">Optredens door het hele jaar</h3>
+		<!-- wp:paragraph -->
+		<p>Voor de variatie maken we ook regelmatig gebruik van pompoms, vlaggen en andere attributen.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+		<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Onze groep heeft door het jaar heen diverse optredens.</h3>
 		<!-- /wp:heading -->
 
 		<!-- wp:list -->
 		<ul class="wp-block-list">
-			<!-- wp:list-item --><li><strong>Eigen shows</strong>: elk team maakt jaarlijks een show op zelfgekozen muziek, en samen werken de teams aan een gezamenlijke show.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>Shows op livemuziek</strong>: op muziek van de Soli-orkesten, uitgevoerd tijdens het voorjaarsconcert en waar mogelijk andere concerten.</li><!-- /wp:list-item -->
-			<!-- wp:list-item --><li><strong>Marsoptredens</strong>: als visitekaartje van het marsorkest lopen we voorop met kleine shows, een paar keer per jaar.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Eigen shows</strong>: de teams maken elk jaar een show op, door het team zelf gekozen, mechanische muziek. Daarnaast werken de teams ook samen aan een show. Hiermee treden we als zelfstandige groep op.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Shows op livemuziek</strong>: op de muziek van de verschillende orkesten van Soli maken we elk jaar een show, die we uitvoeren tijdens het voorjaarsconcert en zo mogelijk ook andere concerten.</li><!-- /wp:list-item -->
+			<!-- wp:list-item --><li><strong>Marsoptredens</strong>: TwirlTeamSoli is ook onderdeel van het marsorkest. We zijn daarbij het zo gezegde visitekaartje en lopen dan voor het orkest uit, terwijl we kleine showtjes doen. Het marsorkest treedt enkele keren per jaar op.</li><!-- /wp:list-item -->
 		</ul>
 		<!-- /wp:list -->
 
 		<!-- wp:paragraph -->
-		<p>We trainen elke woensdagavond in sportkleding, met het haar in een staart en zonder sieraden. Veiligheid eerst. Bij optredens zien we er natuurlijk tiptop uit: mooie jurkjes, verzorgde haren en hier en daar wat glitters.</p>
+		<p>TwirlTeamSoli staat onder leiding van instructrice Wendy van Gijlswijk en Saskia Haan. Saskia is tevens contactpersoon van de groep binnen muziekvereniging Soli.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+		<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Woensdagavond = trainingsavond</h3>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph -->
+		<p>We trainen elke woensdagavond van 18.30 uur tot 19.30 uur/18.45 uur tot 20.00 uur, afhankelijk van in elk team je zit.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Tijdens de trainingen dragen we sportkleding, d.w.z. een trainingsbroek, een t-shirt en gympen. Verder zit ons haar in een staart en hebben we, voor de veiligheid, geen sierraden om. Tijdens onze optredens zorgen we er natuurlijk voor dat we er tiptop uitzien, met mooie jurkjes, verzorgde haren en hier en daar wat glitters.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Dancetwirl is lekker afwisselend en dus echt iets voor jou.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:embed {"url":"https://www.youtube.com/watch?v=8rFRkSQCYh8","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
 		<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
 https://www.youtube.com/watch?v=8rFRkSQCYh8
 </div><figcaption class="wp-element-caption"><?php esc_html_e( "Het A-team danst I Love Rock 'n Roll.", 'soli-gutenberg-theme' ); ?></figcaption></figure>
+		<!-- /wp:embed -->
+
+		<!-- wp:embed {"url":"https://www.youtube.com/watch?v=rX9UwrMJSCg","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+		<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=rX9UwrMJSCg
+</div></figure>
 		<!-- /wp:embed -->
 
 		<!-- wp:group {"className":"is-style-soli-kids","backgroundColor":"paper","layout":{"type":"default"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|70"}}}} -->
@@ -56,10 +82,14 @@ https://www.youtube.com/watch?v=8rFRkSQCYh8
 			<p class="has-small-font-size"><?php
 			printf(
 				/* translators: %s: "De eerste 4 lessen zijn gratis" rendered in bold. */
-				esc_html__( 'Kom een keertje kijken en meedoen. Iedereen vanaf 7 jaar is welkom. %s.', 'soli-gutenberg-theme' ),
+				esc_html__( 'Kom dan een keertje kijken en meedoen. Iedereen vanaf 7 jaar is van harte welkom. %s.', 'soli-gutenberg-theme' ),
 				'<strong>' . esc_html__( 'De eerste 4 lessen zijn gratis', 'soli-gutenberg-theme' ) . '</strong>'
 			);
 			?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><?php esc_html_e( 'Wilt u nog meer informatie? Mail dan naar', 'soli-gutenberg-theme' ); ?> <a href="mailto:twirlteamsoli@gmail.com">twirlteamsoli@gmail.com</a>. <?php esc_html_e( 'Kijk voor actueel nieuws en foto’s ook op onze facebooksite.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 
 			<?php echo Dino_Image::block( 'twirl', '', 'soli-dino-peek' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>
@@ -90,7 +120,7 @@ https://www.youtube.com/watch?v=8rFRkSQCYh8
 					<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 					<div class="wp-block-group soli-fact">
 						<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Training', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'woensdag 18.30-19.30 of 18.45-20.00 uur (per team), Spiegelzaal', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+						<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><?php esc_html_e( 'woensdag 18.30-19.30 of 18.45-20.00 uur (per team)', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					</div>
 					<!-- /wp:group -->
 
@@ -120,7 +150,7 @@ https://www.youtube.com/watch?v=8rFRkSQCYh8
 
 <?php
 			$soli_tt_cta = array(
-				'buttonText'  => __( 'Kom gratis proeflessen doen →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Kom gratis proeflessen doen', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Proeflessen TwirlTeam', 'soli-gutenberg-theme' ),
 				'to'          => 'twirlteamsoli@gmail.com',
 				'subject'     => __( 'Proeflessen TwirlTeam', 'soli-gutenberg-theme' ),

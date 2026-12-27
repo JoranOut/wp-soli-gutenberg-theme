@@ -17,19 +17,27 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">A-diploma op zak? Dan is het opleidingsorkest je volgende stap. Een leuke, dynamische mix van jong en oud: jeugd van 12 tot 18 speelt hier zij aan zij met 50-plussers die op latere leeftijd een instrument zijn gaan spelen.</p>
+		<p class="soli-page-lede"><?php esc_html_e( 'Sinds mei 2023 staat ons opleidingsorkest onder leiding van dirigent Rodney Calis. We repeteren op donderdagavond van 18.30 tot 19.45 uur in de Spiegelzaal van het Solicentrum.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Sinds mei 2023 staat het orkest onder leiding van dirigent Rodney Calis. In een gemoedelijke sfeer breng je in de praktijk wat je tijdens de muziekles leert, bij een docent binnen of buiten Soli. We spelen van alles: van jazz tot filmmuziek, van mars tot folk en dansmuziek.</p>
+		<p><?php esc_html_e( 'Muzikanten die in het bezit zijn van het HaFaBra A-diploma kunnen meespelen in het opleidingsorkest. Het orkest wordt voor een deel gevormd door jeugd van 12 tot 18 jaar en voor een ander deel door 50-plussers, die op latere leeftijd een muziekinstrument zijn gaan spelen. Het is een leuke, dynamische mix van jong en oud.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Het orkest telt zo'n vijftien leden in harmoniebezetting, met op dit moment dwarsfluit, hobo, fagot, klarinet, altsaxofoon, trompet, bariton en slagwerk. Aanvulling is van harte welkom!</p>
+		<p><?php esc_html_e( 'In het opleidingsorkest leren de leden in een gemoedelijke sfeer samen te spelen met andere muzikanten. Het tijdens de lessen geleerde kan hier in de praktijk gebracht worden. Het orkest dient dan ook als aanvulling op de muzieklessen die gevolgd worden bij muziekdocenten binnen en buiten Soli.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Na het behalen van het B-diploma stromen de meeste leden door naar het harmonieorkest, het Klein Orkest of de slagwerkgroep. Al blijven veel muzikanten daarna nog een tijdje meespelen om de nieuwe leden op weg te helpen. Zo werkt dat bij Soli.</p>
+		<p><?php esc_html_e( 'De bezetting is een harmoniebezetting met momenteel dwarsfluit, hobo, fagot, klarinet, altsaxofoon, trompet, bariton en slagwerk. Het orkest bestaat op dit moment uit 15 leden. Aanvulling is natuurlijk van harte welkom.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p><?php esc_html_e( 'Meestal stromen de leden na het behalen van het HaFaBra B-diploma door naar een van de andere orkesten binnen Soli (harmonieorkest of klein orkest) of de slagwerkgroep. Ook na het behalen van dit B-diploma en het overstappen naar een ander orkest blijven leden vaak nog een tijdje bij het opleidingsorkest om de achterblijvende en nieuwe leden muzikaal te ondersteunen.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p><?php esc_html_e( 'We spelen verschillende muziekstijlen, van jazz tot filmmuziek, van mars tot folk en dansmuziek.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -97,7 +105,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_oo_cta = array(
-				'buttonText'  => __( 'Speel een keer mee →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Speel een keer mee', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Meespelen met het opleidingsorkest', 'soli-gutenberg-theme' ),
 				'to'          => 'opleidingsorkest@soli.nl',
 				'subject'     => __( 'Meespelen opleidingsorkest', 'soli-gutenberg-theme' ),

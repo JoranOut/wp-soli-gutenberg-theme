@@ -17,15 +17,19 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Het Marsorkest brengt de muziek naar de straat: de intocht van de Avondvierdaagse, de aubade bij het vlaghijsen op Koningsdag in Driehuis, of een serenade voor een jubilaris of jarige.</p>
+		<p class="soli-page-lede">Onder leiding van tambour-ma&icirc;tre Saskia Haan verzorgt het Marsorkest van Soli o.a. de intocht op de laatste avond van de Avondvierdaagses, de aubade bij het vlaghijsen op Koningsdag in Driehuis en een aubade voor een jubilaris of een jarige.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Onder leiding van tambour-ma&icirc;tre Saskia Haan mengt het orkest het traditionele met het moderne: van bekende marsen als When the Saints en Koning Voetbal tot Het dondert en het bliksemt. Voor je het weet zingt en danst het publiek mee.</p>
+		<p>Het Marsorkest heeft een gevarieerd muziekaanbod van modern (&ldquo;Het dondert en het bliksemt&rdquo;) en de bekende marsen (&ldquo;When the saints&rdquo; en &ldquo;Koning Voetbal&rdquo;) dat ervoor zorgt dat het publiek begint mee te zingen en te dansen.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Het Marsorkest heeft onlangs een doorstart gemaakt. Om de vier weken wordt er op woensdagavond hard geoefend op het lopen (de exercitie) en natuurlijk op de nummers zelf. Ook het marsboekje wordt stap voor stap vernieuwd. De groep bestaat uit enthousiaste leden van uiteenlopende leeftijden.</p>
+		<p>Het Marsorkest heeft vorig jaar een doorstart gemaakt. Met de leden wordt er nu om de 4 weken op woensdag vanaf 20:00 uur hard geoefend op het lopen (de exercitie). En natuurlijk worden de te spelen nummers gerepeteerd. Ons marsboekje zijn we langzaamaan aan het vernieuwen.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Het Marsorkest bestaat uit een enthousiaste groep leden met uiteenlopende leeftijden.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -42,7 +46,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<p class="has-small-font-size"><?php
 			printf(
 				/* translators: %s: the section the orchestra is looking for, rendered in bold. */
-				esc_html__( 'Versterking is altijd welkom, met name in de %s.', 'soli-gutenberg-theme' ),
+				esc_html__( 'Versterking van het orkest, met name in de %s, is altijd welkom.', 'soli-gutenberg-theme' ),
 				'<strong>' . esc_html__( 'kopersectie', 'soli-gutenberg-theme' ) . '</strong>'
 			);
 			?></p>
@@ -96,7 +100,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<!-- /wp:heading -->
 
 				<!-- wp:paragraph {"fontSize":"small"} -->
-				<p class="has-small-font-size"><?php esc_html_e( 'Het Marsorkest boeken voor een optocht, aubade of serenade? Mail ons, dan nemen we zo snel mogelijk contact op.', 'soli-gutenberg-theme' ); ?></p>
+				<p class="has-small-font-size"><?php esc_html_e( 'Voor vragen, opmerkingen of verzoek voor een optreden van het Marsorkest kan je een mailtje sturen naar marsorkest@soli.nl en dan zal zo snel mogelijk contact opgenomen worden.', 'soli-gutenberg-theme' ); ?></p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
@@ -108,7 +112,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 
 <?php
 			$soli_mars_cta = array(
-				'buttonText'  => __( 'Boek het Marsorkest →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Boek het Marsorkest', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Boek het Marsorkest', 'soli-gutenberg-theme' ),
 				'to'          => 'marsorkest@soli.nl',
 				'subject'     => __( 'Boekingsaanvraag Marsorkest', 'soli-gutenberg-theme' ),

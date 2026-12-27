@@ -17,15 +17,19 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede">Voor lekker klinkende ritmes moet je bij de slagwerkgroep van Soli zijn: een mix van traditionele slagwerknummers, latin grooves en popnummers.</p>
+		<p class="soli-page-lede">Voor lekker klinkende ritmes moet je bij de slagwerkgroep van Soli zijn.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Daarvoor gebruiken we van alles: van snaredrum en drumstel tot marimba en cajons. Lekker divers dus. De groep telt momenteel acht leden en drie leerlingen in opleiding, en staat onder leiding van Wendy Palomeque.</p>
+		<p>Zij spelen een mix van traditionele slagwerknummers, latingrooves en popnummers. Hiervoor maken zij gebruik van verschillende soorten slagwerkinstrumenten; van snaredrum en drumstel tot marimba en cajons. Lekker divers dus.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p>Op maandagavond krijgen eerst de leerlingen priv&eacute;les. Zij oefenen voor hun slagwerkdiploma A en leren nummers die ze samen met de groep kunnen spelen. Om 20.00 uur start de slagwerkgroep zelf.</p>
+		<p>De slagwerkgroep bestaat momenteel uit 8 leden en 3 leerlingen in opleiding. Zij staan onder leiding van Wendy Palomeque.</p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p>Op maandagavond krijgen eerst de leerlingen priv&eacute;les. Zij oefenen voor hun slagwerkdiploma A, maar leren ook nummers, die ze samen met de slagwerkgroep kunnen spelen. Om 20.00 uur start de slagwerkgroep.</p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:image {<?php echo Placeholder_Image::id_attr(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>"sizeSlug":"large","className":"soli-card-media","style":{"spacing":{"margin":{"top":"2rem"}}}} -->
@@ -39,7 +43,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- /wp:paragraph -->
 
 			<!-- wp:paragraph {"fontSize":"small"} -->
-			<p class="has-small-font-size"><?php esc_html_e( 'De groep wil graag groeien. Iedereen is welkom om een paar keer mee te repeteren: jong (vanaf groep 5) en minder jong, ervaren of onervaren. De dirigent en de leden nemen je graag mee de wereld van het slagwerk in.', 'soli-gutenberg-theme' ); ?></p>
+			<p class="has-small-font-size"><?php esc_html_e( 'De slagwerkgroep wil heel graag het ledenaantal nog verder uitbreiden. Iedereen, jong (vanaf groep 5) en minder jong, ervaren of onervaren is van harte welkom om één of meerdere keren mee te komen repeteren. De dirigent en de leden nemen je graag mee naar de wereld van het slagwerk.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
@@ -100,12 +104,13 @@ use Soli\GutenbergTheme\Placeholder_Image;
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Contactpersoon', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Peter Haan<br><a href="mailto:slagwerkgroepsoli@gmail.com">slagwerkgroepsoli@gmail.com</a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-note"} --><p class="soli-fact-note"><?php esc_html_e( 'Aanmelden om te komen kijken en meedoen kan bij Peter Haan. Ook voor vragen over de slagwerkgroep kunt u hier terecht.', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 
 <?php
 			$soli_swg_cta = array(
-				'buttonText'  => __( 'Kom een keer meedoen →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Kom een keer meedoen', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Meespelen met de slagwerkgroep', 'soli-gutenberg-theme' ),
 				'to'          => 'slagwerkgroepsoli@gmail.com',
 				'subject'     => __( 'Meespelen slagwerkgroep', 'soli-gutenberg-theme' ),

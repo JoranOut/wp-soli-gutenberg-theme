@@ -12,7 +12,7 @@
 use Soli\GutenbergTheme\Placeholder_Image;
 
 $soli_og_join_cta = array(
-	'buttonText'  => __( 'Kom eens luisteren →', 'soli-gutenberg-theme' ),
+	'buttonText'  => __( 'Kom eens luisteren', 'soli-gutenberg-theme' ),
 	'dialogTitle' => __( 'Kennismaken met Oud Goud', 'soli-gutenberg-theme' ),
 	'to'          => 'oudgoud@soli.nl',
 	'subject'     => __( 'Kennismaken met Oud Goud', 'soli-gutenberg-theme' ),
@@ -23,7 +23,7 @@ $soli_og_join_cta = array(
 );
 
 $soli_og_book_cta = array(
-	'buttonText'  => __( 'Oud Goud boeken →', 'soli-gutenberg-theme' ),
+	'buttonText'  => __( 'Oud Goud boeken', 'soli-gutenberg-theme' ),
 	'dialogTitle' => __( 'Oud Goud boeken', 'soli-gutenberg-theme' ),
 	'to'          => 'oudgoud@soli.nl',
 	'subject'     => __( 'Optreden Oud Goud', 'soli-gutenberg-theme' ),
@@ -77,11 +77,15 @@ $soli_og_videos = array(
 	<!-- wp:column {"className":"soli-fb-main"} -->
 	<div class="wp-block-column soli-fb-main">
 		<!-- wp:paragraph {"className":"soli-page-lede"} -->
-		<p class="soli-page-lede"><?php esc_html_e( 'Liefde voor de muziek en plezier in het samen musiceren: dat brengt de leden van Oud Goud bij elkaar.', 'soli-gutenberg-theme' ); ?></p>
+		<p class="soli-page-lede"><?php esc_html_e( 'Welkom op de informatiepagina van Oud Goud, het seniorenorkest van Muziekvereniging Soli uit Driehuis. Wij zijn een hecht orkest met een gemiddelde leeftijd van 70 jaar.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
-		<p><?php esc_html_e( 'De Kennemer Harmoniekapel voor ouderen “Oud Goud” werd op 28 mei 1980 in Driehuis opgericht, door senioren die samen actief wilden blijven musiceren. Sinds 1 januari 2023 is Oud Goud officieel onderdeel van Muziekvereniging Soli.', 'soli-gutenberg-theme' ); ?></p>
+		<p><?php esc_html_e( 'Al sinds 1980 maken wij samen muziek en beleven we daar veel plezier aan. Sinds 1 januari 2023 zijn we officieel onderdeel van Muziekvereniging Soli. Onze repetities vinden plaats op woensdagen op oneven weken van 11.00 tot 14.00 uur, met een gezellige lunchpauze tussendoor. Sinds 2024 worden we daarbij begeleid door dirigent Paul Martens. Het draait niet alleen om de muziek, maar ook om het genieten van het samenspelen en de gezelligheid daarbuiten.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:paragraph -->
+		<p><?php esc_html_e( 'De Kennemer Harmoniekapel voor ouderen “Oud Goud” werd op 28 mei 1980 in Driehuis opgericht, door senioren die samen actief wilden blijven musiceren.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph -->
@@ -95,7 +99,7 @@ $soli_og_videos = array(
 		<!-- wp:quote {"className":"is-style-soli-quote"} -->
 		<blockquote class="wp-block-quote is-style-soli-quote">
 			<!-- wp:paragraph -->
-			<p><?php esc_html_e( 'Een gezellige sfeer, maar we oefenen wel serieus!', 'soli-gutenberg-theme' ); ?></p>
+			<p><?php esc_html_e( 'Een gezellige sfeer, maar we oefenen wel serieus.', 'soli-gutenberg-theme' ); ?></p>
 			<!-- /wp:paragraph -->
 			<cite><?php esc_html_e( 'Kennemer Harmoniekapel Oud Goud', 'soli-gutenberg-theme' ); ?></cite>
 		</blockquote>
@@ -109,8 +113,8 @@ $soli_og_videos = array(
 		<div class="wp-block-group">
 			<!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group soli-reason">
-				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-				<h3 class="wp-block-heading" style="font-size:20px"><?php esc_html_e( 'Samen met leeftijdgenoten', 'soli-gutenberg-theme' ); ?></h3>
+				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+				<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Samen met leeftijdgenoten', 'soli-gutenberg-theme' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
 				<p class="has-small-font-size"><?php esc_html_e( 'U beoefent uw hobby met gelijkgestemden, in een ontspannen en muzikale omgeving.', 'soli-gutenberg-theme' ); ?></p>
@@ -120,8 +124,8 @@ $soli_og_videos = array(
 
 			<!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group soli-reason">
-				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-				<h3 class="wp-block-heading" style="font-size:20px"><?php esc_html_e( 'Je bent nooit te oud om te leren', 'soli-gutenberg-theme' ); ?></h3>
+				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+				<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Je bent nooit te oud om te leren', 'soli-gutenberg-theme' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
 				<p class="has-small-font-size"><?php esc_html_e( 'Oud Goud heeft (zeer) goede muzikanten, en daar steken we graag wat van op.', 'soli-gutenberg-theme' ); ?></p>
@@ -131,8 +135,8 @@ $soli_og_videos = array(
 
 			<!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group soli-reason">
-				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-				<h3 class="wp-block-heading" style="font-size:20px"><?php esc_html_e( 'Wisselend repertoire', 'soli-gutenberg-theme' ); ?></h3>
+				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+				<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Wisselend repertoire', 'soli-gutenberg-theme' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
 				<p class="has-small-font-size"><?php esc_html_e( 'Niet te vaak, maar wel regelmatig: zo blijft er altijd iets nieuws op de lessenaar.', 'soli-gutenberg-theme' ); ?></p>
@@ -142,8 +146,8 @@ $soli_og_videos = array(
 
 			<!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 			<div class="wp-block-group soli-reason">
-				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-				<h3 class="wp-block-heading" style="font-size:20px"><?php esc_html_e( 'Een gezamenlijke lunch', 'soli-gutenberg-theme' ); ?></h3>
+				<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+				<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Een gezamenlijke lunch', 'soli-gutenberg-theme' ); ?></h3>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"fontSize":"small"} -->
 				<p class="has-small-font-size"><?php esc_html_e( 'We repeteren op woensdag van 11.00 tot 14.00 uur en lunchen halverwege samen. Naast de muziek draait het om betrokkenheid bij elkaar en bij de vereniging.', 'soli-gutenberg-theme' ); ?></p>
@@ -166,7 +170,7 @@ $soli_og_videos = array(
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Oud Goud treedt regelmatig op: op festivals, in verzorgingshuizen, bij buurtverenigingen en natuurlijk bij de sfeervolle kerstconcerten.', 'soli-gutenberg-theme' ); ?></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Door het jaar heen treden we op bij bijzondere gelegenheden, zoals het Soli Voorjaarsconcert, het V.G.-concert en sfeervolle kerstoptredens.', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:list {"className":"soli-tag-list"} -->
@@ -176,6 +180,9 @@ $soli_og_videos = array(
 			<!-- /wp:list-item -->
 			<!-- wp:list-item -->
 			<li><?php esc_html_e( 'Voorjaarsconcert Soli', 'soli-gutenberg-theme' ); ?></li>
+			<!-- /wp:list-item -->
+			<!-- wp:list-item -->
+			<li><?php esc_html_e( 'V.G.-concert', 'soli-gutenberg-theme' ); ?></li>
 			<!-- /wp:list-item -->
 			<!-- wp:list-item -->
 			<li><?php esc_html_e( 'KBO Hillegom', 'soli-gutenberg-theme' ); ?></li>
@@ -188,6 +195,10 @@ $soli_og_videos = array(
 			<!-- /wp:list-item -->
 		</ul>
 		<!-- /wp:list -->
+
+		<!-- wp:paragraph {"fontSize":"small"} -->
+		<p class="has-small-font-size"><?php esc_html_e( 'Oud Goud speelt bij het opsteken van de corsowagens in Noordwijkerhout op 15 april 2026. Paul Martens, de dirigent, steekt zelf ook met leden van zijn orkest St. Cecilia Noordwijkerhout.', 'soli-gutenberg-theme' ); ?></p>
+		<!-- /wp:paragraph -->
 
 		<!-- wp:separator {"className":"soli-og-divider"} -->
 		<hr class="wp-block-separator has-alpha-channel-opacity soli-og-divider"/>
@@ -254,10 +265,14 @@ foreach ( $soli_og_repertoire as $soli_og_piece ) :
 			<p class="has-small-font-size"><?php
 			printf(
 				/* translators: %s: the instruments the orchestra is looking for, rendered in bold. */
-				esc_html__( 'Oud Goud kan altijd muzikanten gebruiken, vooral %s. Uw leeftijd doet er niet zoveel toe; wel dat u eens in de veertien dagen op woensdag kunt repeteren.', 'soli-gutenberg-theme' ),
-				'<strong>' . esc_html__( 'klarinettisten, hoboïsten, hoornisten, trompettisten en cornettisten', 'soli-gutenberg-theme' ) . '</strong>'
+				esc_html__( 'Nieuwe leden zijn van harte welkom! Speelt u een blaasinstrument of slagwerk en wilt u op een ontspannen manier muziek blijven maken? We zoeken vooral %s, maar iedereen die graag musiceert, kan zich aansluiten. Kom gerust eens langs bij een repetitie – u bent welkom.', 'soli-gutenberg-theme' ),
+				'<strong>' . esc_html__( 'hoornspelers, hoboïsten, bariton- en tenorsaxofonisten, trompettisten en slagwerkers', 'soli-gutenberg-theme' ) . '</strong>'
 			);
 			?></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><?php esc_html_e( 'Wilt u meer informatie of een keer komen luisteren? Neem contact met ons op via', 'soli-gutenberg-theme' ); ?> <a href="mailto:oudgoud@soli.nl">oudgoud@soli.nl</a></p>
 			<!-- /wp:paragraph -->
 
 			<!-- wp:soli/email-cta <?php echo wp_json_encode( $soli_og_join_cta ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_json_encode returns valid, escaped JSON for the block comment. ?> /-->
@@ -360,7 +375,7 @@ foreach ( $soli_og_repertoire as $soli_og_piece ) :
 
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
-					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Voorzitter', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'Contactcommissie', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
 					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value">Ben Molenaar<br><a href="mailto:oudgoud@soli.nl">oudgoud@soli.nl</a></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
