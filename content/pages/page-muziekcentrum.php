@@ -137,7 +137,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Op de meeste avonden wordt er gerepeteerd. Loop gerust binnen om de sfeer te proeven.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Bekijk de agenda →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Op de meeste avonden wordt er gerepeteerd. Loop gerust binnen om de sfeer te proeven.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/agenda/' ) ); ?>"><?php esc_html_e( 'Bekijk de agenda', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

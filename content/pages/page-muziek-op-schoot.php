@@ -72,7 +72,7 @@ use Soli\GutenbergTheme\Dino_Image;
 
 <?php
 			$soli_mos_cta = array(
-				'buttonText'  => __( 'Meld je aan →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Meld je aan', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Aanmelden Muziek op Schoot', 'soli-gutenberg-theme' ),
 				'to'          => 'muziekopschoot@soli.nl',
 				'subject'     => __( 'Aanmelding Muziek op Schoot', 'soli-gutenberg-theme' ),
@@ -99,7 +99,7 @@ use Soli\GutenbergTheme\Dino_Image;
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60)">
 	<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-	<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Wordt je kind wat groter? Dan is de blokfluitklas een leuke volgende stap.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/blokfluitklas/' ) ); ?>"><?php esc_html_e( 'Bekijk de blokfluitklas →', 'soli-gutenberg-theme' ); ?></a></p>
+	<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Wordt je kind wat groter? Dan is de blokfluitklas een leuke volgende stap.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/orkesten-en-groepen/blokfluitklas/' ) ); ?>"><?php esc_html_e( 'Bekijk de blokfluitklas', 'soli-gutenberg-theme' ); ?></a></p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

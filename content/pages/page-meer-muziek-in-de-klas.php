@@ -33,8 +33,8 @@ use Soli\GutenbergTheme\Dino_Image;
 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
 <!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 <div class="wp-block-group soli-reason">
-<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-<h3 class="wp-block-heading" style="font-size:20px">Instrumentenparades</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Instrumentenparades</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size">Muzikanten van Soli komen met hun instrumenten naar school. Zo horen en zien de kinderen van dichtbij hoe een trompet, klarinet of trommel klinkt.</p>
@@ -43,8 +43,8 @@ use Soli\GutenbergTheme\Dino_Image;
 <!-- /wp:group -->
 <!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 <div class="wp-block-group soli-reason">
-<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-<h3 class="wp-block-heading" style="font-size:20px">Blokfluitklassen</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Blokfluitklassen</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size">Een hele klas leert samen blokfluit spelen: een laagdrempelige eerste stap in het muziek maken.</p>
@@ -53,8 +53,8 @@ use Soli\GutenbergTheme\Dino_Image;
 <!-- /wp:group -->
 <!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 <div class="wp-block-group soli-reason">
-<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-<h3 class="wp-block-heading" style="font-size:20px">Uitvoeringen</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Uitvoeringen</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size">Wat de kinderen leren, laten ze ook horen. Samen met Soli geven ze een uitvoering voor ouders, opa's, oma's en de rest van de school.</p>
@@ -63,8 +63,8 @@ use Soli\GutenbergTheme\Dino_Image;
 <!-- /wp:group -->
 <!-- wp:group {"className":"soli-reason","layout":{"type":"default"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 <div class="wp-block-group soli-reason">
-<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"20px"}}} -->
-<h3 class="wp-block-heading" style="font-size:20px">Een heel jaar muziek</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+<h3 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)">Een heel jaar muziek</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size">Wil een school verder gaan dan een losse les? Dan stellen we samen een programma op dat het hele schooljaar loopt.</p>

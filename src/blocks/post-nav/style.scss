@@ -1,15 +1,14 @@
 /* soli/post-nav: previous/next post cards (mockup related navigation). */
 .wp-block-soli-post-nav.soli-post-nav {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: start;
 	gap: 1rem;
 
 	.soli-post-nav__card {
+		box-sizing: border-box;
 		display: flex;
 		flex-direction: column;
-		flex: 0 1 auto;
-		max-width: calc(50% - 0.5rem);
 		padding: 1.5rem;
 		background: var(--wp--preset--color--white, #fff);
 		border: 1px solid var(--wp--preset--color--line, #e6e2da);
@@ -20,9 +19,10 @@
 
 	/* Stack full width on narrow screens. */
 	@media (max-width: 599.98px) {
-		.soli-post-nav__card {
-			max-width: none;
-			flex-basis: 100%;
+		grid-template-columns: 1fr;
+
+		.soli-post-nav__card--empty {
+			display: none;
 		}
 	}
 
@@ -45,7 +45,7 @@
 
 	.soli-post-nav__label {
 		font-family: var(--wp--preset--font-family--sans, sans-serif);
-		font-size: 11.5px;
+		font-size: var(--wp--preset--font-size--x-small, 11.5px);
 		text-transform: uppercase;
 		letter-spacing: 0.18em;
 		color: var(--wp--preset--color--muted, #5a5a5e);
@@ -54,14 +54,14 @@
 	.soli-post-nav__title {
 		margin-top: 0.5rem;
 		font-family: var(--wp--preset--font-family--display, serif);
-		font-size: 19px;
+		font-size: var(--wp--preset--font-size--x-large, 19px);
 		line-height: 1.3;
-		color: var(--wp--preset--color--ink, #1a1a2e);
+		color: var(--wp--preset--color--ink, #2a1a33);
 	}
 
 	.soli-post-nav__date {
 		margin-top: 0.25rem;
-		font-size: 13px;
+		font-size: var(--wp--preset--font-size--small, 13px);
 		color: var(--wp--preset--color--muted, #5a5a5e);
 	}
 }

@@ -11,7 +11,7 @@
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60)">
 	<!-- wp:heading {"level":1,"fontSize":"huge","className":"soli-page-title"} -->
-	<h1 class="wp-block-heading has-huge-font-size soli-page-title">Gezocht!</h1>
+	<h1 class="wp-block-heading has-huge-font-size soli-page-title">Gezocht</h1>
 	<!-- /wp:heading -->
 
 	<!-- wp:paragraph {"className":"soli-page-lede"} -->

@@ -8,14 +8,14 @@
  */
 
 ?>
-<!-- wp:group {"tagName":"section","backgroundColor":"white","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}},"border":{"top":{"color":"var:preset|color|line","width":"1px","style":"solid"},"bottom":{"color":"var:preset|color|line","width":"1px","style":"solid"}}},"anchor":"lid-worden"} -->
-<section class="wp-block-group alignfull has-white-background-color has-background" id="lid-worden" style="border-top-color:var(--wp--preset--color--line);border-top-style:solid;border-top-width:1px;border-bottom-color:var(--wp--preset--color--line);border-bottom-style:solid;border-bottom-width:1px;padding-top:80px;padding-bottom:80px">
+<!-- wp:group {"tagName":"section","backgroundColor":"white","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}},"anchor":"lid-worden"} -->
+<section class="wp-block-group alignfull has-white-background-color has-background" id="lid-worden" style="padding-top:80px;padding-bottom:80px">
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:heading {"style":{"typography":{"fontSize":"clamp(32px, 3.4vw, 48px)","lineHeight":"1.05"}}} -->
-			<h2 class="wp-block-heading" style="font-size:clamp(32px, 3.4vw, 48px);line-height:1.05">Welkom bij Soli.</h2>
+			<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large","lineHeight":"1.05"}}} -->
+			<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large);line-height:1.05">Welkom bij Soli.</h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"className":"soli-lead"} -->
@@ -25,7 +25,7 @@
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Meld je aan →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Meld je aan', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 
 				<!-- wp:button {"className":"is-style-outline-maroon"} -->
@@ -38,16 +38,16 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:heading {"style":{"typography":{"fontSize":"clamp(32px, 3.4vw, 48px)","lineHeight":"1.05"}}} -->
-			<h2 class="wp-block-heading" style="font-size:clamp(32px, 3.4vw, 48px);line-height:1.05">Leer een instrument bespelen.</h2>
+			<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large","lineHeight":"1.05"}}} -->
+			<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large);line-height:1.05">Leer een instrument bespelen.</h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph {"className":"soli-lead"} -->
 			<p class="soli-lead">Soli houdt vast aan een goede kwaliteit HaFaBra-opleiding door professionele docenten tegen een redelijk tarief. Voor kinderen én volwassenen: blokfluit, saxofoon, klarinet, trompet, slagwerk en meer.</p>
 			<!-- /wp:paragraph -->
 
-			<!-- wp:list {"className":"soli-two-col-list","style":{"typography":{"fontSize":"15px"}}} -->
-			<ul style="font-size:15px" class="soli-two-col-list wp-block-list">
+			<!-- wp:list {"className":"soli-two-col-list","style":{"typography":{"fontSize":"var:preset|font-size|medium"}}} -->
+			<ul style="font-size:var(--wp--preset--font-size--medium)" class="soli-two-col-list wp-block-list">
 				<!-- wp:list-item --><li>Blokfluitklas</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Opstapklas</li><!-- /wp:list-item -->
 				<!-- wp:list-item --><li>Samenspelklas</li><!-- /wp:list-item -->
@@ -60,7 +60,7 @@
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"className":"is-style-outline-maroon"} -->
-				<div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Alle lessen en groepen →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/vereniging/muzieklessen/' ) ); ?>"><?php esc_html_e( 'Alle lessen en groepen', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

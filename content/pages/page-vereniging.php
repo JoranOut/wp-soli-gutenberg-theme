@@ -36,7 +36,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Waarom lid worden →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/word-lid/' ) ); ?>"><?php esc_html_e( 'Waarom lid worden', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 
 				<!-- wp:button {"className":"is-style-outline-maroon"} -->
@@ -70,7 +70,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 		<!-- wp:buttons -->
 		<div class="wp-block-buttons">
 			<!-- wp:button {"className":"is-style-outline-maroon"} -->
-			<div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Contact →', 'soli-gutenberg-theme' ); ?></a></div>
+			<div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Contact', 'soli-gutenberg-theme' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->

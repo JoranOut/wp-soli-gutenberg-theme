@@ -20,7 +20,7 @@
 		},
 		"cta": {
 			"type": "string",
-			"default": "Bekijk de flyer →"
+			"default": "Bekijk de flyer"
 		},
 		"url": {
 			"type": "string",
@@ -35,7 +35,7 @@
 		"attributes": {
 			"eyebrow": "Flyer",
 			"title": "Dubbelconcert Oudenbossche Harmonie en Soli Harmonie",
-			"cta": "Bekijk de flyer →"
+			"cta": "Bekijk de flyer"
 		}
 	},
 	"supports": {

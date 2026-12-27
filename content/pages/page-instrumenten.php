@@ -70,7 +70,7 @@
 
 <?php
 			$soli_instr_cta = array(
-				'buttonText'  => __( 'Meld een schade →', 'soli-gutenberg-theme' ),
+				'buttonText'  => __( 'Meld een schade', 'soli-gutenberg-theme' ),
 				'dialogTitle' => __( 'Schade melden', 'soli-gutenberg-theme' ),
 				'to'          => 'instrumenten@soli.nl',
 				'subject'     => __( 'Schademelding instrument', 'soli-gutenberg-theme' ),
@@ -93,7 +93,7 @@
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"}}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60)">
 	<!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-	<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Nog geen instrument? Bij het lidmaatschap kijken we samen welk instrument beschikbaar is.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/lidmaatschap/' ) ); ?>"><?php esc_html_e( 'Lees meer over lid worden →', 'soli-gutenberg-theme' ); ?></a></p>
+	<p class="has-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Nog geen instrument? Bij het lidmaatschap kijken we samen welk instrument beschikbaar is.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/lidmaatschap/' ) ); ?>"><?php esc_html_e( 'Lees meer over lid worden', 'soli-gutenberg-theme' ); ?></a></p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

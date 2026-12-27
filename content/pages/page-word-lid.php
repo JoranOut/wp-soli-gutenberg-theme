@@ -277,7 +277,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 				<!-- /wp:paragraph -->
 
 				<!-- wp:paragraph -->
-				<p><?php echo $soli_join_link( '/orkesten-en-groepen/vacatures/', 'Bekijk de vacatures →' ); ?></p>
+				<p><?php echo $soli_join_link( '/orkesten-en-groepen/vacatures/', 'Bekijk de vacatures' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -301,7 +301,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 				<!-- /wp:paragraph -->
 
 				<!-- wp:paragraph -->
-				<p><?php echo $soli_join_link( '/agenda/', 'Naar de agenda →' ); ?></p>
+				<p><?php echo $soli_join_link( '/agenda/', 'Naar de agenda' ); ?></p>
 				<!-- /wp:paragraph -->
 			</div>
 			<!-- /wp:group -->
@@ -312,7 +312,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 
 	<!-- wp:group {"align":"wide","className":"soli-join-actions","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}}} -->
 	<div class="wp-block-group alignwide soli-join-actions" style="margin-top:var(--wp--preset--spacing--50)">
-		<?php echo $soli_join_mail( 'Ik wil een keer meespelen →', 'Een keer meespelen bij Soli', 'Ik wil een keer meespelen', "Beste Marian,\n\nIk speel al en kom graag een keer meespelen bij Soli.\n\nNaam:\nInstrument:\nDiploma of niveau:\nOrkest dat me leuk lijkt:\n\nMet vriendelijke groet," ); ?>
+		<?php echo $soli_join_mail( 'Ik wil een keer meespelen', 'Een keer meespelen bij Soli', 'Ik wil een keer meespelen', "Beste Marian,\n\nIk speel al en kom graag een keer meespelen bij Soli.\n\nNaam:\nInstrument:\nDiploma of niveau:\nOrkest dat me leuk lijkt:\n\nMet vriendelijke groet," ); ?>
 
 		<!-- wp:paragraph {"className":"soli-join-skip","fontSize":"small"} -->
 		<p class="soli-join-skip has-small-font-size"><a href="#kosten">Eerst weten wat het kost ↓</a></p>
@@ -386,7 +386,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 
 	<!-- wp:group {"align":"wide","className":"soli-join-actions","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}}} -->
 	<div class="wp-block-group alignwide soli-join-actions" style="margin-top:var(--wp--preset--spacing--50)">
-		<?php echo $soli_join_mail( 'Meld je kind aan →', 'Mijn kind wil muziek maken', 'Aanmelding kind', "Beste Marian,\n\nMijn kind wil graag muziek maken bij Soli.\n\nNaam kind:\nLeeftijd:\nInstrument (of nog geen idee):\n\nMet vriendelijke groet," ); ?>
+		<?php echo $soli_join_mail( 'Meld je kind aan', 'Mijn kind wil muziek maken', 'Aanmelding kind', "Beste Marian,\n\nMijn kind wil graag muziek maken bij Soli.\n\nNaam kind:\nLeeftijd:\nInstrument (of nog geen idee):\n\nMet vriendelijke groet," ); ?>
 
 		<!-- wp:paragraph {"className":"soli-join-skip","fontSize":"small"} -->
 		<p class="soli-join-skip has-small-font-size"><a href="#muziekles">Hoe werkt muziekles en wat kost het? ↓</a></p>
@@ -465,7 +465,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 
 	<!-- wp:group {"align":"wide","className":"soli-join-actions","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}}} -->
 	<div class="wp-block-group alignwide soli-join-actions" style="margin-top:var(--wp--preset--spacing--50)">
-		<?php echo $soli_join_mail( 'Ik wil beginnen →', 'Een instrument leren bij Soli', 'Ik wil een instrument leren', "Beste Marian,\n\nIk wil graag een instrument leren spelen bij Soli.\n\nNaam:\nInstrument (of nog geen idee):\nErvaring:\n\nMet vriendelijke groet," ); ?>
+		<?php echo $soli_join_mail( 'Ik wil beginnen', 'Een instrument leren bij Soli', 'Ik wil een instrument leren', "Beste Marian,\n\nIk wil graag een instrument leren spelen bij Soli.\n\nNaam:\nInstrument (of nog geen idee):\nErvaring:\n\nMet vriendelijke groet," ); ?>
 
 		<!-- wp:paragraph {"className":"soli-join-skip","fontSize":"small"} -->
 		<p class="soli-join-skip has-small-font-size"><a href="#muziekles">Hoe werkt muziekles en wat kost het? ↓</a></p>
@@ -578,7 +578,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 	<!-- /wp:columns -->
 
 	<!-- wp:paragraph {"align":"wide","fontSize":"small","textColor":"muted","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"}}}} -->
-	<p class="alignwide has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--50)">Woon je in Velsen? Soli vraagt elk jaar subsidie aan bij de gemeente, waarmee je tot &euro; 150 lesgeld terugkrijgt. <?php echo $soli_join_link( '/vereniging/muzieklessen/', 'Meer over muzieklessen →' ); ?></p>
+	<p class="alignwide has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--50)">Woon je in Velsen? Soli vraagt elk jaar subsidie aan bij de gemeente, waarmee je tot &euro; 150 lesgeld terugkrijgt. <?php echo $soli_join_link( '/vereniging/muzieklessen/', 'Meer over muzieklessen' ); ?></p>
 	<!-- /wp:paragraph -->
 
 <?php echo $soli_join_scene_close; ?>
@@ -627,7 +627,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 	<!-- /wp:group -->
 
 	<!-- wp:paragraph {"align":"wide","fontSize":"small","textColor":"muted","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
-	<p class="alignwide has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)">Onderhoudsmiddelen, rieten en schade aan je instrument zijn voor eigen rekening. Betalen kan per maand of met automatische incasso. <?php echo $soli_join_link( '/vereniging/lidmaatschap/', 'Alles over het lidmaatschap →' ); ?></p>
+	<p class="alignwide has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)">Onderhoudsmiddelen, rieten en schade aan je instrument zijn voor eigen rekening. Betalen kan per maand of met automatische incasso. <?php echo $soli_join_link( '/vereniging/lidmaatschap/', 'Alles over het lidmaatschap' ); ?></p>
 	<!-- /wp:paragraph -->
 
 <?php echo $soli_join_scene_close; ?>
@@ -679,7 +679,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 				echo $soli_join_faq(
 					'Mag ik eerst komen kijken?',
 					$soli_join_p( 'Natuurlijk. Speel een avond mee, of kom luisteren bij een repetitie of een concert. Wil je twirlen? Dan zijn de eerste vier lessen bij het TwirlTeam gratis.' )
-					. $soli_join_p( $soli_join_link( '/agenda/', 'Bekijk de agenda →' ) )
+					. $soli_join_p( $soli_join_link( '/agenda/', 'Bekijk de agenda' ) )
 				);
 				echo $soli_join_faq(
 					'Geeft Soli zelf muziekles?',
@@ -689,7 +689,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 				echo $soli_join_faq(
 					'Moet ik een instrument kopen?',
 					$soli_join_p( 'Nee. Zolang er een op voorraad is, leen je bij Soli een instrument en je lesboeken. Onderhoudsmiddelen, rieten en eventuele schade betaal je zelf. Heb je al een instrument, dan neem je dat mee.' )
-					. $soli_join_p( $soli_join_link( '/vereniging/instrumenten/', 'Meer over instrumenten →' ) )
+					. $soli_join_p( $soli_join_link( '/vereniging/instrumenten/', 'Meer over instrumenten' ) )
 				);
 				echo $soli_join_faq(
 					'Welke instrumenten kan ik bij Soli spelen?',
@@ -719,7 +719,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 				echo $soli_join_faq(
 					'Waar repeteren jullie?',
 					$soli_join_p( 'In het Soli Muziekcentrum aan het Kerkpad 83 in Santpoort-Noord, pal naast station Driehuis.' )
-					. $soli_join_p( $soli_join_link( '/vereniging/muziekcentrum/', 'Route naar het Muziekcentrum →' ) )
+					. $soli_join_p( $soli_join_link( '/vereniging/muziekcentrum/', 'Route naar het Muziekcentrum' ) )
 				);
 				?>
 			</div>
@@ -750,7 +750,7 @@ $soli_join_link = static function ( string $path, string $label ): string {
 
 		<!-- wp:group {"layout":{"type":"flex","justifyContent":"center"}} -->
 		<div class="wp-block-group">
-			<?php echo $soli_join_mail( 'Ik kom een keer langs →', 'Kennismaken met Soli', 'Ik wil kennismaken met Soli', "Beste Marian,\n\nIk wil graag een keer langskomen bij Soli.\n\nNaam:\nLeeftijd:\nIk speel al / ik wil leren spelen:\nInstrument:\n\nMet vriendelijke groet," ); ?>
+			<?php echo $soli_join_mail( 'Ik kom een keer langs', 'Kennismaken met Soli', 'Ik wil kennismaken met Soli', "Beste Marian,\n\nIk wil graag een keer langskomen bij Soli.\n\nNaam:\nLeeftijd:\nIk speel al / ik wil leren spelen:\nInstrument:\n\nMet vriendelijke groet," ); ?>
 		</div>
 		<!-- /wp:group -->
 

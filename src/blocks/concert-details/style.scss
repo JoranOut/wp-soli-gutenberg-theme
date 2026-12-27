@@ -9,7 +9,7 @@
 	.soli-concert-details-table {
 		width: 100%;
 		border-collapse: collapse;
-		font-size: 15px;
+		font-size: var(--wp--preset--font-size--medium, 15px);
 	}
 
 	tr + tr {
@@ -20,7 +20,7 @@
 		width: 180px;
 		padding: 1rem 0.75rem 1rem 1.25rem;
 		font-family: var(--wp--preset--font-family--sans, sans-serif);
-		font-size: 11.5px;
+		font-size: var(--wp--preset--font-size--x-small, 11.5px);
 		font-weight: 600;
 		line-height: 1.4;
 		text-align: left;

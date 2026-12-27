@@ -46,7 +46,7 @@
 
 <?php
 	$soli_prb_cta = array(
-		'buttonText'  => __( 'Vraag een optreden aan →', 'soli-gutenberg-theme' ),
+		'buttonText'  => __( 'Vraag een optreden aan', 'soli-gutenberg-theme' ),
 		'dialogTitle' => __( 'Optreden aanvragen', 'soli-gutenberg-theme' ),
 		'to'          => 'secretariaat@soli.nl',
 		'subject'     => __( 'Aanvraag optreden Soli', 'soli-gutenberg-theme' ),

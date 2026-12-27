@@ -11,10 +11,8 @@
 
 ?>
 <!-- wp:soli/calendar-subscribe {"align":"wide"} -->
-<!-- wp:group {"tagName":"section","className":"soli-cal-subscribe__promo","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}},"border":{"radius":"24px"}},"backgroundColor":"maroon","textColor":"cream","layout":{"type":"constrained","contentSize":"100%"}} -->
-<section class="wp-block-group soli-cal-subscribe__promo has-cream-color has-maroon-background-color has-text-color has-background" style="border-radius:24px;padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:columns {"verticalAlignment":"center"} -->
-<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:paragraph {"className":"soli-eyebrow-gold"} -->
+<!-- wp:group {"tagName":"section","className":"soli-cal-subscribe__promo","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}},"border":{"radius":"var:custom|card-radius"}},"backgroundColor":"maroon","textColor":"cream","layout":{"type":"constrained","contentSize":"40rem","justifyContent":"left"}} -->
+<section class="wp-block-group soli-cal-subscribe__promo has-cream-color has-maroon-background-color has-text-color has-background" style="border-radius:var(--wp--custom--card-radius);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"className":"soli-eyebrow-gold"} -->
 <p class="soli-eyebrow-gold">Mis nooit meer een concert</p>
 <!-- /wp:paragraph -->
 
@@ -30,24 +28,6 @@
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-gold-cta"} -->
 <div class="wp-block-button is-style-gold-cta"><a class="wp-block-button__link wp-element-button" href="#agenda-abonneren">Zet in mijn agenda</a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:list {"className":"soli-cal-subscribe__benefits"} -->
-<ul class="wp-block-list soli-cal-subscribe__benefits"><!-- wp:list-item -->
-<li>Altijd de actuele datums en tijden</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Werkt met iPhone, Android, Google en Outlook</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>In drie stappen geregeld</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></section>
+<!-- /wp:buttons --></section>
 <!-- /wp:group -->
 <!-- /wp:soli/calendar-subscribe -->

@@ -233,7 +233,7 @@ final class Content_Manifest {
 			),
 			array(
 				'slug'     => 'vacatures',
-				'title'    => 'Gezocht!',
+				'title'    => 'Gezocht',
 				'parent'   => 'orkesten-en-groepen',
 				'template' => 'page-canvas',
 				'file'     => 'page-gezocht',
@@ -373,25 +373,28 @@ final class Content_Manifest {
 				'title'     => 'Harmonie orkest',
 				'rehearsal' => 'di · 19:30',
 				'image'     => 'groepen/concert.jpg',
+				'excerpt'   => 'Het harmonieorkest van Soli, onder leiding van Vincent van den Bijlaard: van klassiek en filmmuziek tot concourswerken.',
 			),
 			array(
 				'slug'      => 'klein-orkest',
 				'title'     => 'Klein Orkest',
 				'rehearsal' => 'do · 19:45',
 				'image'     => 'groepen/groepsfoto.jpg',
+				'excerpt'   => 'Populaire en lichte muziek met een kleinere bezetting, op concerten, feesten en braderieën.',
 			),
 			array(
 				'slug'      => 'bigband',
 				'title'     => 'Bigband',
 				'rehearsal' => 'wo (even weken) · 20:00',
 				'image'     => 'bigband.jpg',
-				'template'  => 'page-canvas',
+				'excerpt'   => 'Swing, film-, tv- en musicalmuziek onder leiding van Daniël Follmann, met vaste zangeres Suzanne van Dam.',
 			),
 			array(
 				'slug'      => 'slagwerkgroep',
 				'title'     => 'Slagwerkgroep',
 				'rehearsal' => 'ma · 20:00',
 				'image'     => 'groepsfoto.jpg',
+				'excerpt'   => 'Traditionele slagwerknummers, latingrooves en pop, op alles van snaredrum tot marimba.',
 			),
 			array(
 				'slug'      => 'oud-goud',
@@ -412,66 +415,77 @@ final class Content_Manifest {
 				'title'     => 'Marsorkest',
 				'rehearsal' => '1× per 4 weken · wo',
 				'image'     => 'groepen/marsorkest.jpg',
+				'excerpt'   => 'Loopt mee bij de Avondvierdaagse, Koningsdag en aubades, onder leiding van tambour-maître Saskia Haan.',
 			),
 			array(
 				'slug'      => 'kerstensembles',
 				'title'     => 'Kerstensembles',
 				'rehearsal' => 'rond de kerst',
 				'image'     => 'groepen/kerst.jpg',
+				'excerpt'   => 'Gelegenheidsorkesten die rond de kerst op kerstavond en bij kerstfeesten spelen.',
 			),
 			array(
 				'slug'      => 'pietenband',
 				'title'     => 'Pietenband',
 				'rehearsal' => 'rond Sinterklaas',
 				'image'     => 'groepen/groepsfoto.jpg',
+				'excerpt'   => 'Zo’n vijftien muzikanten die elk jaar sinterklaasoptochten en -feesten opluisteren.',
 			),
 			array(
 				'slug'      => 'blokfluitklas',
 				'title'     => 'Blokfluitklas',
 				'rehearsal' => 'do · 18:00',
 				'image'     => 'groepen/blokfluit.jpg',
+				'excerpt'   => 'Muziek maken op de blokfluit voor kinderen uit groep 4, 5 en 6.',
 			),
 			array(
 				'slug'      => 'slagwerkklas',
 				'title'     => 'Slagwerkklas',
 				'rehearsal' => 'ma-avond',
 				'image'     => 'groepen/slagwerkklas.jpg',
+				'excerpt'   => 'Slagwerkles in eigen huis, en één keer per week samenspelen op maandagavond.',
 			),
 			array(
 				'slug'      => 'opstapklas',
 				'title'     => 'Opstapklas',
 				'rehearsal' => 'start 2026/27',
 				'image'     => 'trumpet-kids.jpg',
+				'excerpt'   => 'Het eerste orkest voor kinderen vanaf een jaar of negen: muziekles en één keer per week samenspelen.',
 			),
 			array(
 				'slug'      => 'volwassenen-opstapklas',
 				'title'     => 'Volwassenen opstapklas',
 				'rehearsal' => 'do · 19:45',
 				'image'     => 'groepen/volwassenen.jpg',
+				'excerpt'   => 'Samenspelen voor volwassenen die net met een instrument beginnen, tot het A-diploma.',
 			),
 			array(
 				'slug'      => 'samenspelklas',
 				'title'     => 'Samenspelklas',
 				'rehearsal' => 'do · 18:45',
 				'image'     => 'trumpet-kids.jpg',
+				'excerpt'   => 'Het orkest na de opstapklas, voor leerlingen op weg naar hun HaFaBra A-diploma.',
 			),
 			array(
 				'slug'      => 'opleidingsorkest',
 				'title'     => 'Opleidingsorkest',
 				'rehearsal' => 'do · 18:30',
 				'image'     => 'groepen/groepsfoto.jpg',
+				'excerpt'   => 'Voor muzikanten met een A-diploma, jong en oud, onder leiding van Rodney Calis.',
 			),
 			array(
 				'slug'      => 'stil-orkest',
 				'title'     => 'Stil Orkest',
 				'rehearsal' => 'op aanvraag',
 				'image'     => 'groepen/stil-orkest.jpg',
+				'excerpt'   => 'Het ludieke Stil Orkest van Soli, sinds 2015 te boeken voor feesten en jubilea.',
 			),
 			array(
 				'slug'      => 'twirlteam',
 				'title'     => 'TwirlTeam',
 				'rehearsal' => 'wo · 18:30',
 				'image'     => 'group-bandstand.jpg',
+				'excerpt'   => 'Dancetwirl: dans en gymnastiek op muziek, met baton, pompoms en vlaggen.',
 			),
 		);
 	}
@@ -498,8 +512,8 @@ final class Content_Manifest {
 		$content  = self::pattern( 'hero-concert' );
 		$content .= self::pattern( 'home-welcome' );
 		$content .= self::pattern( 'home-agenda-teaser' );
-		$content .= '<!-- wp:group {"tagName":"section","align":"full","backgroundColor":"cream","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->';
-		$content .= '<section class="wp-block-group alignfull has-cream-background-color has-background" style="padding-top:80px;padding-bottom:80px">';
+		$content .= '<!-- wp:group {"tagName":"section","className":"soli-band-dark","align":"full","backgroundColor":"purple","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->';
+		$content .= '<section class="wp-block-group alignfull soli-band-dark has-purple-background-color has-background" style="padding-top:80px;padding-bottom:80px">';
 		$content .= '<!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->';
 		$content .= '<div class="wp-block-group alignwide">';
 		$content .= '<!-- wp:group {"layout":{"type":"constrained","contentSize":"720px","justifyContent":"left"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->';
@@ -508,7 +522,7 @@ final class Content_Manifest {
 		$content .= '<!-- wp:paragraph {"className":"soli-lead"} --><p class="soli-lead">Bij Soli vindt iedereen een plek, van je allereerste noten in de opleiding tot spelen in een van onze eindorkesten.</p><!-- /wp:paragraph -->';
 		$content .= '</div><!-- /wp:group -->';
 		$content .= '<!-- wp:buttons --><div class="wp-block-buttons">';
-		$content .= '<!-- wp:button {"className":"is-style-outline-maroon"} --><div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="/orkesten-en-groepen/">Alle orkesten en groepen →</a></div><!-- /wp:button -->';
+		$content .= '<!-- wp:button {"className":"is-style-outline-maroon"} --><div class="wp-block-button is-style-outline-maroon"><a class="wp-block-button__link wp-element-button" href="/orkesten-en-groepen/">Alle orkesten en groepen</a></div><!-- /wp:button -->';
 		$content .= '</div><!-- /wp:buttons -->';
 		$content .= '</div><!-- /wp:group -->';
 		$content .= '<!-- wp:soli/group-slider -->';

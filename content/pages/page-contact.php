@@ -70,7 +70,7 @@
 				<!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 				<div class="wp-block-group soli-fact">
 					<!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label"><?php esc_html_e( 'PR & boekingen', 'soli-gutenberg-theme' ); ?></p><!-- /wp:paragraph -->
-					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/vereniging/pr-en-boekingen/' ) ); ?>"><?php esc_html_e( 'PR en Boekingen →', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
+					<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="<?php echo esc_url( home_url( '/vereniging/pr-en-boekingen/' ) ); ?>"><?php esc_html_e( 'PR en Boekingen', 'soli-gutenberg-theme' ); ?></a></p><!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 			</div>
@@ -283,7 +283,7 @@
 			<!-- /wp:heading -->
 
 			<!-- wp:paragraph -->
-			<p><?php esc_html_e( 'Je vindt ons in het Soli Muziekcentrum, direct naast station Driehuis.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Adres en routebeschrijving →', 'soli-gutenberg-theme' ); ?></a></p>
+			<p><?php esc_html_e( 'Je vindt ons in het Soli Muziekcentrum, direct naast station Driehuis.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Adres en routebeschrijving', 'soli-gutenberg-theme' ); ?></a></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:column -->
@@ -302,7 +302,7 @@
 
 <?php
 	$soli_contact_cta = array(
-		'buttonText'  => __( 'Stel je vraag →', 'soli-gutenberg-theme' ),
+		'buttonText'  => __( 'Stel je vraag', 'soli-gutenberg-theme' ),
 		'dialogTitle' => __( 'Vraag aan het secretariaat', 'soli-gutenberg-theme' ),
 		'to'          => 'secretariaat@soli.nl',
 		'subject'     => __( 'Vraag via soli.nl', 'soli-gutenberg-theme' ),

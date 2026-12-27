@@ -86,7 +86,7 @@ use Soli\GutenbergTheme\Dino_Image;
 <!-- wp:group {"className":"soli-fact","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.15rem"}}} -->
 <div class="wp-block-group soli-fact">
 <!-- wp:paragraph {"className":"soli-fact-label"} --><p class="soli-fact-label">Lees ook</p><!-- /wp:paragraph -->
-<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="/vereniging/lidmaatschap/">Lidmaatschap →</a></p><!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"soli-fact-value"} --><p class="soli-fact-value"><a href="/vereniging/lidmaatschap/">Lidmaatschap</a></p><!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <?php echo Dino_Image::block( 'euphonium', '', 'soli-dino-peek' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup, escaped inside. ?>

@@ -10,8 +10,8 @@
 use Soli\GutenbergTheme\Placeholder_Image;
 
 ?>
-<!-- wp:group {"tagName":"section","backgroundColor":"white","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->
-<section class="wp-block-group alignfull has-white-background-color has-background" style="padding-top:80px;padding-bottom:80px">
+<!-- wp:group {"tagName":"section","backgroundColor":"silver","align":"full","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}}} -->
+<section class="wp-block-group alignfull has-silver-background-color has-background" style="padding-top:80px;padding-bottom:80px">
 	<!-- wp:columns {"align":"wide","verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"3rem"}}}} -->
 	<div class="wp-block-columns alignwide are-vertically-aligned-center">
 		<!-- wp:column {"verticalAlignment":"center"} -->
@@ -27,7 +27,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/steun/' ) ); ?>"><?php esc_html_e( 'Steun Soli →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/steun/' ) ); ?>"><?php esc_html_e( 'Steun Soli', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 
 				<!-- wp:button {"className":"is-style-outline-maroon"} -->

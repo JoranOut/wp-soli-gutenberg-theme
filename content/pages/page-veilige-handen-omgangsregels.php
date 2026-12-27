@@ -40,8 +40,8 @@
 
 <!-- wp:group {"tagName":"section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"},"blockGap":"var:preset|spacing|30"}}} -->
 <section class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)">
-<!-- wp:heading {"style":{"typography":{"fontSize":"32px"}}} -->
-<h2 class="wp-block-heading" style="font-size:32px">De omgangsregels</h2>
+<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|xx-large"}}} -->
+<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--xx-large)">De omgangsregels</h2>
 <!-- /wp:heading -->
 <!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"},"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide" style="margin-top:var(--wp--preset--spacing--40)">

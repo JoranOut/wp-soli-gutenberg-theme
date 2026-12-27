@@ -62,8 +62,8 @@ use Soli\GutenbergTheme\Dino_Image;
 		<p class="soli-eyebrow"><?php esc_html_e( 'Kies je instrument', 'soli-gutenberg-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:heading {"style":{"typography":{"fontSize":"26px"}}} -->
-		<h2 class="wp-block-heading" style="font-size:26px"><?php esc_html_e( 'Welke dino ben jij?', 'soli-gutenberg-theme' ); ?></h2>
+		<!-- wp:heading {"style":{"typography":{"fontSize":"var:preset|font-size|x-large"}}} -->
+		<h2 class="wp-block-heading" style="font-size:var(--wp--preset--font-size--x-large)"><?php esc_html_e( 'Welke dino ben jij?', 'soli-gutenberg-theme' ); ?></h2>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
@@ -130,7 +130,7 @@ use Soli\GutenbergTheme\Dino_Image;
 
 <?php
 	$soli_ml_cta = array(
-		'buttonText'  => __( 'Meld je aan voor muziekles →', 'soli-gutenberg-theme' ),
+		'buttonText'  => __( 'Meld je aan voor muziekles', 'soli-gutenberg-theme' ),
 		'dialogTitle' => __( 'Aanmelden muziekles', 'soli-gutenberg-theme' ),
 		'to'          => 'opleidingen@soli.nl',
 		'subject'     => __( 'Aanmelding muziekles', 'soli-gutenberg-theme' ),

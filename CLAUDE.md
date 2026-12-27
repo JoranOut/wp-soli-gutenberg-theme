@@ -61,6 +61,8 @@ overwrites edited content. Ordering is load-bearing: a parent page must be
 created before its children, and every group page before `home`, because the
 home slider bakes literal `pageId` values into `soli/group-card`.
 
+Group pages also get their excerpt from the manifest (`excerpt` per group): `init-pages` sets it when the page has none, so the overview cards and the home slider show a sentence about the group instead of an automatic excerpt of its first paragraph. It never replaces an excerpt someone wrote in the editor.
+
 **Overwriting.** Because a normal run never overwrites, a content file changed
 after its page exists (or the front page on a site set up earlier) needs an
 explicit overwrite. `Site_Initializer::changed_items()` runs the same pass as
@@ -174,6 +176,12 @@ copy of the news card design: featured image, date, title, excerpt in an
 its own, so the surrounding post-template or `soli/masonry` decides the columns. Used by
 `templates/home.html`, `templates/archive.html` and `patterns/home-news.php`.
 `templates/search.html` keeps its own variant (no featured image).
+
+The card has no "Lees meer" link: the title link's `::after` covers the whole card, so the card itself is the link and there is one tab stop per post.
+
+## Type scale
+
+Eight font-size presets in `theme.json` (12, 14, 16, 18, 22px, then three fluid sizes for h2, page titles and the front-page hero; see `DESIGN.md`). Use the preset variables in CSS (`var(--wp--preset--font-size--small)`) and in content (`"fontSize":"var:preset|font-size|x-large"`). A literal pixel size in a content file becomes a fluid clamp that WordPress computes itself, which is how the site ended up with 35 sizes before.
 
 ## Gotchas
 

@@ -29,7 +29,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 	<!-- /wp:image -->
 
 	<!-- wp:paragraph {"textColor":"muted","fontSize":"small","style":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}}} -->
-	<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Kom je langs in het Muziekcentrum? De eregalerij hangt er in het echt en is zeker de moeite waard.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Bezoek het Muziekcentrum →', 'soli-gutenberg-theme' ); ?></a></p>
+	<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:var(--wp--preset--spacing--40)"><?php esc_html_e( 'Kom je langs in het Muziekcentrum? De eregalerij hangt er in het echt en is zeker de moeite waard.', 'soli-gutenberg-theme' ); ?> <a href="<?php echo esc_url( home_url( '/vereniging/muziekcentrum/' ) ); ?>"><?php esc_html_e( 'Bezoek het Muziekcentrum', 'soli-gutenberg-theme' ); ?></a></p>
 	<!-- /wp:paragraph -->
 </section>
 <!-- /wp:group -->

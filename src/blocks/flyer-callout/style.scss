@@ -29,7 +29,7 @@
 	}
 
 	.soli-flyer-callout__eyebrow {
-		font-size: 11.5px;
+		font-size: var(--wp--preset--font-size--x-small, 11.5px);
 		letter-spacing: 0.18em;
 	}
 
@@ -37,14 +37,14 @@
 		display: block;
 		margin-top: 0.5rem;
 		font-family: var(--wp--preset--font-family--display, serif);
-		font-size: 20px;
+		font-size: var(--wp--preset--font-size--x-large, 20px);
 		line-height: 1.2;
-		color: var(--wp--preset--color--ink, #1a1a2e);
+		color: var(--wp--preset--color--ink, #2a1a33);
 	}
 
 	.soli-flyer-callout__cta {
 		margin-top: 0.75rem;
-		font-size: 12.5px;
+		font-size: var(--wp--preset--font-size--x-small, 12.5px);
 		letter-spacing: 0.14em;
 	}
 }

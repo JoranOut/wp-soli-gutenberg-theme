@@ -47,7 +47,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.soli.nl/wp-content/uploads/Aanmeldingsformulier-Vriend-van-Soli.docx"><?php esc_html_e( 'Word vriend van Soli →', 'soli-gutenberg-theme' ); ?></a></div>
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.soli.nl/wp-content/uploads/Aanmeldingsformulier-Vriend-van-Soli.docx"><?php esc_html_e( 'Word vriend van Soli', 'soli-gutenberg-theme' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->
@@ -75,7 +75,7 @@ use Soli\GutenbergTheme\Placeholder_Image;
 		<!-- /wp:paragraph -->
 
 		<!-- wp:paragraph {"fontSize":"small"} -->
-		<p class="has-small-font-size"><?php esc_html_e( 'Steun Soli via de Vriendenloterij en maak zelf kans op mooie geldprijzen.', 'soli-gutenberg-theme' ); ?> <a href="https://www.vriendenloterij.nl/goede-doelen/clubs-verenigingen" rel="noopener"><?php esc_html_e( 'Meer over de VriendenLoterij →', 'soli-gutenberg-theme' ); ?></a></p>
+		<p class="has-small-font-size"><?php esc_html_e( 'Steun Soli via de Vriendenloterij en maak zelf kans op mooie geldprijzen.', 'soli-gutenberg-theme' ); ?> <a href="https://www.vriendenloterij.nl/goede-doelen/clubs-verenigingen" rel="noopener"><?php esc_html_e( 'Meer over de VriendenLoterij', 'soli-gutenberg-theme' ); ?></a></p>
 		<!-- /wp:paragraph -->
 	</div>
 	<!-- /wp:group -->

@@ -1,11 +1,14 @@
 ---
 name: Soli Gutenberg Theme
-description: Concert-programme design system for soli.nl, with a maroon and gold heritage club identity on warm paper, tokenized in theme.json v3.
+description: Concert-programme design system for soli.nl, with a maroon and purple heritage club identity on paper and coloured bands, tokenized in theme.json v3.
 colors:
   maroon: "#7a1f2b"
   maroon-dark: "#5a1620"
   gold: "#c9a24a"
-  ink: "#1a1a2e"
+  purple: "#482365"
+  silver: "#b9b4bd"
+  lilac: "#f2eef4"
+  ink: "#2a1a33"
   muted: "#5a5a5e"
   cream: "#faf6ee"
   paper: "#f5efe6"
@@ -13,9 +16,15 @@ colors:
   line: "#e6e2da"
   white: "#ffffff"
 typography:
+  display-hero:
+    fontFamily: "\"Playfair Display\", Georgia, serif"
+    fontSize: "clamp(56px, 9vw, 112px)"
+    fontWeight: 700
+    lineHeight: 0.95
+    letterSpacing: "-0.025em"
   display:
     fontFamily: "\"Playfair Display\", Georgia, serif"
-    fontSize: "clamp(56px, 8vw, 120px)"
+    fontSize: "clamp(40px, 6vw, 72px)"
     fontWeight: 700
     lineHeight: 0.95
     letterSpacing: "-0.025em"
@@ -31,7 +40,7 @@ typography:
     lineHeight: 0.98
   headline:
     fontFamily: "\"Playfair Display\", Georgia, serif"
-    fontSize: "clamp(30px, 3.6vw, 46px)"
+    fontSize: "clamp(28px, 3.2vw, 40px)"
     fontWeight: 700
     lineHeight: 1.08
     letterSpacing: "-0.01em"
@@ -43,7 +52,7 @@ typography:
     fontStyle: italic
   title:
     fontFamily: "\"Playfair Display\", Georgia, serif"
-    fontSize: "26px"
+    fontSize: "22px"
     fontWeight: 700
     lineHeight: 1.15
     letterSpacing: "-0.01em"
@@ -54,7 +63,7 @@ typography:
     lineHeight: 1.2
   title-small:
     fontFamily: "\"Playfair Display\", Georgia, serif"
-    fontSize: "20px"
+    fontSize: "18px"
     fontWeight: 400
     lineHeight: 1.25
   lead:
@@ -74,7 +83,7 @@ typography:
     lineHeight: 1.55
   meta:
     fontFamily: "\"Source Serif 4\", Georgia, serif"
-    fontSize: "15px"
+    fontSize: "16px"
     fontWeight: 400
     lineHeight: 1.45
   small:
@@ -84,7 +93,7 @@ typography:
     lineHeight: 1.5
   compact:
     fontFamily: "\"Inter\", system-ui, -apple-system, sans-serif"
-    fontSize: "13px"
+    fontSize: "14px"
     fontWeight: 600
     lineHeight: 1.4
   label:
@@ -142,45 +151,53 @@ components:
 
 **Creative North Star: "Het Gedrukte Programmaboekje" (The Printed Concert Programme)**
 
-The site reads like the printed programme handed out at a Soli concert: warm paper surfaces, a Didone display face for the works on the bill, small uppercase sans labels for the practical facts (Dag / Aanvang / Locatie / Dirigent), and one deep uniform-maroon ink throughout. The palette is derived from the association's uniforms in the photography (maroon and gold on cream), and every surface behaves like print: sections sit flush against each other separated by 1px hairlines, not gaps or shadows. Depth is reserved for interaction (cards lift on hover) and for a handful of physically grounded objects (the ticket strip, the framed featured image).
+The site reads like the printed programme handed out at a Soli concert: warm paper surfaces, a Didone display face for the works on the bill, small uppercase sans labels for the practical facts (Dag / Aanvang / Locatie / Dirigent), and one deep uniform-maroon ink throughout. The palette is derived from the association's uniforms and its logo (maroon, logo purple, silver), and every surface behaves like print: sections sit flush against each other, separated by a change of colour or a 1px hairline, never by gaps or shadows. Depth is reserved for interaction (cards lift on hover) and for a handful of physically grounded objects (the ticket strip, the framed featured image).
 
 The system is tokenized in `theme.json` v3 first; `assets/css/soli.css` carries only the signatures theme.json cannot express (panel header bars, fact rows, index lists, icon masks, the themed table). Responsiveness is container-query based: `.wp-site-blocks` is the `soli` inline-size container and all width rules query it, never the viewport. Motion is modest and always honors `prefers-reduced-motion`.
 
 Copy voice is a durable decision: Dutch, warm first-person-plural club voice ("we helpen je graag verder"), concrete facts (names, rehearsal times, prices, IBANs) over marketing abstraction; en dashes and full sentences; no exclamation-mark inflation.
 
 **Key Characteristics:**
-- One ink: maroon does headings-on-bars, links, buttons, kickers; gold is a thin accent, never a text color on light ground.
-- Print rhythm: flush sections, hairline dividers, paper/sand tonal bands instead of shadows.
+- One ink: maroon does headings-on-bars, links, buttons, kickers; gold is a thin drawn accent, never a text color.
+- Print rhythm: flush sections; on the front page every section has its own colour band, on content pages hairlines and paper/sand bands separate them.
 - Signature asymmetric corner (10px 10px 3px 10px) on cards and imagery.
 - Uppercase Inter micro-labels with wide tracking carry all metadata; Playfair Display carries all headings; Source Serif 4 carries all prose.
 - Maroon/ink-tinted photography: photos never sit raw on the page.
 
 ## Colors
 
-A two-hue heritage palette (uniform maroon and brass gold) on a warm paper neutral ramp, with a near-black blue-tinted ink for text.
+A heritage palette of uniform maroon and logo purple, with silver and lilac as supporting grounds, a warm paper neutral ramp, and a plum-black ink for text. Brass gold survives only as drawn accents.
 
 ### Primary
 - **Uniform Maroon** (#7a1f2b): the working ink of the whole system. Panel header bars, buttons, links, uppercase kickers and dates, table header text, page titles on light sections, cover-hero backgrounds.
 - **Maroon Dark** (#5a1620): hover/pressed state of everything maroon; the deep end of the `maroon-fade` gradient (135deg, maroon → maroon-dark) used on maroon hero bands.
 
 ### Secondary
-- **Brass Gold** (#c9a24a): accent only. Short rules (the 44×3px dash under `.soli-page-title`, the 36×2px byline dash), glyph accents (the oversized quotation mark opening pull-quotes, the music-note glyph in reason rows and before the setlist label), the italic second line of hero titles, and the gold eyebrow on dark heroes.
+- **Brass Gold** (#c9a24a): accent only. Short rules (the 44×3px dash under `.soli-page-title`, the 36×2px byline dash), glyph accents (the oversized quotation mark opening pull-quotes, the music-note glyph in reason rows and before the setlist label), and the dashed border of the placeholder image. Gold is never text: what used to be gold text on dark grounds (eyebrows, back links, kickers) is silver, and italic display words on dark are cream.
+- **Logo Purple** (#482365): the purple of the Soli logo. Ground of the groups band on the front page (`soli-band-dark`).
+- **Silver** (#b9b4bd): eyebrows, back links and kickers on dark grounds; footer column headings; ground of the Steun Soli band on the front page.
+- **Lilac** (#f2eef4): the news band on the front page; a cool alternative to paper.
 
 ### Neutral
-- **Ink** (#1a1a2e): all headings and body text; the base under tinted hero photography; dark placeholder embeds; the footer and the mid-page ink callout card (`.soli-card-ink`) that closes info pages: a tinted club photo under an ink scrim (the Mijn Soli spotlight treatment), cream text, gold eyebrow, gold action button. Also the `ink-overlay` gradient (rgba scrim 0.15 → 0.65) over cover photos.
+- **Ink** (#2a1a33, plum-black): all headings and body text; the base under tinted hero photography; dark placeholder embeds; the footer and the mid-page ink callout card (`.soli-card-ink`) that closes info pages: a tinted club photo under an ink scrim (the Mijn Soli spotlight treatment), cream text, silver eyebrow, cream action button with maroon text (the `gold-cta` button style, labelled *Light CTA*; the slug is kept so existing content stays valid). Also the `ink-overlay` gradient (rgba scrim 0.15 → 0.65) over cover photos.
 - **Muted** (#5a5a5e): fact labels, captions, breadcrumbs, secondary metadata.
-- **Cream** (#faf6ee): the site canvas on the front page and the header; button text on maroon.
+- **Cream** (#faf6ee): button text on maroon; filled buttons, slider chips and text on dark bands.
 - **Paper** (#f5efe6): callout cards, table header rows, pill backgrounds, program notes; the "one shade warmer" surface.
 - **Sand** (#e8dcc6): the deepest tonal band (aankondiging poster head), pill borders, dashed ticket dividers.
 - **Line** (#e6e2da): every hairline (section seams, list-row dividers, card borders, table rules, the 1px ring on framed images).
 - **White** (#ffffff): the reading canvas of all content pages (`body:not(.home)`), card and panel surfaces.
 
+### Status
+- **Success Green** (#1e5b22, 8.16:1 on white): the text of a completed action only, such as "Gekopieerd" in the calendar-subscribe dialog. Not a palette token and never decoration; it lives in the plugin that shows the state.
+
 ### Named Rules
-**The One Ink Rule.** Maroon is the only color that speaks; it carries every interactive and every emphatic element. Nothing else in the palette is allowed to become a second voice.
+**The One Ink Rule.** Maroon is the only color that speaks on light grounds; it carries every interactive and every emphatic element there, including the keyword-linker string underline. On maroon and purple bands the same role passes to cream. Purple, silver and lilac are grounds, never a second voice.
 
-**The Gold-Is-Not-Text Rule.** On light surfaces (white/cream/paper/sand) gold appears only as drawn objects (rules, dashes, glyphs, borders), never as running text or links (gold on cream measures 2.23:1). Gold text is legal only on ink or maroon grounds (the dark-hero eyebrow, the hero title's italic line, `.soli-program-link` on the ink hero card).
+**The Gold-Is-Not-Text Rule.** Gold appears only as drawn objects (rules, dashes, glyphs, borders), never as running text or links, on any ground (gold on cream measures 2.23:1, and gold text on dark reads as decoration). On dark grounds, small text is silver and emphasis is cream. The class `.soli-eyebrow-gold` keeps its name for existing content but renders silver.
 
-**The Tinted Photograph Rule.** Photography never sits raw: heroes composite the photo at 0.7 opacity over an ink base with a gradient scrim on top; group-page heroes use a maroon cover; the spotlight card dims to 0.4 over ink. The maroon/gold identity must survive on top of any photo.
+**The Front-Page Band Rule.** The front page runs hero (photo under a plum scrim) → Welkom (white) → Agenda (maroon) → Orkesten en groepen (purple) → Nieuws (lilac) → Steun Soli (silver) → footer (plum ink), with a white header on top. No two neighbouring sections share a ground, so no hairline is needed between them. Dark bands carry the class `soli-band-dark`: cream text and outline buttons, filled buttons cream with maroon text, cream slider chips.
+
+**The Tinted Photograph Rule.** Photography never sits raw: heroes composite the photo at 0.7 opacity over an ink base with a gradient scrim on top; group-page heroes use a maroon cover; the spotlight card dims to 0.4 over ink. The maroon identity must survive on top of any photo.
 
 ## Typography
 
@@ -191,16 +208,16 @@ A two-hue heritage palette (uniform maroon and brass gold) on a warm paper neutr
 **Character:** A concert-poster pairing: high-contrast Didone display for the bill, a readable text serif for the story, and a quiet grotesque strictly for uppercase micro-labels and buttons. Italic Playfair is the expressive register (hero second lines, pull-quotes, setlists).
 
 ### Hierarchy
-Fluid sizes come from the theme.json preset scale (`x-small` 12px, `small` 14px, `medium` 16px, `large` 18px, `x-large` 26px, `xx-large` clamp(30px, 3.6vw, 46px), `huge` clamp(56px, 8vw, 120px)).
+Every size comes from the eight-step theme.json preset scale: `x-small` 12px, `small` 14px, `medium` 16px, `large` 18px, `x-large` 22px, `xx-large` clamp(28px, 3.2vw, 40px), `huge` clamp(40px, 6vw, 72px) (page titles), `display` clamp(56px, 9vw, 112px) (front-page hero only). CSS uses `var(--wp--preset--font-size--…)` and content uses `var:preset|font-size|…`; a literal pixel size in content gets turned into a fluid clamp by WordPress and drifts off the scale. Before this scale the site used 35 distinct sizes.
 
-- **Display / h1** (700, clamp(56px, 8vw, 120px), lh 0.95, ls −0.025em): heroes and page titles. Post titles use a narrower clamp(36px, 4.4vw, 64px); poster announcements clamp(44px, 7vw, 92px) capped at 16ch. An `<em>` inside a display title renders italic gold (hero) or italic maroon on its own line (poster).
-- **Headline / h2** (700, clamp(30px, 3.6vw, 46px), lh 1.08): section headings. Inside panels, headings drop to ~22px and weight 400.
-- **Title / h3** (700, 26px, lh 1.15): card and subsection titles; aside-card titles run 20px.
+- **Display / h1** (700, `huge`, lh 0.95, ls −0.025em): page titles; the front-page hero alone uses `display`. Post titles use a narrower clamp(36px, 4.4vw, 64px); poster announcements clamp(44px, 7vw, 92px) capped at 16ch. An `<em>` inside a display title renders italic cream (on dark) or italic maroon on its own line (poster).
+- **Headline / h2** (700, `xx-large`, lh 1.08): section headings. Inside panels, headings drop to `x-large` and weight 400.
+- **Title / h3** (700, `x-large` 22px, lh 1.15): card and subsection titles.
 - **Body** (400, 16px Source Serif 4, lh 1.55): all prose. Leads (`.soli-lead`) run 18px/1.625; page-opening ledes (`.soli-page-lede`) run 18px/500 in maroon-dark at max 60ch in soft ink (#3a3a3e) at max 44ch; article prose caps at 60ch; heroes' ledes at 52ch.
-- **Label** (600, 12–13px Inter, uppercase): three tracked registers from theme.json custom tokens (eyebrow 0.28em, label 0.16em, button 0.08em). Eyebrows are maroon on light, gold (weight 400) on dark. Fact labels drop to 500/12px.
+- **Label** (600, 12px Inter, uppercase): three tracked registers from theme.json custom tokens (eyebrow 0.28em, label 0.16em, button 0.08em). Eyebrows are maroon on light, silver (weight 400) on dark. Fact labels drop to 500. Small Inter text that is not a label (nav, chips, notes) is 14px.
 
 ### Named Rules
-**The Eyebrow Rhythm Rule.** Sections open eyebrow → heading → lead with a tight 12px gap eyebrow-to-heading and a roomier 20px heading-to-lead. The eyebrow is part of this world's native grammar (inherited from the mockup), always uppercase Inter in maroon or gold, never a chip, never a box.
+**The Eyebrow Rhythm Rule.** Sections open eyebrow → heading → lead with a tight 12px gap eyebrow-to-heading and a roomier 20px heading-to-lead. The eyebrow is part of this world's native grammar (inherited from the mockup), always uppercase Inter in maroon or silver, never a chip, never a box.
 
 **The Three Registers Rule.** Playfair only for headings and expressive italics; Source Serif 4 only for prose; Inter only for uppercase labels, navigation, and buttons. Inter never sets running text.
 
@@ -217,7 +234,7 @@ Fluid sizes come from the theme.json preset scale (`x-small` 12px, `small` 14px,
 
 ## Elevation & Depth
 
-Flat at rest. Depth is conveyed tonally (white cards on cream, paper bands on white, sand for the deepest band) and with hairlines; box-shadows exist only as hover responses or to ground a few "physical objects" (ticket, framed photo, quick-links bar). No borders-plus-heavy-shadow stacking; shadows are always ink-tinted rgba(26, 26, 46, …), never gray or black.
+Flat at rest. Depth is conveyed tonally (white cards on cream, paper bands on white, sand for the deepest band) and with hairlines; box-shadows exist only as hover responses or to ground a few "physical objects" (ticket, framed photo, quick-links bar). No borders-plus-heavy-shadow stacking; shadows are always ink-tinted rgba(42, 26, 51, …), never gray or black.
 
 ### Shadow Vocabulary
 - **Card lift** (`box-shadow: 0 16px 34px rgba(26,26,46,0.13)`, token `--wp--custom--shadow--card`): appears on `.is-style-soli-card:hover` together with translateY(−2px); also the resting shadow of the ticket strip and the hover state of the cross-link card.
@@ -240,11 +257,13 @@ Flat at rest. Depth is conveyed tonally (white cards on cream, paper bands on wh
 ## Components
 
 ### Buttons
-- **Shape:** full pill (999px), uppercase Inter 13px/600, tracked 0.08em, padding 12px 22px.
+- **Shape:** full pill (999px), uppercase Inter 12px/600 (`x-small`), tracked 0.08em, padding 12px 22px. Labels carry no arrow glyph; the pill already says "button".
 - **Primary:** maroon fill, cream text; hover maroon-dark. All button color changes transition 0.18s ease.
 - **Outline (`is-style-outline-maroon`):** transparent with maroon text/border at rest; hover and focus-visible fill maroon with cream text.
 - **Load-more (`.soli-more-button`):** primary pill plus a border-drawn chevron that nudges on hover and bounces while loading (suppressed under reduced motion).
-- **Email CTA (`soli/email-cta`):** the standard contact/booking action: a button that opens a dialog with a prefilled mail (to/subject/body), used in "Boeken & contact" panels instead of bare mailto links.
+- **On dark bands (`soli-band-dark`):** filled buttons turn cream with maroon text; outline buttons are cream text and border.
+- **Tap targets:** every link that acts as a button (email CTA, video caption link, map directions, next-concert button, Leaflet zoom) is at least 44px high.
+- **Email CTA (`soli/email-cta`):** the standard contact/booking action, styled like the other pills: a button that opens a dialog with a prefilled mail (to/subject/body), used in "Boeken & contact" panels instead of bare mailto links.
 
 ### Chips / Pills
 - **`.soli-pill`:** paper background, 1px sand border, maroon uppercase 12px label, tracked 0.16em; rehearsal times and dates on cards.
@@ -268,26 +287,27 @@ Print-style data tables: collapsed 1px line borders throughout, paper header row
 - **`.soli-details`:** white card with line border and the asymmetric corner; summary is 14px Inter 600 ink at 1rem 1.5rem.
 
 ### Navigation
-- Cream sticky header; site title in Playfair 600/20px maroon; nav links Inter 14px/500. The "Word lid" primary button rides the header on desktop and swaps to a nav link inside the overlay under 600px. Breadcrumbs are muted uppercase 12.5px tracked 0.18em with line-colored separators.
+- White sticky header; site title in Playfair 600/`x-large` maroon; nav links Inter 14px/500. The "Word lid" primary button rides the header on desktop and swaps to a nav link inside the overlay under 600px. Breadcrumbs are muted uppercase 12px tracked 0.18em with line-colored separators, and never get the keyword-linker underline.
 
 ### Signature: the hero concert-programme card
-The front-page hero pairs the watermark display title (ink watermark + gold italic line over tinted photography) with a white programme card listing the next concert as a printed programme: maroon uppercase programme eyebrow, 92px-min uppercase muted labels (Dag/Aanvang/Locatie/Dirigent), and a gold underlined uppercase link, legal there because the card border sits on the ink hero. Group heroes reuse the grammar: maroon cover, gold uppercase back-breadcrumb, white title, measure-capped lede.
+The front-page hero pairs the display title (cream, with a cream italic last word, over photography under a plum scrim) with a cream card for the next concert (`soli/next-concert`): uppercase eyebrow, Playfair title, a one-line serif lead and a maroon pill to the agenda. Group heroes reuse the grammar: maroon-to-plum ground, silver uppercase back-breadcrumb, cream title with an italic last line, measure-capped lede.
 
 ## Do's and Don'ts
 
 ### Do:
 - **Do** open sections with the eyebrow rhythm: uppercase tracked eyebrow, 12px gap, Playfair heading, 20px gap, 18px/44ch lead.
-- **Do** separate sections with hairlines (1px #e6e2da) and tonal bands (white → cream → paper → sand); reach for the spacing presets (20–70), not ad-hoc margins.
+- **Do** separate sections by colour: on the front page follow the band order in the Front-Page Band Rule; on content pages use hairlines (1px #e6e2da) and tonal bands (white → cream → paper → sand). Reach for the spacing presets (20–70), not ad-hoc margins.
 - **Do** give every card the asymmetric corner (10px 10px 3px 10px) and a 1px line border, resting flat.
-- **Do** tint every hero photograph (0.7 opacity over ink + scrim, or a maroon cover) before setting type on it.
+- **Do** tint every hero photograph (a plum scrim, or a maroon cover) before setting type on it.
 - **Do** end every page with one paper callout card and use `soli/email-cta` for any contact or booking action.
-- **Do** write copy in the club's voice: Dutch, first-person plural, concrete facts (names, times, prices, IBANs), en dashes, no exclamation marks.
+- **Do** write copy in the club's voice: Dutch, first-person plural, concrete facts (names, times, prices, IBANs), en dashes, no exclamation marks (children's pages included), no emoji.
 - **Do** use the masked-SVG icon set in currentColor for glyphs; the gold music note marks "reason" rows.
 - **Do** honor `prefers-reduced-motion` for every animation and keep transitions in the 0.15–0.22s ease band.
 
 ### Don't:
-- **Don't** set gold text or links on light surfaces (white/cream/paper/sand); the contrast is 2.23:1. Gold on light is only ever a drawn rule, border, or glyph; use maroon for text.
-- **Don't** introduce colors outside the ten-token palette; all shadows tint from ink rgba(26,26,46,…). (The `#2a2a2e` hardcoded in two block stylesheets is a defect, not a token.)
+- **Don't** set gold text or links anywhere; gold is only ever a drawn rule, border, or glyph. Use maroon for text on light grounds and silver or cream on dark.
+- **Don't** introduce colors outside the thirteen-token palette; all shadows tint from ink rgba(42,26,51,…).
+- **Don't** set a font size outside the eight presets.
 - **Don't** use viewport media queries for layout; query the `soli` container.
 - **Don't** put resting drop shadows on cards or stack heavy shadows on hairline borders; shadow is hover or physicality only.
 - **Don't** let Inter set running text or let Playfair set body copy; the three registers don't trade jobs.
