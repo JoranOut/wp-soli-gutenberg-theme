@@ -64,9 +64,11 @@ test.describe( 'Word lid page', () => {
 		await expect(
 			page.locator( '#aanmelden .soli-join-step' )
 		).toHaveCount( 3 );
-		await expect(
-			page.locator( '#vragen details' ).first()
-		).toHaveAttribute( 'open', '' );
+		// The questions themselves come from wp-soli-faq-plugin, which the
+		// tests environment does not load.
+		await expect( page.locator( '#vragen h2' ) ).toContainText(
+			'Wat mensen ons vaak vragen'
+		);
 	} );
 
 	test( 'the header button leads here', async ( { page } ) => {

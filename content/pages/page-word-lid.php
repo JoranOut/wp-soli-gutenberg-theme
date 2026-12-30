@@ -125,17 +125,6 @@ $soli_join_step = static function ( string $number, string $title, string $text 
 		. '</div><!-- /wp:group -->';
 };
 
-$soli_join_faq = static function ( string $question, string $answer, bool $open = false ): string {
-	return '<!-- wp:details' . ( $open ? ' {"showContent":true}' : '' ) . ' -->'
-		. '<details class="wp-block-details"' . ( $open ? ' open' : '' ) . '><summary>' . $question . '</summary>'
-		. $answer
-		. '</details><!-- /wp:details -->';
-};
-
-$soli_join_p = static function ( string $html ): string {
-	return '<!-- wp:paragraph --><p>' . $html . '</p><!-- /wp:paragraph -->';
-};
-
 $soli_join_link = static function ( string $path, string $label ): string {
 	return '<a href="' . esc_url( home_url( $path ) ) . '">' . $label . '</a>';
 };
@@ -668,60 +657,9 @@ $soli_join_link = static function ( string $path, string $label ): string {
 
 		<!-- wp:column {"width":"64%"} -->
 		<div class="wp-block-column" style="flex-basis:64%">
-			<!-- wp:group {"className":"soli-details soli-join-faq","layout":{"type":"default"},"style":{"spacing":{"blockGap":"0.75rem"}}} -->
+			<!-- wp:group {"className":"soli-details soli-join-faq","layout":{"type":"default"}} -->
 			<div class="wp-block-group soli-details soli-join-faq">
-				<?php
-				echo $soli_join_faq(
-					'Moet ik al een instrument kunnen spelen?',
-					$soli_join_p( 'Nee, dat hoeft niet. Kinderen vanaf 9 jaar en volwassenen beginnen bij de eerste noot: je krijgt les en speelt vanaf het begin mee in een opstapklas. Speel je al, dan zoeken we samen een orkest dat bij je niveau past.' ),
-					true
-				);
-				echo $soli_join_faq(
-					'Mag ik eerst komen kijken?',
-					$soli_join_p( 'Natuurlijk. Speel een avond mee, of kom luisteren bij een repetitie of een concert. Wil je twirlen? Dan zijn de eerste vier lessen bij het TwirlTeam gratis.' )
-					. $soli_join_p( $soli_join_link( '/agenda/', 'Bekijk de agenda' ) )
-				);
-				echo $soli_join_faq(
-					'Geeft Soli zelf muziekles?',
-					$soli_join_p( 'Nee, de les krijg je van een docent. Die bepaalt ook het tarief: meestal is het een half uur per week, voor zo&rsquo;n &euro; 50 per uur. Je betaalt de docent zelf.' )
-					. $soli_join_p( 'Soli verbindt je met een docent, en de lessen zijn gewoon in ons muziekcentrum. Je theorielessen en examens betaalt Soli.' )
-				);
-				echo $soli_join_faq(
-					'Moet ik een instrument kopen?',
-					$soli_join_p( 'Nee. Zolang er een op voorraad is, leen je bij Soli een instrument en je lesboeken. Onderhoudsmiddelen, rieten en eventuele schade betaal je zelf. Heb je al een instrument, dan neem je dat mee.' )
-					. $soli_join_p( $soli_join_link( '/vereniging/instrumenten/', 'Meer over instrumenten' ) )
-				);
-				echo $soli_join_faq(
-					'Welke instrumenten kan ik bij Soli spelen?',
-					$soli_join_p( 'Vooral blaasinstrumenten en slagwerk: dwarsfluit, hobo, fagot, klarinet, saxofoon, trompet, hoorn, trombone, bariton en euphonium, en slagwerk van snaredrum tot marimba.' )
-					. $soli_join_p( 'Er kan ook meer. In de Bigband spelen bijvoorbeeld piano en gitaar mee. Speel jij iets anders? Mail ons, dan kijken we samen waar je past.' )
-				);
-				echo $soli_join_faq(
-					'Vanaf welke leeftijd kan mijn kind meedoen?',
-					$soli_join_p( 'Al heel jong. Muziek op Schoot is voor kinderen van 1 tot 4 jaar, samen met een ouder of grootouder. Twirlen kan vanaf 7 jaar, en vanaf 9 jaar kan je kind les nemen op een blaas- of slaginstrument.' )
-				);
-				echo $soli_join_faq(
-					'Ben ik niet te oud om te beginnen?',
-					$soli_join_p( 'Nee hoor. In de volwassenen opstapklas en het opleidingsorkest zitten 50-plussers die pas later een instrument zijn gaan spelen. En voor senioren is er Oud Goud.' )
-				);
-				echo $soli_join_faq(
-					'Hoeveel tijd kost het?',
-					$soli_join_p( 'Reken op &eacute;&eacute;n repetitie per week, een les van meestal een half uur en wat oefenen thuis. Daar komen een paar keer per jaar concerten en optredens bij.' )
-				);
-				echo $soli_join_faq(
-					'Wat verwacht Soli van leden?',
-					$soli_join_p( 'Soli draait op vrijwilligers, dus we rekenen ook op jou. Je komt naar de repetities, helpt bij acties zoals de hyacintenverkoop en de Anjercollecte, steekt een handje toe op een klusdag en gaat zuinig om met je instrument, uniform en bladmuziek.' )
-				);
-				echo $soli_join_faq(
-					'Kan ik weer stoppen?',
-					$soli_join_p( 'Ja. Stuur een mail of brief naar de ledenadministratie, dan stopt je lidmaatschap op de eerste van de volgende maand. Leerlingen schrijven zich wel in voor een heel schooljaar.' )
-				);
-				echo $soli_join_faq(
-					'Waar repeteren jullie?',
-					$soli_join_p( 'In het Soli Muziekcentrum aan het Kerkpad 83 in Santpoort-Noord, pal naast station Driehuis.' )
-					. $soli_join_p( $soli_join_link( '/vereniging/muziekcentrum/', 'Route naar het Muziekcentrum' ) )
-				);
-				?>
+				<!-- wp:soli-faq/list {"topic":"muziekles-en-opleiding","openFirst":true} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
